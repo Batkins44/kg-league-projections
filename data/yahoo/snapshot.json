@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-11-29T10:00:17+00:00",
- "fetched_at_central": "2026-11-29T04:00-06:00",
+ "fetched_at_utc": "2026-11-29T10:30:19+00:00",
+ "fetched_at_central": "2026-11-29T04:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -229,22 +229,6 @@
     "slot": "IR+",
     "status": "IR",
     "injury_note": "Ankle"
-   },
-   {
-    "name": "Connor Bedard",
-    "player_key": "477.p.30544",
-    "nhl_team": "CHI",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "RW",
-     "Util",
-     "IR",
-     "IR+"
-    ],
-    "slot": "IR+",
-    "status": "IR",
-    "injury_note": "Shoulder"
    },
    {
     "name": "Dustin Wolf",
@@ -487,22 +471,6 @@
     "slot": "IR+",
     "status": "IR",
     "injury_note": "Ankle"
-   },
-   {
-    "name": "Connor Bedard",
-    "player_key": "477.p.30544",
-    "nhl_team": "CHI",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "RW",
-     "Util",
-     "IR",
-     "IR+"
-    ],
-    "slot": "IR+",
-    "status": "IR",
-    "injury_note": "Shoulder"
    },
    {
     "name": "Dustin Wolf",
