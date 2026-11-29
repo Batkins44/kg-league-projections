@@ -1,11 +1,11 @@
 {
- "fetched_at_utc": "2026-11-29T10:30:19+00:00",
- "fetched_at_central": "2026-11-29T04:30-06:00",
+ "fetched_at_utc": "2026-11-29T11:00:20+00:00",
+ "fetched_at_central": "2026-11-29T05:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
   "waiver_priority": 6,
-  "adds_this_week": "1",
+  "adds_this_week": "2",
   "adds_max": 5
  },
  "week": 9,
@@ -201,6 +201,20 @@
     "injury_note": null
    },
    {
+    "name": "Jake DeBrusk",
+    "player_key": "477.p.6756",
+    "nhl_team": "VAN",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Brandon Hagel",
     "player_key": "477.p.7264",
     "nhl_team": "TB",
@@ -211,7 +225,7 @@
      "Util",
      "IR+"
     ],
-    "slot": "BN",
+    "slot": "IR+",
     "status": "O",
     "injury_note": "Lower Body"
    },
@@ -443,6 +457,20 @@
     "injury_note": null
    },
    {
+    "name": "Jake DeBrusk",
+    "player_key": "477.p.6756",
+    "nhl_team": "VAN",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Brandon Hagel",
     "player_key": "477.p.7264",
     "nhl_team": "TB",
@@ -453,7 +481,7 @@
      "Util",
      "IR+"
     ],
-    "slot": "BN",
+    "slot": "IR+",
     "status": "O",
     "injury_note": "Lower Body"
    },
@@ -535,19 +563,6 @@
     "eligible": [
      "LW",
      "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Blake Coleman",
-    "player_key": "477.p.5441",
-    "nhl_team": "MIN",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "LW",
      "Util"
     ],
     "status": null,
@@ -708,19 +723,6 @@
     "injury_note": null
    },
    {
-    "name": "Jake DeBrusk",
-    "player_key": "477.p.6756",
-    "nhl_team": "VAN",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Anton Lundell",
     "player_key": "477.p.8652",
     "nhl_team": "FLA",
@@ -838,6 +840,31 @@
     "position_type": "P",
     "eligible": [
      "D",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Michael Brandsegg-Nygård",
+    "player_key": "477.p.32791",
+    "nhl_team": "DET",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Dylan Strome",
+    "player_key": "477.p.6745",
+    "nhl_team": "WSH",
+    "position_type": "P",
+    "eligible": [
+     "C",
      "Util"
     ],
     "status": null,
