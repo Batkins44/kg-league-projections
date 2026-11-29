@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-11-28T23:30:17+00:00",
- "fetched_at_central": "2026-11-28T17:30-06:00",
+ "fetched_at_utc": "2026-11-29T00:00:18+00:00",
+ "fetched_at_central": "2026-11-28T18:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -15,13 +15,13 @@
   "status": "midevent",
   "me": {
    "name": "Ben's Slutty Team",
-   "points": "181.15",
-   "projected": "240.87"
+   "points": "181.40",
+   "projected": "240.47"
   },
   "opponent": {
    "name": "Dude where’s Makar",
-   "points": "144.60",
-   "projected": "230.48"
+   "points": "148.10",
+   "projected": "231.13"
   }
  },
  "lineup": {
