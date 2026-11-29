@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-11-29T20:30:17+00:00",
- "fetched_at_central": "2026-11-29T14:30-06:00",
+ "fetched_at_utc": "2026-11-29T21:00:21+00:00",
+ "fetched_at_central": "2026-11-29T15:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -15,7 +15,7 @@
   "status": "midevent",
   "me": {
    "name": "Ben's Slutty Team",
-   "points": "218.95",
+   "points": "219.75",
    "projected": "250.33"
   },
   "opponent": {
@@ -834,18 +834,6 @@
     "injury_note": null
    },
    {
-    "name": "Jonathan Lekkerimäki",
-    "player_key": "477.p.31592",
-    "nhl_team": "VAN",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Jordan Eberle",
     "player_key": "477.p.4498",
     "nhl_team": "SEA",
@@ -889,6 +877,19 @@
     "position_type": "P",
     "eligible": [
      "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Boone Jenner",
+    "player_key": "477.p.5405",
+    "nhl_team": "WSH",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "LW",
      "Util"
     ],
     "status": null,
