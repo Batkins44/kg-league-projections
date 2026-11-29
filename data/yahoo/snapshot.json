@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-11-29T06:30:17+00:00",
- "fetched_at_central": "2026-11-29T00:30-06:00",
+ "fetched_at_utc": "2026-11-29T07:00:20+00:00",
+ "fetched_at_central": "2026-11-29T01:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -549,12 +549,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "203.87"
+   "projected": "202.98"
   },
   "opponent": {
    "name": "Adrian's Astounding Team",
    "points": "0.00",
-   "projected": "210.74"
+   "projected": "211.97"
   }
  },
  "free_agents": {
