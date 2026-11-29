@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-11-29T18:00:20+00:00",
- "fetched_at_central": "2026-11-29T12:00-06:00",
+ "fetched_at_utc": "2026-11-29T18:30:25+00:00",
+ "fetched_at_central": "2026-11-29T12:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "215.05",
-   "projected": "240.36"
+   "projected": "243.94"
   },
   "opponent": {
    "name": "Dude where’s Makar",
@@ -95,9 +95,9 @@
     "injury_note": "Undisclosed"
    },
    {
-    "name": "Timo Meier",
-    "player_key": "477.p.6751",
-    "nhl_team": "NJ",
+    "name": "Jake DeBrusk",
+    "player_key": "477.p.6756",
+    "nhl_team": "VAN",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -175,6 +175,20 @@
     "injury_note": null
    },
    {
+    "name": "Timo Meier",
+    "player_key": "477.p.6751",
+    "nhl_team": "NJ",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Kyle Connor",
     "player_key": "477.p.6759",
     "nhl_team": "WPG",
@@ -194,20 +208,6 @@
     "position_type": "P",
     "eligible": [
      "C",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Jake DeBrusk",
-    "player_key": "477.p.6756",
-    "nhl_team": "VAN",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
      "Util"
     ],
     "slot": "BN",
@@ -351,9 +351,9 @@
     "injury_note": "Undisclosed"
    },
    {
-    "name": "Timo Meier",
-    "player_key": "477.p.6751",
-    "nhl_team": "NJ",
+    "name": "Jake DeBrusk",
+    "player_key": "477.p.6756",
+    "nhl_team": "VAN",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -431,6 +431,20 @@
     "injury_note": null
    },
    {
+    "name": "Timo Meier",
+    "player_key": "477.p.6751",
+    "nhl_team": "NJ",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Kyle Connor",
     "player_key": "477.p.6759",
     "nhl_team": "WPG",
@@ -450,20 +464,6 @@
     "position_type": "P",
     "eligible": [
      "C",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Jake DeBrusk",
-    "player_key": "477.p.6756",
-    "nhl_team": "VAN",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
      "Util"
     ],
     "slot": "BN",
@@ -545,7 +545,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "206.98"
+   "projected": "201.31"
   },
   "opponent": {
    "name": "Adrian's Astounding Team",
