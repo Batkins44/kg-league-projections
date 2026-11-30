@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-11-30T13:00:22+00:00",
- "fetched_at_central": "2026-11-30T07:00-06:00",
+ "fetched_at_utc": "2026-11-30T13:30:22+00:00",
+ "fetched_at_central": "2026-11-30T07:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -574,7 +574,7 @@
   "opponent": {
    "name": "Kauf's it up",
    "points": "0.00",
-   "projected": "167.84"
+   "projected": "159.79"
   }
  },
  "free_agents": {
@@ -649,19 +649,6 @@
     "position_type": "P",
     "eligible": [
      "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Gabriel Vilardi",
-    "player_key": "477.p.7526",
-    "nhl_team": "WPG",
-    "position_type": "P",
-    "eligible": [
-     "C",
      "RW",
      "Util"
     ],
@@ -889,6 +876,18 @@
     "eligible": [
      "C",
      "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "T.J. Hughes",
+    "player_key": "477.p.34096",
+    "nhl_team": "COL",
+    "position_type": "P",
+    "eligible": [
+     "RW",
      "Util"
     ],
     "status": null,
