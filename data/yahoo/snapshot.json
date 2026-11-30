@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-11-30T16:00:24+00:00",
- "fetched_at_central": "2026-11-30T10:00-06:00",
+ "fetched_at_utc": "2026-11-30T16:30:22+00:00",
+ "fetched_at_central": "2026-11-30T10:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "265.39"
+   "projected": "255.46"
   },
   "opponent": {
    "name": "Adrian's Astounding Team",
@@ -80,20 +80,6 @@
     "injury_note": null
    },
    {
-    "name": "Nikita Kucherov",
-    "player_key": "477.p.5425",
-    "nhl_team": "TB",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util",
-     "IR+"
-    ],
-    "slot": "RW",
-    "status": "DTD",
-    "injury_note": "Undisclosed"
-   },
-   {
     "name": "Jake DeBrusk",
     "player_key": "477.p.6756",
     "nhl_team": "VAN",
@@ -106,6 +92,21 @@
     "slot": "RW",
     "status": null,
     "injury_note": null
+   },
+   {
+    "name": "Ivan Demidov",
+    "player_key": "477.p.32790",
+    "nhl_team": "MTL",
+    "position_type": "P",
+    "eligible": [
+     "RW",
+     "Util",
+     "IR",
+     "IR+"
+    ],
+    "slot": "RW",
+    "status": "IR",
+    "injury_note": "Ankle"
    },
    {
     "name": "Jake Sanderson",
@@ -215,6 +216,20 @@
     "injury_note": null
    },
    {
+    "name": "Nikita Kucherov",
+    "player_key": "477.p.5425",
+    "nhl_team": "TB",
+    "position_type": "P",
+    "eligible": [
+     "RW",
+     "Util",
+     "IR+"
+    ],
+    "slot": "IR+",
+    "status": "DTD",
+    "injury_note": "Undisclosed"
+   },
+   {
     "name": "Brandon Hagel",
     "player_key": "477.p.7264",
     "nhl_team": "TB",
@@ -228,21 +243,6 @@
     "slot": "IR+",
     "status": "DTD",
     "injury_note": "Lower Body"
-   },
-   {
-    "name": "Ivan Demidov",
-    "player_key": "477.p.32790",
-    "nhl_team": "MTL",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util",
-     "IR",
-     "IR+"
-    ],
-    "slot": "IR+",
-    "status": "IR",
-    "injury_note": "Ankle"
    },
    {
     "name": "Karel Vejmelka",
@@ -349,20 +349,6 @@
     "injury_note": null
    },
    {
-    "name": "Nikita Kucherov",
-    "player_key": "477.p.5425",
-    "nhl_team": "TB",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util",
-     "IR+"
-    ],
-    "slot": "RW",
-    "status": "DTD",
-    "injury_note": "Undisclosed"
-   },
-   {
     "name": "Jake DeBrusk",
     "player_key": "477.p.6756",
     "nhl_team": "VAN",
@@ -483,6 +469,21 @@
     "injury_note": null
    },
    {
+    "name": "Ivan Demidov",
+    "player_key": "477.p.32790",
+    "nhl_team": "MTL",
+    "position_type": "P",
+    "eligible": [
+     "RW",
+     "Util",
+     "IR",
+     "IR+"
+    ],
+    "slot": "BN",
+    "status": "IR",
+    "injury_note": "Ankle"
+   },
+   {
     "name": "Brandon Hagel",
     "player_key": "477.p.7264",
     "nhl_team": "TB",
@@ -498,19 +499,18 @@
     "injury_note": "Lower Body"
    },
    {
-    "name": "Ivan Demidov",
-    "player_key": "477.p.32790",
-    "nhl_team": "MTL",
+    "name": "Nikita Kucherov",
+    "player_key": "477.p.5425",
+    "nhl_team": "TB",
     "position_type": "P",
     "eligible": [
      "RW",
      "Util",
-     "IR",
      "IR+"
     ],
     "slot": "IR+",
-    "status": "IR",
-    "injury_note": "Ankle"
+    "status": "DTD",
+    "injury_note": "Undisclosed"
    },
    {
     "name": "Filip Gustavsson",
@@ -569,7 +569,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "195.52"
+   "projected": "168.04"
   },
   "opponent": {
    "name": "Kauf's it up",
