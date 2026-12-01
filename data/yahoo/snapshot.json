@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-01T19:00:23+00:00",
- "fetched_at_central": "2026-12-01T13:00-06:00",
+ "fetched_at_utc": "2026-12-01T19:30:18+00:00",
+ "fetched_at_central": "2026-12-01T13:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -602,18 +602,6 @@
     "injury_note": "Upper Body"
    },
    {
-    "name": "Trevor Connelly",
-    "player_key": "477.p.32765",
-    "nhl_team": "VGK",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Arseny Gritsyuk",
     "player_key": "477.p.30885",
     "nhl_team": "NJ",
@@ -884,6 +872,19 @@
     "position_type": "P",
     "eligible": [
      "D",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Michael Brandsegg-Nygård",
+    "player_key": "477.p.32791",
+    "nhl_team": "DET",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
      "Util"
     ],
     "status": null,
