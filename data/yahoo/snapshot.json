@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-02T13:30:20+00:00",
- "fetched_at_central": "2026-12-02T07:30-06:00",
+ "fetched_at_utc": "2026-12-02T14:00:24+00:00",
+ "fetched_at_central": "2026-12-02T08:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "84.05",
-   "projected": "242.78"
+   "projected": "246.28"
   },
   "opponent": {
    "name": "Adrian's Astounding Team",
@@ -146,6 +146,19 @@
     "injury_note": null
    },
    {
+    "name": "Ivan Demidov",
+    "player_key": "477.p.32790",
+    "nhl_team": "MTL",
+    "position_type": "P",
+    "eligible": [
+     "RW",
+     "Util"
+    ],
+    "slot": "Util",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Beckett Sennecke",
     "player_key": "477.p.32779",
     "nhl_team": "ANA",
@@ -155,7 +168,7 @@
      "RW",
      "Util"
     ],
-    "slot": "Util",
+    "slot": "BN",
     "status": null,
     "injury_note": null
    },
@@ -193,19 +206,6 @@
     "position_type": "P",
     "eligible": [
      "LW",
-     "RW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Ivan Demidov",
-    "player_key": "477.p.32790",
-    "nhl_team": "MTL",
-    "position_type": "P",
-    "eligible": [
      "RW",
      "Util"
     ],
@@ -570,7 +570,7 @@
   "opponent": {
    "name": "Kauf's it up",
    "points": "0.00",
-   "projected": "166.83"
+   "projected": "171.66"
   }
  },
  "free_agents": {
