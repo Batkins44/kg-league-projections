@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-03T09:30:21+00:00",
- "fetched_at_central": "2026-12-03T03:30-06:00",
+ "fetched_at_utc": "2026-12-03T10:00:28+00:00",
+ "fetched_at_central": "2026-12-03T04:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -627,6 +627,20 @@
     "injury_note": "Upper Body"
    },
    {
+    "name": "Rickard Rakell",
+    "player_key": "477.p.5391",
+    "nhl_team": "PIT",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Viktor Arvidsson",
     "player_key": "477.p.6480",
     "nhl_team": "DET",
@@ -665,14 +679,13 @@
     "injury_note": null
    },
    {
-    "name": "Rickard Rakell",
-    "player_key": "477.p.5391",
-    "nhl_team": "PIT",
+    "name": "Morgan Barron",
+    "player_key": "477.p.7689",
+    "nhl_team": "WPG",
     "position_type": "P",
     "eligible": [
      "C",
      "LW",
-     "RW",
      "Util"
     ],
     "status": null,
@@ -807,6 +820,18 @@
     "injury_note": null
    },
    {
+    "name": "Mason McTavish",
+    "player_key": "477.p.8879",
+    "nhl_team": "STL",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Boone Jenner",
     "player_key": "477.p.5405",
     "nhl_team": "WSH",
@@ -857,37 +882,12 @@
     "injury_note": null
    },
    {
-    "name": "Morgan Barron",
-    "player_key": "477.p.7689",
-    "nhl_team": "WPG",
+    "name": "Anders Lee",
+    "player_key": "477.p.5928",
+    "nhl_team": "UTA",
     "position_type": "P",
     "eligible": [
-     "C",
      "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Jamie Drysdale",
-    "player_key": "477.p.8646",
-    "nhl_team": "PHI",
-    "position_type": "P",
-    "eligible": [
-     "D",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Mason McTavish",
-    "player_key": "477.p.8879",
-    "nhl_team": "STL",
-    "position_type": "P",
-    "eligible": [
-     "C",
      "Util"
     ],
     "status": null,
@@ -910,6 +910,17 @@
     "name": "Devin Cooley",
     "player_key": "477.p.8794",
     "nhl_team": "CGY",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Arturs Silovs",
+    "player_key": "477.p.8433",
+    "nhl_team": "PIT",
     "position_type": "G",
     "eligible": [
      "G"
@@ -943,17 +954,6 @@
     "name": "Tristan Jarry",
     "player_key": "477.p.6024",
     "nhl_team": "EDM",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Arturs Silovs",
-    "player_key": "477.p.8433",
-    "nhl_team": "PIT",
     "position_type": "G",
     "eligible": [
      "G"
