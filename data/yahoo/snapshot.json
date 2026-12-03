@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-03T09:00:21+00:00",
- "fetched_at_central": "2026-12-03T03:00-06:00",
+ "fetched_at_utc": "2026-12-03T09:30:21+00:00",
+ "fetched_at_central": "2026-12-03T03:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -589,6 +589,18 @@
     "injury_note": null
    },
    {
+    "name": "Ryan O'Reilly",
+    "player_key": "477.p.4786",
+    "nhl_team": "NSH",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Arseny Gritsyuk",
     "player_key": "477.p.30885",
     "nhl_team": "NJ",
@@ -645,6 +657,20 @@
     "nhl_team": "NYI",
     "position_type": "P",
     "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Rickard Rakell",
+    "player_key": "477.p.5391",
+    "nhl_team": "PIT",
+    "position_type": "P",
+    "eligible": [
+     "C",
      "LW",
      "RW",
      "Util"
@@ -862,31 +888,6 @@
     "position_type": "P",
     "eligible": [
      "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Tristan Luneau",
-    "player_key": "477.p.9321",
-    "nhl_team": "ANA",
-    "position_type": "P",
-    "eligible": [
-     "D",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Michael Brandsegg-Nygård",
-    "player_key": "477.p.32791",
-    "nhl_team": "DET",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
      "Util"
     ],
     "status": null,
