@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-03T14:00:25+00:00",
- "fetched_at_central": "2026-12-03T08:00-06:00",
+ "fetched_at_utc": "2026-12-03T14:30:30+00:00",
+ "fetched_at_central": "2026-12-03T08:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "94.30",
-   "projected": "245.60"
+   "projected": "251.98"
   },
   "opponent": {
    "name": "Adrian's Astounding Team",
@@ -225,7 +225,7 @@
      "IR+"
     ],
     "slot": "IR+",
-    "status": "O",
+    "status": "DTD",
     "injury_note": "Lower Body"
    },
    {
@@ -239,13 +239,25 @@
      "IR+"
     ],
     "slot": "IR+",
-    "status": "O",
+    "status": "DTD",
     "injury_note": "Undisclosed"
    },
    {
     "name": "Dustin Wolf",
     "player_key": "477.p.8489",
     "nhl_team": "CGY",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
+    "slot": "G",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Pyotr Kochetkov",
+    "player_key": "477.p.8314",
+    "nhl_team": "CAR",
     "position_type": "G",
     "eligible": [
      "G"
@@ -262,7 +274,7 @@
     "eligible": [
      "G"
     ],
-    "slot": "G",
+    "slot": "BN",
     "status": null,
     "injury_note": null
    },
@@ -270,18 +282,6 @@
     "name": "Filip Gustavsson",
     "player_key": "477.p.7163",
     "nhl_team": "MIN",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Pyotr Kochetkov",
-    "player_key": "477.p.8314",
-    "nhl_team": "CAR",
     "position_type": "G",
     "eligible": [
      "G"
@@ -491,7 +491,7 @@
      "IR+"
     ],
     "slot": "IR+",
-    "status": "O",
+    "status": "DTD",
     "injury_note": "Lower Body"
    },
    {
@@ -505,7 +505,7 @@
      "IR+"
     ],
     "slot": "IR+",
-    "status": "O",
+    "status": "DTD",
     "injury_note": "Undisclosed"
    },
    {
