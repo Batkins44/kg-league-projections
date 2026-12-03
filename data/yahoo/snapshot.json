@@ -1,11 +1,11 @@
 {
- "fetched_at_utc": "2026-12-03T14:30:30+00:00",
- "fetched_at_central": "2026-12-03T08:30-06:00",
+ "fetched_at_utc": "2026-12-03T15:00:22+00:00",
+ "fetched_at_central": "2026-12-03T09:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
   "waiver_priority": 6,
-  "adds_this_week": "0",
+  "adds_this_week": "1",
   "adds_max": 5
  },
  "week": 10,
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "94.30",
-   "projected": "251.98"
+   "projected": "243.92"
   },
   "opponent": {
    "name": "Adrian's Astounding Team",
@@ -95,261 +95,9 @@
     "injury_note": null
    },
    {
-    "name": "Jake Sanderson",
-    "player_key": "477.p.8645",
-    "nhl_team": "OTT",
-    "position_type": "P",
-    "eligible": [
-     "D",
-     "Util"
-    ],
-    "slot": "D",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Matthew Schaefer",
-    "player_key": "477.p.33423",
-    "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "D",
-     "Util"
-    ],
-    "slot": "D",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Zach Werenski",
-    "player_key": "477.p.6750",
-    "nhl_team": "CBJ",
-    "position_type": "P",
-    "eligible": [
-     "D",
-     "Util"
-    ],
-    "slot": "D",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Dougie Hamilton",
-    "player_key": "477.p.5370",
-    "nhl_team": "NJ",
-    "position_type": "P",
-    "eligible": [
-     "D",
-     "Util"
-    ],
-    "slot": "D",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Adam Fantilli",
-    "player_key": "477.p.30546",
-    "nhl_team": "CBJ",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "slot": "Util",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Kyle Connor",
-    "player_key": "477.p.6759",
-    "nhl_team": "WPG",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Beckett Sennecke",
-    "player_key": "477.p.32779",
-    "nhl_team": "ANA",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Brock Boeser",
-    "player_key": "477.p.6765",
-    "nhl_team": "VAN",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Ivan Demidov",
-    "player_key": "477.p.32790",
-    "nhl_team": "MTL",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Brandon Hagel",
-    "player_key": "477.p.7264",
-    "nhl_team": "TB",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util",
-     "IR+"
-    ],
-    "slot": "IR+",
-    "status": "DTD",
-    "injury_note": "Lower Body"
-   },
-   {
-    "name": "Nikita Kucherov",
-    "player_key": "477.p.5425",
-    "nhl_team": "TB",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util",
-     "IR+"
-    ],
-    "slot": "IR+",
-    "status": "DTD",
-    "injury_note": "Undisclosed"
-   },
-   {
-    "name": "Dustin Wolf",
-    "player_key": "477.p.8489",
+    "name": "Joel Farabee",
+    "player_key": "477.p.7912",
     "nhl_team": "CGY",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "slot": "G",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Pyotr Kochetkov",
-    "player_key": "477.p.8314",
-    "nhl_team": "CAR",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "slot": "G",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Karel Vejmelka",
-    "player_key": "477.p.6887",
-    "nhl_team": "UTA",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Filip Gustavsson",
-    "player_key": "477.p.7163",
-    "nhl_team": "MIN",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   }
-  ],
-  "2026-12-04": [
-   {
-    "name": "Joel Eriksson Ek",
-    "player_key": "477.p.6762",
-    "nhl_team": "MIN",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "slot": "C",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Bo Horvat",
-    "player_key": "477.p.5988",
-    "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "slot": "C",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Beckett Sennecke",
-    "player_key": "477.p.32779",
-    "nhl_team": "ANA",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "slot": "LW",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Brock Boeser",
-    "player_key": "477.p.6765",
-    "nhl_team": "VAN",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "slot": "LW",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Jake DeBrusk",
-    "player_key": "477.p.6756",
-    "nhl_team": "VAN",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -426,9 +174,22 @@
     "injury_note": null
    },
    {
-    "name": "Timo Meier",
-    "player_key": "477.p.6751",
-    "nhl_team": "NJ",
+    "name": "Kyle Connor",
+    "player_key": "477.p.6759",
+    "nhl_team": "WPG",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Beckett Sennecke",
+    "player_key": "477.p.32779",
+    "nhl_team": "ANA",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -440,9 +201,264 @@
     "injury_note": null
    },
    {
+    "name": "Brock Boeser",
+    "player_key": "477.p.6765",
+    "nhl_team": "VAN",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Ivan Demidov",
+    "player_key": "477.p.32790",
+    "nhl_team": "MTL",
+    "position_type": "P",
+    "eligible": [
+     "RW",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Brandon Hagel",
+    "player_key": "477.p.7264",
+    "nhl_team": "TB",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util",
+     "IR+"
+    ],
+    "slot": "IR+",
+    "status": "DTD",
+    "injury_note": "Lower Body"
+   },
+   {
+    "name": "Nikita Kucherov",
+    "player_key": "477.p.5425",
+    "nhl_team": "TB",
+    "position_type": "P",
+    "eligible": [
+     "RW",
+     "Util",
+     "IR+"
+    ],
+    "slot": "IR+",
+    "status": "DTD",
+    "injury_note": "Undisclosed"
+   },
+   {
+    "name": "Dustin Wolf",
+    "player_key": "477.p.8489",
+    "nhl_team": "CGY",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
+    "slot": "G",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Pyotr Kochetkov",
+    "player_key": "477.p.8314",
+    "nhl_team": "CAR",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
+    "slot": "G",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Karel Vejmelka",
+    "player_key": "477.p.6887",
+    "nhl_team": "UTA",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   }
+  ],
+  "2026-12-04": [
+   {
+    "name": "Joel Eriksson Ek",
+    "player_key": "477.p.6762",
+    "nhl_team": "MIN",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "slot": "C",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Bo Horvat",
+    "player_key": "477.p.5988",
+    "nhl_team": "NYI",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "slot": "C",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Seth Jarvis",
     "player_key": "477.p.8653",
     "nhl_team": "CAR",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "slot": "LW",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Beckett Sennecke",
+    "player_key": "477.p.32779",
+    "nhl_team": "ANA",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "slot": "LW",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Jake DeBrusk",
+    "player_key": "477.p.6756",
+    "nhl_team": "VAN",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "slot": "RW",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Joel Farabee",
+    "player_key": "477.p.7912",
+    "nhl_team": "CGY",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "slot": "RW",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Jake Sanderson",
+    "player_key": "477.p.8645",
+    "nhl_team": "OTT",
+    "position_type": "P",
+    "eligible": [
+     "D",
+     "Util"
+    ],
+    "slot": "D",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Matthew Schaefer",
+    "player_key": "477.p.33423",
+    "nhl_team": "NYI",
+    "position_type": "P",
+    "eligible": [
+     "D",
+     "Util"
+    ],
+    "slot": "D",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Zach Werenski",
+    "player_key": "477.p.6750",
+    "nhl_team": "CBJ",
+    "position_type": "P",
+    "eligible": [
+     "D",
+     "Util"
+    ],
+    "slot": "D",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Dougie Hamilton",
+    "player_key": "477.p.5370",
+    "nhl_team": "NJ",
+    "position_type": "P",
+    "eligible": [
+     "D",
+     "Util"
+    ],
+    "slot": "D",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Brock Boeser",
+    "player_key": "477.p.6765",
+    "nhl_team": "VAN",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "slot": "Util",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Adam Fantilli",
+    "player_key": "477.p.30546",
+    "nhl_team": "CBJ",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Timo Meier",
+    "player_key": "477.p.6751",
+    "nhl_team": "NJ",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -521,9 +537,9 @@
     "injury_note": null
    },
    {
-    "name": "Karel Vejmelka",
-    "player_key": "477.p.6887",
-    "nhl_team": "UTA",
+    "name": "Pyotr Kochetkov",
+    "player_key": "477.p.8314",
+    "nhl_team": "CAR",
     "position_type": "G",
     "eligible": [
      "G"
@@ -533,21 +549,9 @@
     "injury_note": null
    },
    {
-    "name": "Filip Gustavsson",
-    "player_key": "477.p.7163",
-    "nhl_team": "MIN",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Pyotr Kochetkov",
-    "player_key": "477.p.8314",
-    "nhl_team": "CAR",
+    "name": "Karel Vejmelka",
+    "player_key": "477.p.6887",
+    "nhl_team": "UTA",
     "position_type": "G",
     "eligible": [
      "G"
@@ -565,7 +569,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "174.09"
+   "projected": "174.95"
   },
   "opponent": {
    "name": "Kauf's it up",
@@ -575,19 +579,6 @@
  },
  "free_agents": {
   "skaters": [
-   {
-    "name": "Joel Farabee",
-    "player_key": "477.p.7912",
-    "nhl_team": "CGY",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
    {
     "name": "Ryan O'Reilly",
     "player_key": "477.p.4786",
@@ -888,6 +879,18 @@
     "position_type": "P",
     "eligible": [
      "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Jamie Drysdale",
+    "player_key": "477.p.8646",
+    "nhl_team": "PHI",
+    "position_type": "P",
+    "eligible": [
+     "D",
      "Util"
     ],
     "status": null,
