@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-04T00:30:35+00:00",
- "fetched_at_central": "2026-12-03T18:30-06:00",
+ "fetched_at_utc": "2026-12-04T00:55:07+00:00",
+ "fetched_at_central": "2026-12-03T18:55-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -15,13 +15,13 @@
   "status": "midevent",
   "me": {
    "name": "Ben's Slutty Team",
-   "points": "108.10",
-   "projected": "243.92"
+   "points": "111.80",
+   "projected": "245.29"
   },
   "opponent": {
    "name": "Adrian's Astounding Team",
-   "points": "86.85",
-   "projected": "209.87"
+   "points": "93.90",
+   "projected": "208.81"
   }
  },
  "lineup": {
@@ -569,7 +569,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "174.95"
+   "projected": "175.05"
   },
   "opponent": {
    "name": "Kauf's it up",
@@ -611,11 +611,10 @@
     "position_type": "P",
     "eligible": [
      "LW",
-     "Util",
-     "IR+"
+     "Util"
     ],
-    "status": "DTD",
-    "injury_note": "Upper Body"
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Rickard Rakell",
