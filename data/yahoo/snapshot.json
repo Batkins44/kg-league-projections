@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-04T09:00:19+00:00",
- "fetched_at_central": "2026-12-04T03:00-06:00",
+ "fetched_at_utc": "2026-12-04T09:30:18+00:00",
+ "fetched_at_central": "2026-12-04T03:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -580,12 +580,37 @@
  "free_agents": {
   "skaters": [
    {
+    "name": "Shane Pinto",
+    "player_key": "477.p.8310",
+    "nhl_team": "OTT",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Ryan O'Reilly",
     "player_key": "477.p.4786",
     "nhl_team": "NSH",
     "position_type": "P",
     "eligible": [
      "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Kent Johnson",
+    "player_key": "477.p.8881",
+    "nhl_team": "CBJ",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
      "Util"
     ],
     "status": null,
@@ -608,6 +633,18 @@
     "name": "Zach Benson",
     "player_key": "477.p.30549",
     "nhl_team": "BUF",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Easton Cowan",
+    "player_key": "477.p.30184",
+    "nhl_team": "TOR",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -858,42 +895,6 @@
     ],
     "status": null,
     "injury_note": null
-   },
-   {
-    "name": "Charlie Coyle",
-    "player_key": "477.p.4988",
-    "nhl_team": "CBJ",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Anders Lee",
-    "player_key": "477.p.5928",
-    "nhl_team": "UTA",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Jamie Drysdale",
-    "player_key": "477.p.8646",
-    "nhl_team": "PHI",
-    "position_type": "P",
-    "eligible": [
-     "D",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
    }
   ],
   "goalies": [
@@ -999,6 +1000,17 @@
     "injury_note": null
    },
    {
+    "name": "Sergei Bobrovsky",
+    "player_key": "477.p.4901",
+    "nhl_team": "TOR",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Dan Vladar",
     "player_key": "477.p.6817",
     "nhl_team": "PHI",
@@ -1013,17 +1025,6 @@
     "name": "Alex Nedeljkovic",
     "player_key": "477.p.6406",
     "nhl_team": "SJ",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "John Gibson",
-    "player_key": "477.p.5407",
-    "nhl_team": "DET",
     "position_type": "G",
     "eligible": [
      "G"
