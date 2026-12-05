@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-05T21:30:15+00:00",
- "fetched_at_central": "2026-12-05T15:30-06:00",
+ "fetched_at_utc": "2026-12-05T22:00:18+00:00",
+ "fetched_at_central": "2026-12-05T16:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -15,13 +15,13 @@
   "status": "midevent",
   "me": {
    "name": "Ben's Slutty Team",
-   "points": "165.50",
-   "projected": "258.54"
+   "points": "166.25",
+   "projected": "258.46"
   },
   "opponent": {
    "name": "Adrian's Astounding Team",
    "points": "173.80",
-   "projected": "207.00"
+   "projected": "207.34"
   }
  },
  "lineup": {
@@ -256,7 +256,7 @@
     ],
     "slot": "IR+",
     "status": "O",
-    "injury_note": "Undisclosed"
+    "injury_note": "Upper Body"
    },
    {
     "name": "Pyotr Kochetkov",
@@ -526,7 +526,7 @@
     ],
     "slot": "IR+",
     "status": "O",
-    "injury_note": "Undisclosed"
+    "injury_note": "Upper Body"
    },
    {
     "name": "Pyotr Kochetkov",
@@ -578,7 +578,7 @@
   "opponent": {
    "name": "Kauf's it up",
    "points": "0.00",
-   "projected": "177.92"
+   "projected": "177.89"
   }
  },
  "free_agents": {
