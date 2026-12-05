@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-05T17:00:21+00:00",
- "fetched_at_central": "2026-12-05T11:00-06:00",
+ "fetched_at_utc": "2026-12-05T17:30:24+00:00",
+ "fetched_at_central": "2026-12-05T11:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -576,7 +576,7 @@
   "opponent": {
    "name": "Kauf's it up",
    "points": "0.00",
-   "projected": "183.40"
+   "projected": "177.92"
   }
  },
  "free_agents": {
@@ -597,18 +597,6 @@
     "name": "Ryan O'Reilly",
     "player_key": "477.p.4786",
     "nhl_team": "NSH",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Shane Pinto",
-    "player_key": "477.p.8310",
-    "nhl_team": "OTT",
     "position_type": "P",
     "eligible": [
      "C",
@@ -891,6 +879,18 @@
     "eligible": [
      "LW",
      "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Anders Lee",
+    "player_key": "477.p.5928",
+    "nhl_team": "UTA",
+    "position_type": "P",
+    "eligible": [
+     "LW",
      "Util"
     ],
     "status": null,
