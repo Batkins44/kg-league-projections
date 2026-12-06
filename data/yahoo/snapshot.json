@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-06T05:30:16+00:00",
- "fetched_at_central": "2026-12-05T23:30-06:00",
+ "fetched_at_utc": "2026-12-06T06:00:22+00:00",
+ "fetched_at_central": "2026-12-06T00:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -15,17 +15,17 @@
   "status": "midevent",
   "me": {
    "name": "Ben's Slutty Team",
-   "points": "197.35",
+   "points": "198.55",
    "projected": "258.68"
   },
   "opponent": {
    "name": "Adrian's Astounding Team",
-   "points": "204.05",
+   "points": "203.55",
    "projected": "206.29"
   }
  },
  "lineup": {
-  "2026-12-05": [
+  "2026-12-06": [
    {
     "name": "Joel Eriksson Ek",
     "player_key": "477.p.6762",
@@ -295,7 +295,7 @@
     "injury_note": null
    }
   ],
-  "2026-12-06": [
+  "2026-12-07": [
    {
     "name": "Joel Eriksson Ek",
     "player_key": "477.p.6762",
@@ -1037,7 +1037,7 @@
   ]
  },
  "goalie_appearances": {
-  "count": 4,
+  "count": 5,
   "minimum": 3,
   "by_day": [
    {
@@ -1066,6 +1066,12 @@
    {
     "date": "2026-12-04",
     "goalies": []
+   },
+   {
+    "date": "2026-12-05",
+    "goalies": [
+     "Karel Vejmelka"
+    ]
    }
   ],
   "stats_missing": [],
