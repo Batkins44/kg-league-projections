@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-06T16:00:20+00:00",
- "fetched_at_central": "2026-12-06T10:00-06:00",
+ "fetched_at_utc": "2026-12-06T16:30:16+00:00",
+ "fetched_at_central": "2026-12-06T10:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "198.55",
-   "projected": "258.63"
+   "projected": "268.16"
   },
   "opponent": {
    "name": "Adrian's Astounding Team",
@@ -80,11 +80,12 @@
     "injury_note": null
    },
    {
-    "name": "Joel Farabee",
-    "player_key": "477.p.7912",
-    "nhl_team": "CGY",
+    "name": "Rickard Rakell",
+    "player_key": "477.p.5391",
+    "nhl_team": "PIT",
     "position_type": "P",
     "eligible": [
+     "C",
      "LW",
      "RW",
      "Util"
@@ -94,13 +95,11 @@
     "injury_note": null
    },
    {
-    "name": "Rickard Rakell",
-    "player_key": "477.p.5391",
-    "nhl_team": "PIT",
+    "name": "Ivan Demidov",
+    "player_key": "477.p.32790",
+    "nhl_team": "MTL",
     "position_type": "P",
     "eligible": [
-     "C",
-     "LW",
      "RW",
      "Util"
     ],
@@ -161,9 +160,9 @@
     "injury_note": null
    },
    {
-    "name": "Timo Meier",
-    "player_key": "477.p.6751",
-    "nhl_team": "NJ",
+    "name": "Beckett Sennecke",
+    "player_key": "477.p.32779",
+    "nhl_team": "ANA",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -175,11 +174,12 @@
     "injury_note": null
    },
    {
-    "name": "Ivan Demidov",
-    "player_key": "477.p.32790",
-    "nhl_team": "MTL",
+    "name": "Joel Farabee",
+    "player_key": "477.p.7912",
+    "nhl_team": "CGY",
     "position_type": "P",
     "eligible": [
+     "LW",
      "RW",
      "Util"
     ],
@@ -188,9 +188,9 @@
     "injury_note": null
    },
    {
-    "name": "Beckett Sennecke",
-    "player_key": "477.p.32779",
-    "nhl_team": "ANA",
+    "name": "Timo Meier",
+    "player_key": "477.p.6751",
+    "nhl_team": "NJ",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -350,11 +350,12 @@
     "injury_note": null
    },
    {
-    "name": "Joel Farabee",
-    "player_key": "477.p.7912",
-    "nhl_team": "CGY",
+    "name": "Rickard Rakell",
+    "player_key": "477.p.5391",
+    "nhl_team": "PIT",
     "position_type": "P",
     "eligible": [
+     "C",
      "LW",
      "RW",
      "Util"
@@ -364,13 +365,11 @@
     "injury_note": null
    },
    {
-    "name": "Rickard Rakell",
-    "player_key": "477.p.5391",
-    "nhl_team": "PIT",
+    "name": "Ivan Demidov",
+    "player_key": "477.p.32790",
+    "nhl_team": "MTL",
     "position_type": "P",
     "eligible": [
-     "C",
-     "LW",
      "RW",
      "Util"
     ],
@@ -431,9 +430,9 @@
     "injury_note": null
    },
    {
-    "name": "Timo Meier",
-    "player_key": "477.p.6751",
-    "nhl_team": "NJ",
+    "name": "Beckett Sennecke",
+    "player_key": "477.p.32779",
+    "nhl_team": "ANA",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -445,11 +444,12 @@
     "injury_note": null
    },
    {
-    "name": "Ivan Demidov",
-    "player_key": "477.p.32790",
-    "nhl_team": "MTL",
+    "name": "Joel Farabee",
+    "player_key": "477.p.7912",
+    "nhl_team": "CGY",
     "position_type": "P",
     "eligible": [
+     "LW",
      "RW",
      "Util"
     ],
@@ -458,9 +458,9 @@
     "injury_note": null
    },
    {
-    "name": "Beckett Sennecke",
-    "player_key": "477.p.32779",
-    "nhl_team": "ANA",
+    "name": "Timo Meier",
+    "player_key": "477.p.6751",
+    "nhl_team": "NJ",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -573,7 +573,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "191.45"
+   "projected": "193.65"
   },
   "opponent": {
    "name": "Kauf's it up",
