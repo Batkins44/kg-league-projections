@@ -1,8 +1,8 @@
 {
- "built_at_utc": "2026-12-05T18:42:06+00:00",
- "fetched_at_utc": "2026-12-05T18:42:02+00:00",
- "players": 890,
- "new_players": 536,
+ "built_at_utc": "2026-12-06T18:36:53+00:00",
+ "fetched_at_utc": "2026-12-06T18:36:50+00:00",
+ "players": 893,
+ "new_players": 539,
  "unmatched_prior": [
   "Rasmus Sandin",
   "Frederik Andersen",
@@ -17,7 +17,7 @@
   "unmatched": 7,
   "alias": 1
  },
- "team_gp_min": 26,
+ "team_gp_min": 27,
  "team_gp_max": 32,
  "goalie_ga_points": -1.0
 }
