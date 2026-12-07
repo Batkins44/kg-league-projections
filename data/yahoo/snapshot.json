@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-07T14:00:27+00:00",
- "fetched_at_central": "2026-12-07T08:00-06:00",
+ "fetched_at_utc": "2026-12-07T14:30:21+00:00",
+ "fetched_at_central": "2026-12-07T08:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -21,7 +21,7 @@
   "opponent": {
    "name": "Kauf's it up",
    "points": "0.00",
-   "projected": "185.07"
+   "projected": "235.26"
   }
  },
  "lineup": {
@@ -104,7 +104,7 @@
      "IR+"
     ],
     "slot": "RW",
-    "status": "O",
+    "status": "DTD",
     "injury_note": "Undisclosed"
    },
    {
@@ -372,7 +372,7 @@
      "IR+"
     ],
     "slot": "RW",
-    "status": "O",
+    "status": "DTD",
     "injury_note": "Undisclosed"
    },
    {
@@ -792,7 +792,7 @@
      "Util",
      "IR+"
     ],
-    "status": "O",
+    "status": "DTD",
     "injury_note": "Lower Body"
    },
    {
