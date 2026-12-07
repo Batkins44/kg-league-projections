@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-07T17:00:22+00:00",
- "fetched_at_central": "2026-12-07T11:00-06:00",
+ "fetched_at_utc": "2026-12-07T17:30:19+00:00",
+ "fetched_at_central": "2026-12-07T11:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "177.13"
+   "projected": "175.10"
   },
   "opponent": {
    "name": "Kauf's it up",
@@ -27,9 +27,9 @@
  "lineup": {
   "2026-12-07": [
    {
-    "name": "Joel Eriksson Ek",
-    "player_key": "477.p.6762",
-    "nhl_team": "MIN",
+    "name": "Adam Fantilli",
+    "player_key": "477.p.30546",
+    "nhl_team": "CBJ",
     "position_type": "P",
     "eligible": [
      "C",
@@ -40,9 +40,9 @@
     "injury_note": null
    },
    {
-    "name": "Adam Fantilli",
-    "player_key": "477.p.30546",
-    "nhl_team": "CBJ",
+    "name": "Bo Horvat",
+    "player_key": "477.p.5988",
+    "nhl_team": "NYI",
     "position_type": "P",
     "eligible": [
      "C",
@@ -174,6 +174,19 @@
     "injury_note": null
    },
    {
+    "name": "Joel Eriksson Ek",
+    "player_key": "477.p.6762",
+    "nhl_team": "MIN",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Seth Jarvis",
     "player_key": "477.p.8653",
     "nhl_team": "CAR",
@@ -195,19 +208,6 @@
     "eligible": [
      "LW",
      "RW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Bo Horvat",
-    "player_key": "477.p.5988",
-    "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "C",
      "Util"
     ],
     "slot": "BN",
@@ -295,9 +295,9 @@
   ],
   "2026-12-08": [
    {
-    "name": "Joel Eriksson Ek",
-    "player_key": "477.p.6762",
-    "nhl_team": "MIN",
+    "name": "Adam Fantilli",
+    "player_key": "477.p.30546",
+    "nhl_team": "CBJ",
     "position_type": "P",
     "eligible": [
      "C",
@@ -308,9 +308,9 @@
     "injury_note": null
    },
    {
-    "name": "Adam Fantilli",
-    "player_key": "477.p.30546",
-    "nhl_team": "CBJ",
+    "name": "Bo Horvat",
+    "player_key": "477.p.5988",
+    "nhl_team": "NYI",
     "position_type": "P",
     "eligible": [
      "C",
@@ -442,6 +442,19 @@
     "injury_note": null
    },
    {
+    "name": "Joel Eriksson Ek",
+    "player_key": "477.p.6762",
+    "nhl_team": "MIN",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Seth Jarvis",
     "player_key": "477.p.8653",
     "nhl_team": "CAR",
@@ -463,19 +476,6 @@
     "eligible": [
      "LW",
      "RW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Bo Horvat",
-    "player_key": "477.p.5988",
-    "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "C",
      "Util"
     ],
     "slot": "BN",
@@ -569,7 +569,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "167.98"
+   "projected": "172.23"
   },
   "opponent": {
    "name": "Christopher's Swag Team",
