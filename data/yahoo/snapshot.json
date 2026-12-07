@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-07T22:00:20+00:00",
- "fetched_at_central": "2026-12-07T16:00-06:00",
+ "fetched_at_utc": "2026-12-07T22:30:18+00:00",
+ "fetched_at_central": "2026-12-07T16:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -574,7 +574,7 @@
   "opponent": {
    "name": "Christopher's Swag Team",
    "points": "0.00",
-   "projected": "185.34"
+   "projected": "185.28"
   }
  },
  "free_agents": {
@@ -586,19 +586,6 @@
     "position_type": "P",
     "eligible": [
      "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Arseny Gritsyuk",
-    "player_key": "477.p.30885",
-    "nhl_team": "NJ",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
      "Util"
     ],
     "status": null,
@@ -889,6 +876,18 @@
     "position_type": "P",
     "eligible": [
      "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Matt Coronato",
+    "player_key": "477.p.30145",
+    "nhl_team": "CGY",
+    "position_type": "P",
+    "eligible": [
+     "RW",
      "Util"
     ],
     "status": null,
