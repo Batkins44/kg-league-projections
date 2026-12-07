@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-07T09:00:18+00:00",
- "fetched_at_central": "2026-12-07T03:00-06:00",
+ "fetched_at_utc": "2026-12-07T09:30:18+00:00",
+ "fetched_at_central": "2026-12-07T03:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -580,6 +580,18 @@
  "free_agents": {
   "skaters": [
    {
+    "name": "Ryan O'Reilly",
+    "player_key": "477.p.4786",
+    "nhl_team": "NSH",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Arseny Gritsyuk",
     "player_key": "477.p.30885",
     "nhl_team": "NJ",
@@ -587,18 +599,6 @@
     "eligible": [
      "LW",
      "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Ryan O'Reilly",
-    "player_key": "477.p.4786",
-    "nhl_team": "NSH",
-    "position_type": "P",
-    "eligible": [
-     "C",
      "Util"
     ],
     "status": null,
@@ -649,6 +649,19 @@
     "nhl_team": "TOR",
     "position_type": "P",
     "eligible": [
+     "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Morgan Barron",
+    "player_key": "477.p.7689",
+    "nhl_team": "WPG",
+    "position_type": "P",
+    "eligible": [
+     "C",
      "LW",
      "Util"
     ],
@@ -707,6 +720,18 @@
     "injury_note": null
    },
    {
+    "name": "Jordan Eberle",
+    "player_key": "477.p.4498",
+    "nhl_team": "SEA",
+    "position_type": "P",
+    "eligible": [
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "JJ Peterka",
     "player_key": "477.p.8674",
     "nhl_team": "BOS",
@@ -726,18 +751,6 @@
     "position_type": "P",
     "eligible": [
      "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Jordan Eberle",
-    "player_key": "477.p.4498",
-    "nhl_team": "SEA",
-    "position_type": "P",
-    "eligible": [
      "RW",
      "Util"
     ],
@@ -783,6 +796,18 @@
     "injury_note": "Lower Body"
    },
    {
+    "name": "Tristan Luneau",
+    "player_key": "477.p.9321",
+    "nhl_team": "ANA",
+    "position_type": "P",
+    "eligible": [
+     "D",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Emmitt Finnie",
     "player_key": "477.p.30680",
     "nhl_team": "DET",
@@ -809,9 +834,9 @@
     "injury_note": null
    },
    {
-    "name": "Morgan Barron",
-    "player_key": "477.p.7689",
-    "nhl_team": "WPG",
+    "name": "Tommy Novak",
+    "player_key": "477.p.6827",
+    "nhl_team": "PIT",
     "position_type": "P",
     "eligible": [
      "C",
@@ -858,38 +883,12 @@
     "injury_note": null
    },
    {
-    "name": "Tommy Novak",
-    "player_key": "477.p.6827",
-    "nhl_team": "PIT",
+    "name": "Mason McTavish",
+    "player_key": "477.p.8879",
+    "nhl_team": "STL",
     "position_type": "P",
     "eligible": [
      "C",
-     "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Matt Coronato",
-    "player_key": "477.p.30145",
-    "nhl_team": "CGY",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Martin Pospisil",
-    "player_key": "477.p.8002",
-    "nhl_team": "CGY",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "RW",
      "Util"
     ],
     "status": null,
