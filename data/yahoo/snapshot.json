@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-07T05:30:18+00:00",
- "fetched_at_central": "2026-12-06T23:30-06:00",
+ "fetched_at_utc": "2026-12-07T06:00:19+00:00",
+ "fetched_at_central": "2026-12-07T00:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -25,7 +25,7 @@
   }
  },
  "lineup": {
-  "2026-12-06": [
+  "2026-12-07": [
    {
     "name": "Joel Eriksson Ek",
     "player_key": "477.p.6762",
@@ -293,7 +293,7 @@
     "injury_note": null
    }
   ],
-  "2026-12-07": [
+  "2026-12-08": [
    {
     "name": "Joel Eriksson Ek",
     "player_key": "477.p.6762",
@@ -569,12 +569,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "171.07"
+   "projected": "179.10"
   },
   "opponent": {
    "name": "Kauf's it up",
    "points": "0.00",
-   "projected": "184.15"
+   "projected": "183.02"
   }
  },
  "free_agents": {
@@ -1036,7 +1036,7 @@
   ]
  },
  "goalie_appearances": {
-  "count": 5,
+  "count": 6,
   "minimum": 3,
   "by_day": [
    {
@@ -1070,6 +1070,12 @@
     "date": "2026-12-05",
     "goalies": [
      "Karel Vejmelka"
+    ]
+   },
+   {
+    "date": "2026-12-06",
+    "goalies": [
+     "Justus Annunen"
     ]
    }
   ],
