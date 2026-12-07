@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-07T16:30:20+00:00",
- "fetched_at_central": "2026-12-07T10:30-06:00",
+ "fetched_at_utc": "2026-12-07T17:00:22+00:00",
+ "fetched_at_central": "2026-12-07T11:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "175.95"
+   "projected": "177.13"
   },
   "opponent": {
    "name": "Kauf's it up",
@@ -241,7 +241,7 @@
      "IR+"
     ],
     "slot": "IR+",
-    "status": "DTD",
+    "status": "O",
     "injury_note": "Upper Body"
    },
    {
@@ -509,7 +509,7 @@
      "IR+"
     ],
     "slot": "IR+",
-    "status": "DTD",
+    "status": "O",
     "injury_note": "Upper Body"
    },
    {
