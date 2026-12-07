@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-07T23:00:27+00:00",
- "fetched_at_central": "2026-12-07T17:00-06:00",
+ "fetched_at_utc": "2026-12-07T23:30:18+00:00",
+ "fetched_at_central": "2026-12-07T17:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "5.00",
-   "projected": "174.97"
+   "projected": "168.74"
   },
   "opponent": {
    "name": "Kauf's it up",
@@ -53,9 +53,9 @@
     "injury_note": null
    },
    {
-    "name": "Kyle Connor",
-    "player_key": "477.p.6759",
-    "nhl_team": "WPG",
+    "name": "Zach Benson",
+    "player_key": "477.p.30549",
+    "nhl_team": "BUF",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -66,12 +66,13 @@
     "injury_note": null
    },
    {
-    "name": "Zach Benson",
-    "player_key": "477.p.30549",
-    "nhl_team": "BUF",
+    "name": "Timo Meier",
+    "player_key": "477.p.6751",
+    "nhl_team": "NJ",
     "position_type": "P",
     "eligible": [
      "LW",
+     "RW",
      "Util"
     ],
     "slot": "LW",
@@ -174,6 +175,19 @@
     "injury_note": null
    },
    {
+    "name": "Kyle Connor",
+    "player_key": "477.p.6759",
+    "nhl_team": "WPG",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Joel Eriksson Ek",
     "player_key": "477.p.6762",
     "nhl_team": "MIN",
@@ -190,20 +204,6 @@
     "name": "Seth Jarvis",
     "player_key": "477.p.8653",
     "nhl_team": "CAR",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Timo Meier",
-    "player_key": "477.p.6751",
-    "nhl_team": "NJ",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -321,9 +321,9 @@
     "injury_note": null
    },
    {
-    "name": "Kyle Connor",
-    "player_key": "477.p.6759",
-    "nhl_team": "WPG",
+    "name": "Zach Benson",
+    "player_key": "477.p.30549",
+    "nhl_team": "BUF",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -334,12 +334,13 @@
     "injury_note": null
    },
    {
-    "name": "Zach Benson",
-    "player_key": "477.p.30549",
-    "nhl_team": "BUF",
+    "name": "Timo Meier",
+    "player_key": "477.p.6751",
+    "nhl_team": "NJ",
     "position_type": "P",
     "eligible": [
      "LW",
+     "RW",
      "Util"
     ],
     "slot": "LW",
@@ -442,6 +443,19 @@
     "injury_note": null
    },
    {
+    "name": "Kyle Connor",
+    "player_key": "477.p.6759",
+    "nhl_team": "WPG",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Joel Eriksson Ek",
     "player_key": "477.p.6762",
     "nhl_team": "MIN",
@@ -458,20 +472,6 @@
     "name": "Seth Jarvis",
     "player_key": "477.p.8653",
     "nhl_team": "CAR",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Timo Meier",
-    "player_key": "477.p.6751",
-    "nhl_team": "NJ",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -569,7 +569,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "171.89"
+   "projected": "173.83"
   },
   "opponent": {
    "name": "Christopher's Swag Team",
@@ -858,18 +858,6 @@
     "injury_note": null
    },
    {
-    "name": "Connor Brown",
-    "player_key": "477.p.5846",
-    "nhl_team": "NJ",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Mason McTavish",
     "player_key": "477.p.8879",
     "nhl_team": "STL",
@@ -887,6 +875,19 @@
     "nhl_team": "CGY",
     "position_type": "P",
     "eligible": [
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Michael Amadio",
+    "player_key": "477.p.6458",
+    "nhl_team": "OTT",
+    "position_type": "P",
+    "eligible": [
+     "LW",
      "RW",
      "Util"
     ],
