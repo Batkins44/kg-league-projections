@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-08T15:00:25+00:00",
- "fetched_at_central": "2026-12-08T09:00-06:00",
+ "fetched_at_utc": "2026-12-08T15:30:21+00:00",
+ "fetched_at_central": "2026-12-08T09:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -925,17 +925,6 @@
     "injury_note": null
    },
    {
-    "name": "Arturs Silovs",
-    "player_key": "477.p.8433",
-    "nhl_team": "PIT",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Joseph Woll",
     "player_key": "477.p.7170",
     "nhl_team": "PHI",
@@ -1035,6 +1024,19 @@
     ],
     "status": null,
     "injury_note": null
+   },
+   {
+    "name": "Dan Vladar",
+    "player_key": "477.p.6817",
+    "nhl_team": "PHI",
+    "position_type": "G",
+    "eligible": [
+     "G",
+     "IR",
+     "IR+"
+    ],
+    "status": "IR",
+    "injury_note": "Lower Body"
    }
   ]
  },
