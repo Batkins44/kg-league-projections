@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-08T16:30:21+00:00",
- "fetched_at_central": "2026-12-08T10:30-06:00",
+ "fetched_at_utc": "2026-12-08T17:00:24+00:00",
+ "fetched_at_central": "2026-12-08T11:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -21,7 +21,7 @@
   "opponent": {
    "name": "Kauf's it up",
    "points": "18.05",
-   "projected": "229.02"
+   "projected": "207.45"
   }
  },
  "lineup": {
@@ -786,18 +786,6 @@
     "injury_note": null
    },
    {
-    "name": "William Karlsson",
-    "player_key": "477.p.5421",
-    "nhl_team": "VGK",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Mason Marchment",
     "player_key": "477.p.7066",
     "nhl_team": "SJ",
@@ -894,6 +882,19 @@
     "position_type": "P",
     "eligible": [
      "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Martin Pospisil",
+    "player_key": "477.p.8002",
+    "nhl_team": "CGY",
+    "position_type": "P",
+    "eligible": [
+     "C",
      "RW",
      "Util"
     ],
