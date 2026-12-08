@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-08T14:00:29+00:00",
- "fetched_at_central": "2026-12-08T08:00-06:00",
+ "fetched_at_utc": "2026-12-08T14:30:20+00:00",
+ "fetched_at_central": "2026-12-08T08:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "27.00",
-   "projected": "167.33"
+   "projected": "234.27"
   },
   "opponent": {
    "name": "Kauf's it up",
@@ -26,19 +26,6 @@
  },
  "lineup": {
   "2026-12-08": [
-   {
-    "name": "Adam Fantilli",
-    "player_key": "477.p.30546",
-    "nhl_team": "CBJ",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "slot": "C",
-    "status": null,
-    "injury_note": null
-   },
    {
     "name": "Bo Horvat",
     "player_key": "477.p.5988",
@@ -53,9 +40,22 @@
     "injury_note": null
    },
    {
-    "name": "Zach Benson",
-    "player_key": "477.p.30549",
-    "nhl_team": "BUF",
+    "name": "Joel Eriksson Ek",
+    "player_key": "477.p.6762",
+    "nhl_team": "MIN",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "slot": "C",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Kyle Connor",
+    "player_key": "477.p.6759",
+    "nhl_team": "WPG",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -66,9 +66,9 @@
     "injury_note": null
    },
    {
-    "name": "Timo Meier",
-    "player_key": "477.p.6751",
-    "nhl_team": "NJ",
+    "name": "Seth Jarvis",
+    "player_key": "477.p.8653",
+    "nhl_team": "CAR",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -175,22 +175,9 @@
     "injury_note": null
    },
    {
-    "name": "Kyle Connor",
-    "player_key": "477.p.6759",
-    "nhl_team": "WPG",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Joel Eriksson Ek",
-    "player_key": "477.p.6762",
-    "nhl_team": "MIN",
+    "name": "Adam Fantilli",
+    "player_key": "477.p.30546",
+    "nhl_team": "CBJ",
     "position_type": "P",
     "eligible": [
      "C",
@@ -201,9 +188,22 @@
     "injury_note": null
    },
    {
-    "name": "Seth Jarvis",
-    "player_key": "477.p.8653",
-    "nhl_team": "CAR",
+    "name": "Zach Benson",
+    "player_key": "477.p.30549",
+    "nhl_team": "BUF",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Timo Meier",
+    "player_key": "477.p.6751",
+    "nhl_team": "NJ",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -241,25 +241,13 @@
      "IR+"
     ],
     "slot": "IR+",
-    "status": "O",
+    "status": "DTD",
     "injury_note": "Upper Body"
    },
    {
-    "name": "Karel Vejmelka",
-    "player_key": "477.p.6887",
-    "nhl_team": "UTA",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "slot": "G",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Justus Annunen",
-    "player_key": "477.p.7962",
-    "nhl_team": "NSH",
+    "name": "Dustin Wolf",
+    "player_key": "477.p.8489",
+    "nhl_team": "CGY",
     "position_type": "G",
     "eligible": [
      "G"
@@ -276,14 +264,26 @@
     "eligible": [
      "G"
     ],
+    "slot": "G",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Justus Annunen",
+    "player_key": "477.p.7962",
+    "nhl_team": "NSH",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
     "slot": "BN",
     "status": null,
     "injury_note": null
    },
    {
-    "name": "Dustin Wolf",
-    "player_key": "477.p.8489",
-    "nhl_team": "CGY",
+    "name": "Karel Vejmelka",
+    "player_key": "477.p.6887",
+    "nhl_team": "UTA",
     "position_type": "G",
     "eligible": [
      "G"
@@ -295,19 +295,6 @@
   ],
   "2026-12-09": [
    {
-    "name": "Adam Fantilli",
-    "player_key": "477.p.30546",
-    "nhl_team": "CBJ",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "slot": "C",
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Bo Horvat",
     "player_key": "477.p.5988",
     "nhl_team": "NYI",
@@ -321,12 +308,26 @@
     "injury_note": null
    },
    {
-    "name": "Zach Benson",
-    "player_key": "477.p.30549",
-    "nhl_team": "BUF",
+    "name": "Joel Eriksson Ek",
+    "player_key": "477.p.6762",
+    "nhl_team": "MIN",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "slot": "C",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Seth Jarvis",
+    "player_key": "477.p.8653",
+    "nhl_team": "CAR",
     "position_type": "P",
     "eligible": [
      "LW",
+     "RW",
      "Util"
     ],
     "slot": "LW",
@@ -456,9 +457,9 @@
     "injury_note": null
    },
    {
-    "name": "Joel Eriksson Ek",
-    "player_key": "477.p.6762",
-    "nhl_team": "MIN",
+    "name": "Adam Fantilli",
+    "player_key": "477.p.30546",
+    "nhl_team": "CBJ",
     "position_type": "P",
     "eligible": [
      "C",
@@ -469,13 +470,12 @@
     "injury_note": null
    },
    {
-    "name": "Seth Jarvis",
-    "player_key": "477.p.8653",
-    "nhl_team": "CAR",
+    "name": "Zach Benson",
+    "player_key": "477.p.30549",
+    "nhl_team": "BUF",
     "position_type": "P",
     "eligible": [
      "LW",
-     "RW",
      "Util"
     ],
     "slot": "BN",
@@ -509,20 +509,8 @@
      "IR+"
     ],
     "slot": "IR+",
-    "status": "O",
+    "status": "DTD",
     "injury_note": "Upper Body"
-   },
-   {
-    "name": "Karel Vejmelka",
-    "player_key": "477.p.6887",
-    "nhl_team": "UTA",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "slot": "G",
-    "status": null,
-    "injury_note": null
    },
    {
     "name": "Justus Annunen",
@@ -537,9 +525,21 @@
     "injury_note": null
    },
    {
-    "name": "Pyotr Kochetkov",
-    "player_key": "477.p.8314",
-    "nhl_team": "CAR",
+    "name": "Dustin Wolf",
+    "player_key": "477.p.8489",
+    "nhl_team": "CGY",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
+    "slot": "G",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Karel Vejmelka",
+    "player_key": "477.p.6887",
+    "nhl_team": "UTA",
     "position_type": "G",
     "eligible": [
      "G"
@@ -549,9 +549,9 @@
     "injury_note": null
    },
    {
-    "name": "Dustin Wolf",
-    "player_key": "477.p.8489",
-    "nhl_team": "CGY",
+    "name": "Pyotr Kochetkov",
+    "player_key": "477.p.8314",
+    "nhl_team": "CAR",
     "position_type": "G",
     "eligible": [
      "G"
@@ -569,7 +569,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "178.23"
+   "projected": "174.81"
   },
   "opponent": {
    "name": "Christopher's Swag Team",
@@ -855,7 +855,7 @@
      "Util",
      "IR+"
     ],
-    "status": "O",
+    "status": "DTD",
     "injury_note": "Upper Body"
    },
    {
