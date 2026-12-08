@@ -1,11 +1,11 @@
 {
- "fetched_at_utc": "2026-12-08T14:30:20+00:00",
- "fetched_at_central": "2026-12-08T08:30-06:00",
+ "fetched_at_utc": "2026-12-08T15:00:25+00:00",
+ "fetched_at_central": "2026-12-08T09:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
   "waiver_priority": 6,
-  "adds_this_week": "0",
+  "adds_this_week": "1",
   "adds_max": 5
  },
  "week": 11,
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "27.00",
-   "projected": "234.27"
+   "projected": "249.53"
   },
   "opponent": {
    "name": "Kauf's it up",
@@ -27,9 +27,9 @@
  "lineup": {
   "2026-12-08": [
    {
-    "name": "Bo Horvat",
-    "player_key": "477.p.5988",
-    "nhl_team": "NYI",
+    "name": "Joel Eriksson Ek",
+    "player_key": "477.p.6762",
+    "nhl_team": "MIN",
     "position_type": "P",
     "eligible": [
      "C",
@@ -40,12 +40,14 @@
     "injury_note": null
    },
    {
-    "name": "Joel Eriksson Ek",
-    "player_key": "477.p.6762",
-    "nhl_team": "MIN",
+    "name": "Rickard Rakell",
+    "player_key": "477.p.5391",
+    "nhl_team": "PIT",
     "position_type": "P",
     "eligible": [
      "C",
+     "LW",
+     "RW",
      "Util"
     ],
     "slot": "C",
@@ -80,21 +82,6 @@
     "injury_note": null
    },
    {
-    "name": "Rickard Rakell",
-    "player_key": "477.p.5391",
-    "nhl_team": "PIT",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "slot": "RW",
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Ivan Demidov",
     "player_key": "477.p.32790",
     "nhl_team": "MTL",
@@ -107,6 +94,20 @@
     "slot": "RW",
     "status": "DTD",
     "injury_note": "Undisclosed"
+   },
+   {
+    "name": "Will Cuylle",
+    "player_key": "477.p.8699",
+    "nhl_team": "NYR",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "slot": "RW",
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Jake Sanderson",
@@ -171,6 +172,19 @@
      "Util"
     ],
     "slot": "Util",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Bo Horvat",
+    "player_key": "477.p.5988",
+    "nhl_team": "NYI",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "slot": "BN",
     "status": null,
     "injury_note": null
    },
@@ -265,18 +279,6 @@
      "G"
     ],
     "slot": "G",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Justus Annunen",
-    "player_key": "477.p.7962",
-    "nhl_team": "NSH",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "slot": "BN",
     "status": null,
     "injury_note": null
    },
@@ -295,9 +297,9 @@
   ],
   "2026-12-09": [
    {
-    "name": "Bo Horvat",
-    "player_key": "477.p.5988",
-    "nhl_team": "NYI",
+    "name": "Joel Eriksson Ek",
+    "player_key": "477.p.6762",
+    "nhl_team": "MIN",
     "position_type": "P",
     "eligible": [
      "C",
@@ -308,12 +310,14 @@
     "injury_note": null
    },
    {
-    "name": "Joel Eriksson Ek",
-    "player_key": "477.p.6762",
-    "nhl_team": "MIN",
+    "name": "Rickard Rakell",
+    "player_key": "477.p.5391",
+    "nhl_team": "PIT",
     "position_type": "P",
     "eligible": [
      "C",
+     "LW",
+     "RW",
      "Util"
     ],
     "slot": "C",
@@ -349,21 +353,6 @@
     "injury_note": null
    },
    {
-    "name": "Rickard Rakell",
-    "player_key": "477.p.5391",
-    "nhl_team": "PIT",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "slot": "RW",
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Ivan Demidov",
     "player_key": "477.p.32790",
     "nhl_team": "MTL",
@@ -376,6 +365,20 @@
     "slot": "RW",
     "status": "DTD",
     "injury_note": "Undisclosed"
+   },
+   {
+    "name": "Will Cuylle",
+    "player_key": "477.p.8699",
+    "nhl_team": "NYR",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "slot": "RW",
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Jake Sanderson",
@@ -457,6 +460,19 @@
     "injury_note": null
    },
    {
+    "name": "Bo Horvat",
+    "player_key": "477.p.5988",
+    "nhl_team": "NYI",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Adam Fantilli",
     "player_key": "477.p.30546",
     "nhl_team": "CBJ",
@@ -513,9 +529,9 @@
     "injury_note": "Upper Body"
    },
    {
-    "name": "Justus Annunen",
-    "player_key": "477.p.7962",
-    "nhl_team": "NSH",
+    "name": "Dustin Wolf",
+    "player_key": "477.p.8489",
+    "nhl_team": "CGY",
     "position_type": "G",
     "eligible": [
      "G"
@@ -525,9 +541,9 @@
     "injury_note": null
    },
    {
-    "name": "Dustin Wolf",
-    "player_key": "477.p.8489",
-    "nhl_team": "CGY",
+    "name": "Pyotr Kochetkov",
+    "player_key": "477.p.8314",
+    "nhl_team": "CAR",
     "position_type": "G",
     "eligible": [
      "G"
@@ -547,18 +563,6 @@
     "slot": "BN",
     "status": null,
     "injury_note": null
-   },
-   {
-    "name": "Pyotr Kochetkov",
-    "player_key": "477.p.8314",
-    "nhl_team": "CAR",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
    }
   ]
  },
@@ -569,7 +573,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "174.81"
+   "projected": "174.73"
   },
   "opponent": {
    "name": "Christopher's Swag Team",
@@ -586,19 +590,6 @@
     "position_type": "P",
     "eligible": [
      "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Will Cuylle",
-    "player_key": "477.p.8699",
-    "nhl_team": "NYR",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
      "Util"
     ],
     "status": null,
@@ -820,18 +811,6 @@
     "injury_note": "Lower Body"
    },
    {
-    "name": "Tristan Luneau",
-    "player_key": "477.p.9321",
-    "nhl_team": "ANA",
-    "position_type": "P",
-    "eligible": [
-     "D",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Emmitt Finnie",
     "player_key": "477.p.30680",
     "nhl_team": "DET",
@@ -891,6 +870,31 @@
     "position_type": "P",
     "eligible": [
      "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Matt Coronato",
+    "player_key": "477.p.30145",
+    "nhl_team": "CGY",
+    "position_type": "P",
+    "eligible": [
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Michael Amadio",
+    "player_key": "477.p.6458",
+    "nhl_team": "OTT",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
      "Util"
     ],
     "status": null,
