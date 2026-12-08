@@ -3,7 +3,7 @@ Adin Hill,VGK,15,14,9,327,35,0,0.903,90.10,6.01
 Akira Schmid,FLA,13,12,6,292,37,0,0.888,68.60,5.28
 Alex Lyon,BUF,5,4,0,122,14,0,0.897,22.60,4.52
 Alex Nedeljkovic,SJS,12,12,5,317,47,0,0.871,63.10,5.26
-Andrei Vasilevskiy,TBL,21,21,13,451,51,0,0.898,123.30,5.87
+Andrei Vasilevskiy,TBL,22,22,13,470,53,0,0.899,127.00,5.77
 Anthony Stolarz,TOR,15,15,8,387,40,0,0.906,100.10,6.67
 Anton Forsberg,LAK,11,10,2,255,27,0,0.904,55.50,5.05
 Arsenii Sergeev,CGY,1,1,0,29,5,0,0.853,3.70,3.70
@@ -17,7 +17,7 @@ Casey DeSmith,DAL,8,7,2,147,21,0,0.875,29.10,3.64
 Charlie Lindgren,WSH,8,6,3,157,28,0,0.849,28.10,3.51
 Clay Stevenson,WSH,6,5,2,122,17,0,0.878,25.60,4.27
 Colten Ellis,BUF,10,9,4,200,29,1,0.873,46.00,4.60
-Connor Hellebuyck,NJD,14,14,12,318,31,1,0.911,103.40,7.39
+Connor Hellebuyck,NJD,15,15,13,339,33,1,0.911,110.70,7.38
 Cooper Black,FLA,1,1,0,18,3,0,0.857,2.40,2.40
 Dan Vladar,PHI,15,15,5,344,48,0,0.880,70.20,4.68
 Daniil Tarasov,DET,13,11,4,290,25,2,0.921,80.00,6.15
@@ -27,7 +27,7 @@ Devin Cooley,CGY,14,14,6,354,38,0,0.903,86.20,6.16
 Devon Levi,EDM,18,18,14,436,49,1,0.901,126.80,7.04
 Drew Commesso,CHI,4,3,2,93,8,0,0.921,25.90,6.47
 Dustin Wolf,CGY,18,16,6,418,61,0,0.873,82.40,4.58
-Dylan Garand,NYR,18,16,8,390,41,1,0.905,103.00,5.72
+Dylan Garand,NYR,19,16,8,398,43,1,0.902,103.40,5.44
 Filip Gustavsson,MIN,3,3,2,57,6,0,0.905,17.10,5.70
 Igor Shesterkin,NYR,5,5,3,101,8,0,0.927,31.30,6.26
 Ilya Nabokov,COL,1,1,1,27,1,0,0.964,10.10,10.10
@@ -40,12 +40,12 @@ Jakub Dobes,MTL,12,12,4,254,41,0,0.861,47.20,3.93
 James Reimer,NYR,1,1,0,5,3,0,0.625,-1.50,-1.50
 Jeremy Swayman,BOS,21,21,12,508,57,1,0.899,134.40,6.40
 Jesper Wallstedt,MIN,26,26,18,621,58,0,0.915,182.30,7.01
-Jet Greaves,CBJ,13,12,3,291,37,1,0.887,62.30,4.79
+Jet Greaves,CBJ,14,13,4,325,39,1,0.893,73.50,5.25
 Joel Hofer,STL,21,21,12,552,48,3,0.920,162.60,7.74
 Joey Daccord,SEA,17,14,6,348,49,0,0.877,73.40,4.32
 John Gibson,DET,17,17,5,326,52,1,0.862,63.80,3.75
 Jonas Johansson,OTT,4,4,1,89,16,0,0.848,13.70,3.42
-Joonas Korpisalo,NYR,7,7,4,197,19,1,0.912,55.10,7.87
+Joonas Korpisalo,NYR,8,8,4,220,26,1,0.894,55.00,6.88
 Jordan Binnington,STL,9,9,4,242,41,0,0.855,43.60,4.84
 Joseph Woll,PHI,17,17,5,423,53,0,0.889,88.90,5.23
 Justus Annunen,NSH,9,8,5,195,29,0,0.871,44.50,4.94
@@ -53,9 +53,9 @@ Juuse Saros,NSH,22,21,10,572,53,2,0.915,154.60,7.03
 Karel Vejmelka,UTA,21,20,10,450,65,3,0.875,109.00,5.19
 Kevin Lankinen,VAN,12,10,1,238,51,0,0.826,23.40,1.95
 Laurent Brossoit,ANA,8,8,5,174,26,1,0.870,44.20,5.52
-Leevi Merilainen,VAN,22,20,4,556,76,0,0.880,102.80,4.67
+Leevi Merilainen,VAN,23,21,4,574,79,0,0.879,105.20,4.57
 Linus Ullmark,OTT,18,18,15,403,30,1,0.931,138.90,7.72
-Logan Thompson,WSH,20,20,10,449,58,1,0.886,109.70,5.48
+Logan Thompson,WSH,21,21,11,466,60,1,0.886,115.80,5.51
 Lukas Dostal,ANA,17,16,6,343,59,0,0.853,61.90,3.64
 Mackenzie Blackwood,COL,20,19,14,464,48,2,0.906,139.20,6.96
 Matt Murray,NSH,1,1,0,18,2,0,0.900,3.40,3.40
