@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-08T09:00:21+00:00",
- "fetched_at_central": "2026-12-08T03:00-06:00",
+ "fetched_at_utc": "2026-12-08T09:30:18+00:00",
+ "fetched_at_central": "2026-12-08T03:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -618,9 +618,35 @@
     "injury_note": null
    },
    {
+    "name": "Boone Jenner",
+    "player_key": "477.p.5405",
+    "nhl_team": "WSH",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Viktor Arvidsson",
     "player_key": "477.p.6480",
     "nhl_team": "DET",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Luke Evangelista",
+    "player_key": "477.p.8682",
+    "nhl_team": "NJ",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -656,9 +682,21 @@
     "injury_note": null
    },
    {
-    "name": "Matvei Michkov",
-    "player_key": "477.p.30548",
-    "nhl_team": "PHI",
+    "name": "Tye Kartye",
+    "player_key": "477.p.9207",
+    "nhl_team": "NYR",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Gabriel Landeskog",
+    "player_key": "477.p.5363",
+    "nhl_team": "COL",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -681,6 +719,19 @@
     "injury_note": null
    },
    {
+    "name": "Matvei Michkov",
+    "player_key": "477.p.30548",
+    "nhl_team": "PHI",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Simon Holmstrom",
     "player_key": "477.p.8301",
     "nhl_team": "NYI",
@@ -694,13 +745,12 @@
     "injury_note": null
    },
    {
-    "name": "Boone Jenner",
-    "player_key": "477.p.5405",
-    "nhl_team": "WSH",
+    "name": "Charlie Coyle",
+    "player_key": "477.p.4988",
+    "nhl_team": "CBJ",
     "position_type": "P",
     "eligible": [
      "C",
-     "LW",
      "Util"
     ],
     "status": null,
@@ -732,13 +782,13 @@
     "injury_note": null
    },
    {
-    "name": "Gabriel Landeskog",
-    "player_key": "477.p.5363",
-    "nhl_team": "COL",
+    "name": "Brayden Schenn",
+    "player_key": "477.p.4685",
+    "nhl_team": "NYI",
     "position_type": "P",
     "eligible": [
+     "C",
      "LW",
-     "RW",
      "Util"
     ],
     "status": null,
@@ -751,19 +801,6 @@
     "position_type": "P",
     "eligible": [
      "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Brayden Schenn",
-    "player_key": "477.p.4685",
-    "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "LW",
      "Util"
     ],
     "status": null,
@@ -808,6 +845,20 @@
     "injury_note": null
    },
    {
+    "name": "Jake DeBrusk",
+    "player_key": "477.p.6756",
+    "nhl_team": "VAN",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util",
+     "IR+"
+    ],
+    "status": "O",
+    "injury_note": "Upper Body"
+   },
+   {
     "name": "Tyson Foerster",
     "player_key": "477.p.8663",
     "nhl_team": "PHI",
@@ -834,61 +885,12 @@
     "injury_note": null
    },
    {
-    "name": "Tye Kartye",
-    "player_key": "477.p.9207",
-    "nhl_team": "NYR",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Charlie Coyle",
-    "player_key": "477.p.4988",
-    "nhl_team": "CBJ",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Mason McTavish",
     "player_key": "477.p.8879",
     "nhl_team": "STL",
     "position_type": "P",
     "eligible": [
      "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Matt Coronato",
-    "player_key": "477.p.30145",
-    "nhl_team": "CGY",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Michael Amadio",
-    "player_key": "477.p.6458",
-    "nhl_team": "OTT",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
      "Util"
     ],
     "status": null,
@@ -998,6 +1000,17 @@
     "injury_note": null
    },
    {
+    "name": "Jet Greaves",
+    "player_key": "477.p.9118",
+    "nhl_team": "CBJ",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Joey Daccord",
     "player_key": "477.p.6941",
     "nhl_team": "SEA",
@@ -1018,19 +1031,6 @@
     ],
     "status": null,
     "injury_note": null
-   },
-   {
-    "name": "Dan Vladar",
-    "player_key": "477.p.6817",
-    "nhl_team": "PHI",
-    "position_type": "G",
-    "eligible": [
-     "G",
-     "IR",
-     "IR+"
-    ],
-    "status": "IR",
-    "injury_note": "Lower Body"
    }
   ]
  },
