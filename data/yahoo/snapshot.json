@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-09T22:30:18+00:00",
- "fetched_at_central": "2026-12-09T16:30-06:00",
+ "fetched_at_utc": "2026-12-09T23:00:23+00:00",
+ "fetched_at_central": "2026-12-09T17:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -983,17 +983,6 @@
     "injury_note": "Upper Body"
    },
    {
-    "name": "Sergei Bobrovsky",
-    "player_key": "477.p.4901",
-    "nhl_team": "TOR",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Nico Daws",
     "player_key": "477.p.8722",
     "nhl_team": "WPG",
@@ -1030,6 +1019,17 @@
     "name": "Joey Daccord",
     "player_key": "477.p.6941",
     "nhl_team": "SEA",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Jake Allen",
+    "player_key": "477.p.4589",
+    "nhl_team": "NJ",
     "position_type": "G",
     "eligible": [
      "G"
