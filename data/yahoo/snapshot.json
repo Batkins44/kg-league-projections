@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-10T22:00:23+00:00",
- "fetched_at_central": "2026-12-10T16:00-06:00",
+ "fetched_at_utc": "2026-12-10T22:30:20+00:00",
+ "fetched_at_central": "2026-12-10T16:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -956,17 +956,6 @@
     "injury_note": null
    },
    {
-    "name": "Brandon Bussi",
-    "player_key": "477.p.9238",
-    "nhl_team": "CAR",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Daniil Tarasov",
     "player_key": "477.p.7601",
     "nhl_team": "DET",
@@ -1027,6 +1016,17 @@
     "name": "Joey Daccord",
     "player_key": "477.p.6941",
     "nhl_team": "SEA",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Jake Allen",
+    "player_key": "477.p.4589",
+    "nhl_team": "NJ",
     "position_type": "G",
     "eligible": [
      "G"
