@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-10T16:30:19+00:00",
- "fetched_at_central": "2026-12-10T10:30-06:00",
+ "fetched_at_utc": "2026-12-10T17:00:21+00:00",
+ "fetched_at_central": "2026-12-10T11:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -21,7 +21,7 @@
   "opponent": {
    "name": "Kauf's it up",
    "points": "111.30",
-   "projected": "230.46"
+   "projected": "224.78"
   }
  },
  "lineup": {
@@ -584,19 +584,6 @@
  "free_agents": {
   "skaters": [
    {
-    "name": "Joel Farabee",
-    "player_key": "477.p.7912",
-    "nhl_team": "CGY",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Brock Boeser",
     "player_key": "477.p.6765",
     "nhl_team": "VAN",
@@ -604,18 +591,6 @@
     "eligible": [
      "LW",
      "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Ryan O'Reilly",
-    "player_key": "477.p.4786",
-    "nhl_team": "NSH",
-    "position_type": "P",
-    "eligible": [
-     "C",
      "Util"
     ],
     "status": null,
@@ -893,6 +868,31 @@
     "position_type": "P",
     "eligible": [
      "D",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Anton Lundell",
+    "player_key": "477.p.8652",
+    "nhl_team": "FLA",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Emmitt Finnie",
+    "player_key": "477.p.30680",
+    "nhl_team": "DET",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "LW",
      "Util"
     ],
     "status": null,
