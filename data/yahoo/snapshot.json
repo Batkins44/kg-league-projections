@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-10T14:00:21+00:00",
- "fetched_at_central": "2026-12-10T08:00-06:00",
+ "fetched_at_utc": "2026-12-10T14:16:24+00:00",
+ "fetched_at_central": "2026-12-10T08:16-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "72.45",
-   "projected": "245.87"
+   "projected": "251.47"
   },
   "opponent": {
    "name": "Kauf's it up",
@@ -40,9 +40,9 @@
     "injury_note": null
    },
    {
-    "name": "Adam Fantilli",
-    "player_key": "477.p.30546",
-    "nhl_team": "CBJ",
+    "name": "Bo Horvat",
+    "player_key": "477.p.5988",
+    "nhl_team": "NYI",
     "position_type": "P",
     "eligible": [
      "C",
@@ -94,18 +94,18 @@
     "injury_note": null
    },
    {
-    "name": "Ivan Demidov",
-    "player_key": "477.p.32790",
-    "nhl_team": "MTL",
+    "name": "Beckett Sennecke",
+    "player_key": "477.p.32779",
+    "nhl_team": "ANA",
     "position_type": "P",
     "eligible": [
+     "LW",
      "RW",
-     "Util",
-     "IR+"
+     "Util"
     ],
     "slot": "RW",
-    "status": "DTD",
-    "injury_note": "Undisclosed"
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Jake Sanderson",
@@ -160,16 +160,43 @@
     "injury_note": null
    },
    {
-    "name": "Beckett Sennecke",
-    "player_key": "477.p.32779",
-    "nhl_team": "ANA",
+    "name": "Adam Fantilli",
+    "player_key": "477.p.30546",
+    "nhl_team": "CBJ",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "slot": "Util",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Ivan Demidov",
+    "player_key": "477.p.32790",
+    "nhl_team": "MTL",
+    "position_type": "P",
+    "eligible": [
+     "RW",
+     "Util",
+     "IR+"
+    ],
+    "slot": "BN",
+    "status": "DTD",
+    "injury_note": "Undisclosed"
+   },
+   {
+    "name": "Timo Meier",
+    "player_key": "477.p.6751",
+    "nhl_team": "NJ",
     "position_type": "P",
     "eligible": [
      "LW",
      "RW",
      "Util"
     ],
-    "slot": "Util",
+    "slot": "BN",
     "status": null,
     "injury_note": null
    },
@@ -188,20 +215,6 @@
     "injury_note": null
    },
    {
-    "name": "Timo Meier",
-    "player_key": "477.p.6751",
-    "nhl_team": "NJ",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Will Cuylle",
     "player_key": "477.p.8699",
     "nhl_team": "NYR",
@@ -209,19 +222,6 @@
     "eligible": [
      "LW",
      "RW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Bo Horvat",
-    "player_key": "477.p.5988",
-    "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "C",
      "Util"
     ],
     "slot": "BN",
