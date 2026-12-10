@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-10T09:00:31+00:00",
- "fetched_at_central": "2026-12-10T03:00-06:00",
+ "fetched_at_utc": "2026-12-10T09:30:22+00:00",
+ "fetched_at_central": "2026-12-10T03:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -635,6 +635,18 @@
     "injury_note": null
    },
    {
+    "name": "Neal Pionk",
+    "player_key": "477.p.7498",
+    "nhl_team": "WPG",
+    "position_type": "P",
+    "eligible": [
+     "D",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Matvei Michkov",
     "player_key": "477.p.30548",
     "nhl_team": "PHI",
@@ -642,6 +654,18 @@
     "eligible": [
      "LW",
      "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Easton Cowan",
+    "player_key": "477.p.30184",
+    "nhl_team": "TOR",
+    "position_type": "P",
+    "eligible": [
+     "LW",
      "Util"
     ],
     "status": null,
@@ -668,18 +692,6 @@
     "eligible": [
      "LW",
      "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Easton Cowan",
-    "player_key": "477.p.30184",
-    "nhl_team": "TOR",
-    "position_type": "P",
-    "eligible": [
-     "LW",
      "Util"
     ],
     "status": null,
@@ -837,6 +849,18 @@
     "injury_note": null
    },
    {
+    "name": "Mason Marchment",
+    "player_key": "477.p.7066",
+    "nhl_team": "SJ",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Tommy Novak",
     "player_key": "477.p.6827",
     "nhl_team": "PIT",
@@ -850,55 +874,29 @@
     "injury_note": null
    },
    {
-    "name": "Anton Lundell",
-    "player_key": "477.p.8652",
-    "nhl_team": "FLA",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Mason Marchment",
-    "player_key": "477.p.7066",
+    "name": "Tyler Toffoli",
+    "player_key": "477.p.5020",
     "nhl_team": "SJ",
     "position_type": "P",
     "eligible": [
      "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Emmitt Finnie",
-    "player_key": "477.p.30680",
-    "nhl_team": "DET",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Jake DeBrusk",
-    "player_key": "477.p.6756",
-    "nhl_team": "VAN",
-    "position_type": "P",
-    "eligible": [
-     "LW",
      "RW",
-     "Util",
-     "IR+"
+     "Util"
     ],
-    "status": "DTD",
-    "injury_note": "Upper Body"
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Dmitry Orlov",
+    "player_key": "477.p.5254",
+    "nhl_team": "SJ",
+    "position_type": "P",
+    "eligible": [
+     "D",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
    }
   ],
   "goalies": [
@@ -950,6 +948,17 @@
     "name": "Tristan Jarry",
     "player_key": "477.p.6024",
     "nhl_team": "EDM",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Brandon Bussi",
+    "player_key": "477.p.9238",
+    "nhl_team": "CAR",
     "position_type": "G",
     "eligible": [
      "G"
@@ -1018,17 +1027,6 @@
     "name": "Joey Daccord",
     "player_key": "477.p.6941",
     "nhl_team": "SEA",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Jake Allen",
-    "player_key": "477.p.4589",
-    "nhl_team": "NJ",
     "position_type": "G",
     "eligible": [
      "G"
