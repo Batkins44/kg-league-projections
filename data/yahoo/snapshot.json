@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-11T08:30:19+00:00",
- "fetched_at_central": "2026-12-11T02:30-06:00",
+ "fetched_at_utc": "2026-12-11T09:00:31+00:00",
+ "fetched_at_central": "2026-12-11T03:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "176.40",
-   "projected": "248.21"
+   "projected": "248.46"
   },
   "opponent": {
    "name": "Kauf's it up",
@@ -573,12 +573,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "175.86"
+   "projected": "183.36"
   },
   "opponent": {
    "name": "Christopher's Swag Team",
    "points": "0.00",
-   "projected": "200.93"
+   "projected": "204.77"
   }
  },
  "free_agents": {
@@ -901,6 +901,17 @@
   ],
   "goalies": [
    {
+    "name": "Darcy Kuemper",
+    "player_key": "477.p.5336",
+    "nhl_team": "LA",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Leevi Meriläinen",
     "player_key": "477.p.8709",
     "nhl_team": "VAN",
@@ -1016,17 +1027,6 @@
     "name": "Joey Daccord",
     "player_key": "477.p.6941",
     "nhl_team": "SEA",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Jake Allen",
-    "player_key": "477.p.4589",
-    "nhl_team": "NJ",
     "position_type": "G",
     "eligible": [
      "G"
