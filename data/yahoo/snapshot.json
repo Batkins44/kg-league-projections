@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-11T16:00:22+00:00",
- "fetched_at_central": "2026-12-11T10:00-06:00",
+ "fetched_at_utc": "2026-12-11T16:30:28+00:00",
+ "fetched_at_central": "2026-12-11T10:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "176.40",
-   "projected": "242.22"
+   "projected": "247.55"
   },
   "opponent": {
    "name": "Kauf's it up",
@@ -364,18 +364,18 @@
     "injury_note": null
    },
    {
-    "name": "Ivan Demidov",
-    "player_key": "477.p.32790",
-    "nhl_team": "MTL",
+    "name": "Timo Meier",
+    "player_key": "477.p.6751",
+    "nhl_team": "NJ",
     "position_type": "P",
     "eligible": [
+     "LW",
      "RW",
-     "Util",
-     "IR+"
+     "Util"
     ],
     "slot": "RW",
-    "status": "DTD",
-    "injury_note": "Undisclosed"
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Jake Sanderson",
@@ -444,6 +444,20 @@
     "injury_note": null
    },
    {
+    "name": "Ivan Demidov",
+    "player_key": "477.p.32790",
+    "nhl_team": "MTL",
+    "position_type": "P",
+    "eligible": [
+     "RW",
+     "Util",
+     "IR+"
+    ],
+    "slot": "BN",
+    "status": "DTD",
+    "injury_note": "Undisclosed"
+   },
+   {
     "name": "Bo Horvat",
     "player_key": "477.p.5988",
     "nhl_team": "NYI",
@@ -474,20 +488,6 @@
     "name": "Will Cuylle",
     "player_key": "477.p.8699",
     "nhl_team": "NYR",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Timo Meier",
-    "player_key": "477.p.6751",
-    "nhl_team": "NJ",
     "position_type": "P",
     "eligible": [
      "LW",
