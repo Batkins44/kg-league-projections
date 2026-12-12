@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-12T01:00:28+00:00",
- "fetched_at_central": "2026-12-11T19:00-06:00",
+ "fetched_at_utc": "2026-12-12T01:30:24+00:00",
+ "fetched_at_central": "2026-12-11T19:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -15,7 +15,7 @@
   "status": "midevent",
   "me": {
    "name": "Ben's Slutty Team",
-   "points": "191.65",
+   "points": "192.40",
    "projected": "253.50"
   },
   "opponent": {
@@ -1005,12 +1005,10 @@
     "nhl_team": "SEA",
     "position_type": "G",
     "eligible": [
-     "G",
-     "IR",
-     "IR+"
+     "G"
     ],
-    "status": "IR",
-    "injury_note": "Upper Body"
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Joey Daccord",
