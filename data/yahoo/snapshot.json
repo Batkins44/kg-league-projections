@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-12T16:00:21+00:00",
- "fetched_at_central": "2026-12-12T10:00-06:00",
+ "fetched_at_utc": "2026-12-12T16:30:18+00:00",
+ "fetched_at_central": "2026-12-12T10:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -21,7 +21,7 @@
   "opponent": {
    "name": "Kauf's it up",
    "points": "171.05",
-   "projected": "223.49"
+   "projected": "231.16"
   }
  },
  "lineup": {
@@ -597,19 +597,6 @@
     "injury_note": null
    },
    {
-    "name": "Boone Jenner",
-    "player_key": "477.p.5405",
-    "nhl_team": "WSH",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Kent Johnson",
     "player_key": "477.p.8881",
     "nhl_team": "CBJ",
@@ -893,6 +880,19 @@
     "position_type": "P",
     "eligible": [
      "D",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Tyler Toffoli",
+    "player_key": "477.p.5020",
+    "nhl_team": "SJ",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
      "Util"
     ],
     "status": null,
