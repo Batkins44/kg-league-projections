@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-13T05:30:17+00:00",
- "fetched_at_central": "2026-12-12T23:30-06:00",
+ "fetched_at_utc": "2026-12-13T06:00:21+00:00",
+ "fetched_at_central": "2026-12-13T00:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -20,12 +20,12 @@
   },
   "opponent": {
    "name": "Kauf's it up",
-   "points": "209.35",
+   "points": "212.35",
    "projected": "230.34"
   }
  },
  "lineup": {
-  "2026-12-12": [
+  "2026-12-13": [
    {
     "name": "Adam Fantilli",
     "player_key": "477.p.30546",
@@ -53,12 +53,13 @@
     "injury_note": null
    },
    {
-    "name": "Kyle Connor",
-    "player_key": "477.p.6759",
-    "nhl_team": "WPG",
+    "name": "Seth Jarvis",
+    "player_key": "477.p.8653",
+    "nhl_team": "CAR",
     "position_type": "P",
     "eligible": [
      "LW",
+     "RW",
      "Util"
     ],
     "slot": "LW",
@@ -66,12 +67,13 @@
     "injury_note": null
    },
    {
-    "name": "Zach Benson",
-    "player_key": "477.p.30549",
-    "nhl_team": "BUF",
+    "name": "Will Cuylle",
+    "player_key": "477.p.8699",
+    "nhl_team": "NYR",
     "position_type": "P",
     "eligible": [
      "LW",
+     "RW",
      "Util"
     ],
     "slot": "LW",
@@ -94,18 +96,18 @@
     "injury_note": null
    },
    {
-    "name": "Timo Meier",
-    "player_key": "477.p.6751",
-    "nhl_team": "NJ",
+    "name": "Ivan Demidov",
+    "player_key": "477.p.32790",
+    "nhl_team": "MTL",
     "position_type": "P",
     "eligible": [
-     "LW",
      "RW",
-     "Util"
+     "Util",
+     "IR+"
     ],
     "slot": "RW",
-    "status": null,
-    "injury_note": null
+    "status": "O",
+    "injury_note": "Undisclosed"
    },
    {
     "name": "Jake Sanderson",
@@ -174,18 +176,30 @@
     "injury_note": null
    },
    {
-    "name": "Ivan Demidov",
-    "player_key": "477.p.32790",
-    "nhl_team": "MTL",
+    "name": "Kyle Connor",
+    "player_key": "477.p.6759",
+    "nhl_team": "WPG",
     "position_type": "P",
     "eligible": [
-     "RW",
-     "Util",
-     "IR+"
+     "LW",
+     "Util"
     ],
     "slot": "BN",
-    "status": "O",
-    "injury_note": "Undisclosed"
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Zach Benson",
+    "player_key": "477.p.30549",
+    "nhl_team": "BUF",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Bo Horvat",
@@ -201,23 +215,9 @@
     "injury_note": null
    },
    {
-    "name": "Seth Jarvis",
-    "player_key": "477.p.8653",
-    "nhl_team": "CAR",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Will Cuylle",
-    "player_key": "477.p.8699",
-    "nhl_team": "NYR",
+    "name": "Timo Meier",
+    "player_key": "477.p.6751",
+    "nhl_team": "NJ",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -295,7 +295,7 @@
     "injury_note": null
    }
   ],
-  "2026-12-13": [
+  "2026-12-14": [
    {
     "name": "Adam Fantilli",
     "player_key": "477.p.30546",
@@ -573,12 +573,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "187.59"
+   "projected": "189.14"
   },
   "opponent": {
    "name": "Christopher's Swag Team",
    "points": "0.00",
-   "projected": "220.71"
+   "projected": "221.44"
   }
  },
  "free_agents": {
@@ -1035,7 +1035,7 @@
   ]
  },
  "goalie_appearances": {
-  "count": 3,
+  "count": 4,
   "minimum": 3,
   "by_day": [
    {
@@ -1062,6 +1062,12 @@
    {
     "date": "2026-12-11",
     "goalies": []
+   },
+   {
+    "date": "2026-12-12",
+    "goalies": [
+     "Karel Vejmelka"
+    ]
    }
   ],
   "stats_missing": [],
