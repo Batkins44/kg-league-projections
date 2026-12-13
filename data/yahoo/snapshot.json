@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-13T16:00:20+00:00",
- "fetched_at_central": "2026-12-13T10:00-06:00",
+ "fetched_at_utc": "2026-12-13T16:30:18+00:00",
+ "fetched_at_central": "2026-12-13T10:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -597,19 +597,6 @@
     "injury_note": null
    },
    {
-    "name": "Kent Johnson",
-    "player_key": "477.p.8881",
-    "nhl_team": "CBJ",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Neal Pionk",
     "player_key": "477.p.7498",
     "nhl_team": "WPG",
@@ -891,6 +878,19 @@
     "nhl_team": "SJ",
     "position_type": "P",
     "eligible": [
+     "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Tommy Novak",
+    "player_key": "477.p.6827",
+    "nhl_team": "PIT",
+    "position_type": "P",
+    "eligible": [
+     "C",
      "LW",
      "Util"
     ],
