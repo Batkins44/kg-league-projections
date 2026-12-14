@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-14T00:00:19+00:00",
- "fetched_at_central": "2026-12-13T18:00-06:00",
+ "fetched_at_utc": "2026-12-14T00:30:21+00:00",
+ "fetched_at_central": "2026-12-13T18:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -15,12 +15,12 @@
   "status": "midevent",
   "me": {
    "name": "Ben's Slutty Team",
-   "points": "273.60",
+   "points": "275.35",
    "projected": "253.00"
   },
   "opponent": {
    "name": "Kauf's it up",
-   "points": "212.35",
+   "points": "213.35",
    "projected": "230.34"
   }
  },
