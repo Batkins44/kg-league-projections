@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-14T05:30:20+00:00",
- "fetched_at_central": "2026-12-13T23:30-06:00",
+ "fetched_at_utc": "2026-12-14T06:00:22+00:00",
+ "fetched_at_central": "2026-12-14T00:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -25,7 +25,7 @@
   }
  },
  "lineup": {
-  "2026-12-13": [
+  "2026-12-14": [
    {
     "name": "Adam Fantilli",
     "player_key": "477.p.30546",
@@ -295,7 +295,7 @@
     "injury_note": null
    }
   ],
-  "2026-12-14": [
+  "2026-12-15": [
    {
     "name": "Adam Fantilli",
     "player_key": "477.p.30546",
@@ -573,12 +573,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "191.82"
+   "projected": "195.26"
   },
   "opponent": {
    "name": "Christopher's Swag Team",
    "points": "0.00",
-   "projected": "310.86"
+   "projected": "317.67"
   }
  },
  "free_agents": {
@@ -1034,7 +1034,7 @@
   ]
  },
  "goalie_appearances": {
-  "count": 4,
+  "count": 5,
   "minimum": 3,
   "by_day": [
    {
@@ -1066,6 +1066,12 @@
     "date": "2026-12-12",
     "goalies": [
      "Karel Vejmelka"
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "goalies": [
+     "Pyotr Kochetkov"
     ]
    }
   ],
