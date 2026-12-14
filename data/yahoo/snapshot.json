@@ -1,27 +1,27 @@
 {
- "fetched_at_utc": "2026-12-14T07:30:20+00:00",
- "fetched_at_central": "2026-12-14T01:30-06:00",
+ "fetched_at_utc": "2026-12-14T08:00:31+00:00",
+ "fetched_at_central": "2026-12-14T02:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
   "waiver_priority": 6,
-  "adds_this_week": "1",
+  "adds_this_week": "0",
   "adds_max": 5
  },
- "week": 11,
+ "week": 12,
  "matchup": {
-  "week_start": "2026-12-07",
-  "week_end": "2026-12-13",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
   "status": "midevent",
   "me": {
    "name": "Ben's Slutty Team",
-   "points": "284.85",
-   "projected": "253.00"
+   "points": "0.00",
+   "projected": "193.37"
   },
   "opponent": {
-   "name": "Kauf's it up",
-   "points": "215.60",
-   "projected": "230.34"
+   "name": "Christopher's Swag Team",
+   "points": "0.00",
+   "projected": "316.23"
   }
  },
  "lineup": {
@@ -567,18 +567,18 @@
   ]
  },
  "next_matchup": {
-  "week_start": "2026-12-14",
-  "week_end": "2026-12-20",
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
   "status": "preevent",
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "192.84"
+   "projected": "100.69"
   },
   "opponent": {
-   "name": "Christopher's Swag Team",
+   "name": "Vacuum Cleaner",
    "points": "0.00",
-   "projected": "314.62"
+   "projected": "107.83"
   }
  },
  "free_agents": {
@@ -1034,47 +1034,9 @@
   ]
  },
  "goalie_appearances": {
-  "count": 5,
+  "count": 0,
   "minimum": 3,
-  "by_day": [
-   {
-    "date": "2026-12-07",
-    "goalies": []
-   },
-   {
-    "date": "2026-12-08",
-    "goalies": [
-     "Pyotr Kochetkov"
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "goalies": []
-   },
-   {
-    "date": "2026-12-10",
-    "goalies": [
-     "Dustin Wolf",
-     "Karel Vejmelka"
-    ]
-   },
-   {
-    "date": "2026-12-11",
-    "goalies": []
-   },
-   {
-    "date": "2026-12-12",
-    "goalies": [
-     "Karel Vejmelka"
-    ]
-   },
-   {
-    "date": "2026-12-13",
-    "goalies": [
-     "Pyotr Kochetkov"
-    ]
-   }
-  ],
+  "by_day": [],
   "stats_missing": [],
   "note": "Monday through yesterday; today's games aren't counted yet"
  },
