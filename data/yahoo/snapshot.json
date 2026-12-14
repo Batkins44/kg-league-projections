@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-14T16:30:20+00:00",
- "fetched_at_central": "2026-12-14T10:30-06:00",
+ "fetched_at_utc": "2026-12-14T17:00:24+00:00",
+ "fetched_at_central": "2026-12-14T11:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "200.76"
+   "projected": "258.03"
   },
   "opponent": {
    "name": "Christopher's Swag Team",
@@ -365,18 +365,18 @@
     "injury_note": null
    },
    {
-    "name": "Ivan Demidov",
-    "player_key": "477.p.32790",
-    "nhl_team": "MTL",
+    "name": "Seth Jarvis",
+    "player_key": "477.p.8653",
+    "nhl_team": "CAR",
     "position_type": "P",
     "eligible": [
+     "LW",
      "RW",
-     "Util",
-     "IR+"
+     "Util"
     ],
     "slot": "RW",
-    "status": "DTD",
-    "injury_note": "Undisclosed"
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Jake Sanderson",
@@ -431,13 +431,12 @@
     "injury_note": null
    },
    {
-    "name": "Beckett Sennecke",
-    "player_key": "477.p.32779",
-    "nhl_team": "ANA",
+    "name": "Bo Horvat",
+    "player_key": "477.p.5988",
+    "nhl_team": "NYI",
     "position_type": "P",
     "eligible": [
-     "LW",
-     "RW",
+     "C",
      "Util"
     ],
     "slot": "Util",
@@ -445,9 +444,23 @@
     "injury_note": null
    },
    {
-    "name": "Seth Jarvis",
-    "player_key": "477.p.8653",
-    "nhl_team": "CAR",
+    "name": "Ivan Demidov",
+    "player_key": "477.p.32790",
+    "nhl_team": "MTL",
+    "position_type": "P",
+    "eligible": [
+     "RW",
+     "Util",
+     "IR+"
+    ],
+    "slot": "BN",
+    "status": "DTD",
+    "injury_note": "Undisclosed"
+   },
+   {
+    "name": "Beckett Sennecke",
+    "player_key": "477.p.32779",
+    "nhl_team": "ANA",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -465,19 +478,6 @@
     "position_type": "P",
     "eligible": [
      "LW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Bo Horvat",
-    "player_key": "477.p.5988",
-    "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "C",
      "Util"
     ],
     "slot": "BN",
@@ -573,7 +573,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "132.80"
+   "projected": "154.76"
   },
   "opponent": {
    "name": "Vacuum Cleaner",
