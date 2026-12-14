@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-14T09:00:25+00:00",
- "fetched_at_central": "2026-12-14T03:00-06:00",
+ "fetched_at_utc": "2026-12-14T09:30:31+00:00",
+ "fetched_at_central": "2026-12-14T03:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -597,6 +597,18 @@
     "injury_note": null
    },
    {
+    "name": "Charlie Coyle",
+    "player_key": "477.p.4988",
+    "nhl_team": "CBJ",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Neal Pionk",
     "player_key": "477.p.7498",
     "nhl_team": "WPG",
@@ -622,9 +634,9 @@
     "injury_note": null
    },
    {
-    "name": "Viktor Arvidsson",
-    "player_key": "477.p.6480",
-    "nhl_team": "DET",
+    "name": "JJ Peterka",
+    "player_key": "477.p.8674",
+    "nhl_team": "BOS",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -635,12 +647,13 @@
     "injury_note": null
    },
    {
-    "name": "Charlie Coyle",
-    "player_key": "477.p.4988",
-    "nhl_team": "CBJ",
+    "name": "Viktor Arvidsson",
+    "player_key": "477.p.6480",
+    "nhl_team": "DET",
     "position_type": "P",
     "eligible": [
-     "C",
+     "LW",
+     "RW",
      "Util"
     ],
     "status": null,
@@ -660,13 +673,12 @@
     "injury_note": null
    },
    {
-    "name": "JJ Peterka",
-    "player_key": "477.p.8674",
-    "nhl_team": "BOS",
+    "name": "Easton Cowan",
+    "player_key": "477.p.30184",
+    "nhl_team": "TOR",
     "position_type": "P",
     "eligible": [
      "LW",
-     "RW",
      "Util"
     ],
     "status": null,
@@ -711,24 +723,24 @@
     "injury_note": null
    },
    {
-    "name": "Easton Cowan",
-    "player_key": "477.p.30184",
-    "nhl_team": "TOR",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Anton Lundell",
     "player_key": "477.p.8652",
     "nhl_team": "FLA",
     "position_type": "P",
     "eligible": [
      "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Tye Kartye",
+    "player_key": "477.p.9207",
+    "nhl_team": "NYR",
+    "position_type": "P",
+    "eligible": [
+     "LW",
      "Util"
     ],
     "status": null,
@@ -754,18 +766,6 @@
     "eligible": [
      "C",
      "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Tye Kartye",
-    "player_key": "477.p.9207",
-    "nhl_team": "NYR",
-    "position_type": "P",
-    "eligible": [
-     "LW",
      "Util"
     ],
     "status": null,
@@ -860,6 +860,19 @@
     "injury_note": null
    },
    {
+    "name": "Matthew Knies",
+    "player_key": "477.p.30227",
+    "nhl_team": "CBJ",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Brayden Schenn",
     "player_key": "477.p.4685",
     "nhl_team": "NYI",
@@ -878,19 +891,6 @@
     "nhl_team": "SJ",
     "position_type": "P",
     "eligible": [
-     "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Tommy Novak",
-    "player_key": "477.p.6827",
-    "nhl_team": "PIT",
-    "position_type": "P",
-    "eligible": [
-     "C",
      "LW",
      "Util"
     ],
@@ -988,6 +988,17 @@
     "injury_note": null
    },
    {
+    "name": "Jet Greaves",
+    "player_key": "477.p.9118",
+    "nhl_team": "CBJ",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Philipp Grubauer",
     "player_key": "477.p.5085",
     "nhl_team": "SEA",
@@ -1002,17 +1013,6 @@
     "name": "Sergei Murashov",
     "player_key": "477.p.30866",
     "nhl_team": "PIT",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Jet Greaves",
-    "player_key": "477.p.9118",
-    "nhl_team": "CBJ",
     "position_type": "G",
     "eligible": [
      "G"
