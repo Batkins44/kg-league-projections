@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-15T18:30:18+00:00",
- "fetched_at_central": "2026-12-15T12:30-06:00",
+ "fetched_at_utc": "2026-12-15T19:00:22+00:00",
+ "fetched_at_central": "2026-12-15T13:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -21,7 +21,7 @@
   "opponent": {
    "name": "Christopher's Swag Team",
    "points": "20.30",
-   "projected": "294.59"
+   "projected": "289.71"
   }
  },
  "lineup": {
@@ -646,19 +646,6 @@
     "injury_note": null
    },
    {
-    "name": "JJ Peterka",
-    "player_key": "477.p.8674",
-    "nhl_team": "BOS",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Viktor Arvidsson",
     "player_key": "477.p.6480",
     "nhl_team": "DET",
@@ -890,6 +877,19 @@
     "eligible": [
      "LW",
      "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Brayden Schenn",
+    "player_key": "477.p.4685",
+    "nhl_team": "NYI",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "LW",
      "Util"
     ],
     "status": null,
