@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-15T08:30:19+00:00",
- "fetched_at_central": "2026-12-15T02:30-06:00",
+ "fetched_at_utc": "2026-12-15T09:00:25+00:00",
+ "fetched_at_central": "2026-12-15T03:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "22.25",
-   "projected": "258.03"
+   "projected": "258.09"
   },
   "opponent": {
    "name": "Christopher's Swag Team",
@@ -573,16 +573,28 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "154.76"
+   "projected": "157.13"
   },
   "opponent": {
    "name": "Vacuum Cleaner",
    "points": "0.00",
-   "projected": "133.29"
+   "projected": "139.61"
   }
  },
  "free_agents": {
   "skaters": [
+   {
+    "name": "Shane Pinto",
+    "player_key": "477.p.8310",
+    "nhl_team": "OTT",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
    {
     "name": "Brock Boeser",
     "player_key": "477.p.6765",
@@ -704,6 +716,18 @@
     "position_type": "P",
     "eligible": [
      "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Jonathan Lekkerimäki",
+    "player_key": "477.p.31592",
+    "nhl_team": "VAN",
+    "position_type": "P",
+    "eligible": [
+     "RW",
      "Util"
     ],
     "status": null,
@@ -863,31 +887,6 @@
     "name": "Brayden Schenn",
     "player_key": "477.p.4685",
     "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Mason Marchment",
-    "player_key": "477.p.7066",
-    "nhl_team": "SJ",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Tommy Novak",
-    "player_key": "477.p.6827",
-    "nhl_team": "PIT",
     "position_type": "P",
     "eligible": [
      "C",
