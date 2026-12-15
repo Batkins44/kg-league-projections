@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-15T09:30:19+00:00",
- "fetched_at_central": "2026-12-15T03:30-06:00",
+ "fetched_at_utc": "2026-12-15T10:00:21+00:00",
+ "fetched_at_central": "2026-12-15T04:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -609,6 +609,19 @@
     "injury_note": null
    },
    {
+    "name": "Matvei Michkov",
+    "player_key": "477.p.30548",
+    "nhl_team": "PHI",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Charlie Coyle",
     "player_key": "477.p.4988",
     "nhl_team": "CBJ",
@@ -697,13 +710,12 @@
     "injury_note": null
    },
    {
-    "name": "Matvei Michkov",
-    "player_key": "477.p.30548",
-    "nhl_team": "PHI",
+    "name": "Anton Lundell",
+    "player_key": "477.p.8652",
+    "nhl_team": "FLA",
     "position_type": "P",
     "eligible": [
-     "LW",
-     "RW",
+     "C",
      "Util"
     ],
     "status": null,
@@ -734,18 +746,6 @@
     "injury_note": null
    },
    {
-    "name": "Anton Lundell",
-    "player_key": "477.p.8652",
-    "nhl_team": "FLA",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Tye Kartye",
     "player_key": "477.p.9207",
     "nhl_team": "NYR",
@@ -770,12 +770,12 @@
     "injury_note": null
    },
    {
-    "name": "Martin Pospisil",
-    "player_key": "477.p.8002",
-    "nhl_team": "CGY",
+    "name": "Gabriel Landeskog",
+    "player_key": "477.p.5363",
+    "nhl_team": "COL",
     "position_type": "P",
     "eligible": [
-     "C",
+     "LW",
      "RW",
      "Util"
     ],
@@ -783,12 +783,12 @@
     "injury_note": null
    },
    {
-    "name": "Gabriel Landeskog",
-    "player_key": "477.p.5363",
-    "nhl_team": "COL",
+    "name": "Martin Pospisil",
+    "player_key": "477.p.8002",
+    "nhl_team": "CGY",
     "position_type": "P",
     "eligible": [
-     "LW",
+     "C",
      "RW",
      "Util"
     ],
@@ -858,6 +858,18 @@
     "injury_note": null
    },
    {
+    "name": "Dmitry Orlov",
+    "player_key": "477.p.5254",
+    "nhl_team": "SJ",
+    "position_type": "P",
+    "eligible": [
+     "D",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Michael Brandsegg-Nygård",
     "player_key": "477.p.32791",
     "nhl_team": "DET",
@@ -878,19 +890,6 @@
     "eligible": [
      "LW",
      "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Brayden Schenn",
-    "player_key": "477.p.4685",
-    "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "LW",
      "Util"
     ],
     "status": null,
