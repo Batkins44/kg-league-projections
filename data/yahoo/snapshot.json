@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-15T23:00:20+00:00",
- "fetched_at_central": "2026-12-15T17:00-06:00",
+ "fetched_at_utc": "2026-12-15T23:30:18+00:00",
+ "fetched_at_central": "2026-12-15T17:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -21,7 +21,7 @@
   "opponent": {
    "name": "Christopher's Swag Team",
    "points": "20.30",
-   "projected": "289.71"
+   "projected": "231.83"
   }
  },
  "lineup": {
@@ -870,19 +870,6 @@
     "injury_note": null
    },
    {
-    "name": "Matthew Knies",
-    "player_key": "477.p.30227",
-    "nhl_team": "CBJ",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Brayden Schenn",
     "player_key": "477.p.4685",
     "nhl_team": "NYI",
@@ -890,6 +877,18 @@
     "eligible": [
      "C",
      "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Jamie Drysdale",
+    "player_key": "477.p.8646",
+    "nhl_team": "PHI",
+    "position_type": "P",
+    "eligible": [
+     "D",
      "Util"
     ],
     "status": null,
