@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-16T03:00:30+00:00",
- "fetched_at_central": "2026-12-15T21:00-06:00",
+ "fetched_at_utc": "2026-12-16T03:30:28+00:00",
+ "fetched_at_central": "2026-12-15T21:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -15,12 +15,12 @@
   "status": "midevent",
   "me": {
    "name": "Ben's Slutty Team",
-   "points": "43.90",
+   "points": "46.15",
    "projected": "270.60"
   },
   "opponent": {
    "name": "Christopher's Swag Team",
-   "points": "72.20",
+   "points": "73.20",
    "projected": "231.82"
   }
  },
