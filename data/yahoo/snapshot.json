@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-17T05:30:17+00:00",
- "fetched_at_central": "2026-12-16T23:30-06:00",
+ "fetched_at_utc": "2026-12-17T05:38:34+00:00",
+ "fetched_at_central": "2026-12-16T23:38-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "81.15",
-   "projected": "268.94"
+   "projected": "273.34"
   },
   "opponent": {
    "name": "Christopher's Swag Team",
@@ -472,20 +472,6 @@
     "injury_note": null
    },
    {
-    "name": "Ivan Demidov",
-    "player_key": "477.p.32790",
-    "nhl_team": "MTL",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util",
-     "IR+"
-    ],
-    "slot": "BN",
-    "status": "O",
-    "injury_note": "Undisclosed"
-   },
-   {
     "name": "Kyle Connor",
     "player_key": "477.p.6759",
     "nhl_team": "WPG",
@@ -497,6 +483,34 @@
     "slot": "BN",
     "status": null,
     "injury_note": null
+   },
+   {
+    "name": "Nikita Kucherov",
+    "player_key": "477.p.5425",
+    "nhl_team": "TB",
+    "position_type": "P",
+    "eligible": [
+     "RW",
+     "Util",
+     "IR+"
+    ],
+    "slot": "BN",
+    "status": "DTD",
+    "injury_note": "Upper Body"
+   },
+   {
+    "name": "Ivan Demidov",
+    "player_key": "477.p.32790",
+    "nhl_team": "MTL",
+    "position_type": "P",
+    "eligible": [
+     "RW",
+     "Util",
+     "IR+"
+    ],
+    "slot": "IR+",
+    "status": "O",
+    "injury_note": "Undisclosed"
    },
    {
     "name": "Brandon Hagel",
@@ -513,20 +527,6 @@
     "slot": "IR+",
     "status": "IR",
     "injury_note": "Lower Body"
-   },
-   {
-    "name": "Nikita Kucherov",
-    "player_key": "477.p.5425",
-    "nhl_team": "TB",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util",
-     "IR+"
-    ],
-    "slot": "IR+",
-    "status": "DTD",
-    "injury_note": "Upper Body"
    },
    {
     "name": "Pyotr Kochetkov",
