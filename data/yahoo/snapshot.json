@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-17T08:30:18+00:00",
- "fetched_at_central": "2026-12-17T02:30-06:00",
+ "fetched_at_utc": "2026-12-17T09:00:28+00:00",
+ "fetched_at_central": "2026-12-17T03:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "81.15",
-   "projected": "273.16"
+   "projected": "272.91"
   },
   "opponent": {
    "name": "Christopher's Swag Team",
@@ -573,7 +573,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "160.15"
+   "projected": "160.26"
   },
   "opponent": {
    "name": "Vacuum Cleaner",
@@ -733,6 +733,19 @@
     "injury_note": null
    },
    {
+    "name": "Gabriel Vilardi",
+    "player_key": "477.p.7526",
+    "nhl_team": "WPG",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Emmitt Finnie",
     "player_key": "477.p.30680",
     "nhl_team": "DET",
@@ -881,19 +894,6 @@
     ],
     "status": null,
     "injury_note": null
-   },
-   {
-    "name": "Michael Brandsegg-Nygård",
-    "player_key": "477.p.32791",
-    "nhl_team": "DET",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
    }
   ],
   "goalies": [
@@ -920,9 +920,31 @@
     "injury_note": null
    },
    {
+    "name": "Cam Talbot",
+    "player_key": "477.p.4854",
+    "nhl_team": "CBJ",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Leevi Meriläinen",
     "player_key": "477.p.8709",
     "nhl_team": "VAN",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Dustin Wolf",
+    "player_key": "477.p.8489",
+    "nhl_team": "CGY",
     "position_type": "G",
     "eligible": [
      "G"
@@ -1000,28 +1022,6 @@
     "name": "Alex Nedeljkovic",
     "player_key": "477.p.6406",
     "nhl_team": "SJ",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Daniil Tarasov",
-    "player_key": "477.p.7601",
-    "nhl_team": "DET",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Joey Daccord",
-    "player_key": "477.p.6941",
-    "nhl_team": "SEA",
     "position_type": "G",
     "eligible": [
      "G"
