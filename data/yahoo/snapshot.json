@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-17T21:00:35+00:00",
- "fetched_at_central": "2026-12-17T15:00-06:00",
+ "fetched_at_utc": "2026-12-17T21:30:44+00:00",
+ "fetched_at_central": "2026-12-17T15:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -634,19 +634,6 @@
     "injury_note": null
    },
    {
-    "name": "Viktor Arvidsson",
-    "player_key": "477.p.6480",
-    "nhl_team": "DET",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Neal Pionk",
     "player_key": "477.p.7498",
     "nhl_team": "WPG",
@@ -890,6 +877,19 @@
     "position_type": "P",
     "eligible": [
      "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Michael Brandsegg-Nygård",
+    "player_key": "477.p.32791",
+    "nhl_team": "DET",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
      "Util"
     ],
     "status": null,
