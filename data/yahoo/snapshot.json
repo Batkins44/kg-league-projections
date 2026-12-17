@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-17T09:00:28+00:00",
- "fetched_at_central": "2026-12-17T03:00-06:00",
+ "fetched_at_utc": "2026-12-17T09:30:19+00:00",
+ "fetched_at_central": "2026-12-17T03:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -609,6 +609,19 @@
     "injury_note": null
    },
    {
+    "name": "Matvei Michkov",
+    "player_key": "477.p.30548",
+    "nhl_team": "PHI",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Jordan Eberle",
     "player_key": "477.p.4498",
     "nhl_team": "SEA",
@@ -652,19 +665,6 @@
     "position_type": "P",
     "eligible": [
      "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Matvei Michkov",
-    "player_key": "477.p.30548",
-    "nhl_team": "PHI",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
      "Util"
     ],
     "status": null,
@@ -759,12 +759,12 @@
     "injury_note": null
    },
    {
-    "name": "Dylan Strome",
-    "player_key": "477.p.6745",
-    "nhl_team": "WSH",
+    "name": "Ivan Barbashev",
+    "player_key": "477.p.6402",
+    "nhl_team": "VGK",
     "position_type": "P",
     "eligible": [
-     "C",
+     "LW",
      "Util"
     ],
     "status": null,
@@ -783,11 +783,24 @@
     "injury_note": null
    },
    {
-    "name": "Ivan Barbashev",
-    "player_key": "477.p.6402",
-    "nhl_team": "VGK",
+    "name": "Dylan Strome",
+    "player_key": "477.p.6745",
+    "nhl_team": "WSH",
     "position_type": "P",
     "eligible": [
+     "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Brayden Schenn",
+    "player_key": "477.p.4685",
+    "nhl_team": "NYI",
+    "position_type": "P",
+    "eligible": [
+     "C",
      "LW",
      "Util"
     ],
@@ -802,19 +815,6 @@
     "eligible": [
      "C",
      "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Brayden Schenn",
-    "player_key": "477.p.4685",
-    "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "LW",
      "Util"
     ],
     "status": null,
@@ -920,9 +920,9 @@
     "injury_note": null
    },
    {
-    "name": "Cam Talbot",
-    "player_key": "477.p.4854",
-    "nhl_team": "CBJ",
+    "name": "Leevi Meriläinen",
+    "player_key": "477.p.8709",
+    "nhl_team": "VAN",
     "position_type": "G",
     "eligible": [
      "G"
@@ -931,9 +931,9 @@
     "injury_note": null
    },
    {
-    "name": "Leevi Meriläinen",
-    "player_key": "477.p.8709",
-    "nhl_team": "VAN",
+    "name": "Cam Talbot",
+    "player_key": "477.p.4854",
+    "nhl_team": "CBJ",
     "position_type": "G",
     "eligible": [
      "G"
