@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-17T23:30:17+00:00",
- "fetched_at_central": "2026-12-17T17:30-06:00",
+ "fetched_at_utc": "2026-12-18T00:00:31+00:00",
+ "fetched_at_central": "2026-12-17T18:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -168,12 +168,11 @@
     "position_type": "P",
     "eligible": [
      "RW",
-     "Util",
-     "IR+"
+     "Util"
     ],
     "slot": "Util",
-    "status": "DTD",
-    "injury_note": "Upper Body"
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Bo Horvat",
@@ -491,12 +490,11 @@
     "position_type": "P",
     "eligible": [
      "RW",
-     "Util",
-     "IR+"
+     "Util"
     ],
     "slot": "BN",
-    "status": "DTD",
-    "injury_note": "Upper Body"
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Brandon Hagel",
