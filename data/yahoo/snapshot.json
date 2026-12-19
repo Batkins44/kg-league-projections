@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-19T06:00:26+00:00",
- "fetched_at_central": "2026-12-19T00:00-06:00",
+ "fetched_at_utc": "2026-12-19T06:30:22+00:00",
+ "fetched_at_central": "2026-12-19T00:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -152,11 +152,12 @@
     "position_type": "P",
     "eligible": [
      "C",
-     "Util"
+     "Util",
+     "IR+"
     ],
     "slot": "Util",
-    "status": null,
-    "injury_note": null
+    "status": "DTD",
+    "injury_note": "Undisclosed"
    },
    {
     "name": "Rickard Rakell",
@@ -317,11 +318,12 @@
     "position_type": "P",
     "eligible": [
      "C",
-     "Util"
+     "Util",
+     "IR+"
     ],
     "slot": "C",
-    "status": null,
-    "injury_note": null
+    "status": "DTD",
+    "injury_note": "Undisclosed"
    },
    {
     "name": "Timo Meier",
