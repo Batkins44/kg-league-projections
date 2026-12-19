@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-19T16:00:24+00:00",
- "fetched_at_central": "2026-12-19T10:00-06:00",
+ "fetched_at_utc": "2026-12-19T16:30:22+00:00",
+ "fetched_at_central": "2026-12-19T10:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -21,7 +21,7 @@
   "opponent": {
    "name": "Christopher's Swag Team",
    "points": "166.50",
-   "projected": "300.48"
+   "projected": "304.83"
   }
  },
  "lineup": {
@@ -638,18 +638,6 @@
     "injury_note": null
    },
    {
-    "name": "Charlie Coyle",
-    "player_key": "477.p.4988",
-    "nhl_team": "CBJ",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Neal Pionk",
     "player_key": "477.p.7498",
     "nhl_team": "WPG",
@@ -893,6 +881,19 @@
     "eligible": [
      "C",
      "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Simon Holmstrom",
+    "player_key": "477.p.8301",
+    "nhl_team": "NYI",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
      "Util"
     ],
     "status": null,
