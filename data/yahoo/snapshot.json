@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-19T04:55:19+00:00",
- "fetched_at_central": "2026-12-18T22:55-06:00",
+ "fetched_at_utc": "2026-12-19T05:00:23+00:00",
+ "fetched_at_central": "2026-12-18T23:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -15,7 +15,7 @@
   "status": "midevent",
   "me": {
    "name": "Ben's Slutty Team",
-   "points": "165.40",
+   "points": "165.70",
    "projected": "275.52"
   },
   "opponent": {
