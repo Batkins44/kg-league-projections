@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-20T22:00:23+00:00",
- "fetched_at_central": "2026-12-20T16:00-06:00",
+ "fetched_at_utc": "2026-12-20T22:30:22+00:00",
+ "fetched_at_central": "2026-12-20T16:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -15,12 +15,12 @@
   "status": "midevent",
   "me": {
    "name": "Ben's Slutty Team",
-   "points": "248.75",
+   "points": "249.25",
    "projected": "295.46"
   },
   "opponent": {
    "name": "Christopher's Swag Team",
-   "points": "195.80",
+   "points": "196.30",
    "projected": "304.27"
   }
  },
@@ -993,7 +993,7 @@
      "IR+"
     ],
     "status": "O",
-    "injury_note": "Illness"
+    "injury_note": "Undisclosed"
    },
    {
     "name": "Carter Hart",
