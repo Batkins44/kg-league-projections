@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-20T14:30:20+00:00",
- "fetched_at_central": "2026-12-20T08:30-06:00",
+ "fetched_at_utc": "2026-12-20T15:00:23+00:00",
+ "fetched_at_central": "2026-12-20T09:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "247.75",
-   "projected": "293.03"
+   "projected": "295.56"
   },
   "opponent": {
    "name": "Christopher's Swag Team",
@@ -160,6 +160,19 @@
     "injury_note": null
    },
    {
+    "name": "Zach Benson",
+    "player_key": "477.p.30549",
+    "nhl_team": "BUF",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "Util"
+    ],
+    "slot": "Util",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Will Cuylle",
     "player_key": "477.p.8699",
     "nhl_team": "NYR",
@@ -169,7 +182,7 @@
      "RW",
      "Util"
     ],
-    "slot": "Util",
+    "slot": "BN",
     "status": null,
     "injury_note": null
    },
@@ -207,19 +220,6 @@
     "eligible": [
      "LW",
      "RW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Zach Benson",
-    "player_key": "477.p.30549",
-    "nhl_team": "BUF",
-    "position_type": "P",
-    "eligible": [
-     "LW",
      "Util"
     ],
     "slot": "BN",
@@ -428,6 +428,19 @@
     "injury_note": null
    },
    {
+    "name": "Zach Benson",
+    "player_key": "477.p.30549",
+    "nhl_team": "BUF",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "Util"
+    ],
+    "slot": "Util",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Will Cuylle",
     "player_key": "477.p.8699",
     "nhl_team": "NYR",
@@ -437,7 +450,7 @@
      "RW",
      "Util"
     ],
-    "slot": "Util",
+    "slot": "BN",
     "status": null,
     "injury_note": null
    },
@@ -475,19 +488,6 @@
     "eligible": [
      "LW",
      "RW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Zach Benson",
-    "player_key": "477.p.30549",
-    "nhl_team": "BUF",
-    "position_type": "P",
-    "eligible": [
-     "LW",
      "Util"
     ],
     "slot": "BN",
@@ -569,7 +569,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "172.25"
+   "projected": "174.82"
   },
   "opponent": {
    "name": "Vacuum Cleaner",
