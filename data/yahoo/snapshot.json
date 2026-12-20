@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-20T22:30:22+00:00",
- "fetched_at_central": "2026-12-20T16:30-06:00",
+ "fetched_at_utc": "2026-12-20T23:00:27+00:00",
+ "fetched_at_central": "2026-12-20T17:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -15,12 +15,12 @@
   "status": "midevent",
   "me": {
    "name": "Ben's Slutty Team",
-   "points": "249.25",
+   "points": "249.75",
    "projected": "295.46"
   },
   "opponent": {
    "name": "Christopher's Swag Team",
-   "points": "196.30",
+   "points": "196.80",
    "projected": "304.27"
   }
  },
@@ -50,8 +50,8 @@
      "IR+"
     ],
     "slot": "C",
-    "status": "DTD",
-    "injury_note": "Undisclosed"
+    "status": "O",
+    "injury_note": "Lower Body"
    },
    {
     "name": "Timo Meier",
@@ -318,8 +318,8 @@
      "IR+"
     ],
     "slot": "C",
-    "status": "DTD",
-    "injury_note": "Undisclosed"
+    "status": "O",
+    "injury_note": "Lower Body"
    },
    {
     "name": "Timo Meier",
