@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-20T04:00:25+00:00",
- "fetched_at_central": "2026-12-19T22:00-06:00",
+ "fetched_at_utc": "2026-12-20T04:30:26+00:00",
+ "fetched_at_central": "2026-12-19T22:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -998,10 +998,11 @@
     "nhl_team": "WPG",
     "position_type": "G",
     "eligible": [
-     "G"
+     "G",
+     "IR+"
     ],
-    "status": null,
-    "injury_note": null
+    "status": "DTD",
+    "injury_note": "Illness"
    },
    {
     "name": "Tristan Jarry",
