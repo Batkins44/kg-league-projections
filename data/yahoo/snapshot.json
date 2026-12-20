@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-20T05:30:24+00:00",
- "fetched_at_central": "2026-12-19T23:30-06:00",
+ "fetched_at_utc": "2026-12-20T06:00:26+00:00",
+ "fetched_at_central": "2026-12-20T00:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -25,20 +25,7 @@
   }
  },
  "lineup": {
-  "2026-12-19": [
-   {
-    "name": "Joel Eriksson Ek",
-    "player_key": "477.p.6762",
-    "nhl_team": "MIN",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "slot": "C",
-    "status": null,
-    "injury_note": null
-   },
+  "2026-12-20": [
    {
     "name": "Adam Fantilli",
     "player_key": "477.p.30546",
@@ -51,6 +38,20 @@
     "slot": "C",
     "status": null,
     "injury_note": null
+   },
+   {
+    "name": "Bo Horvat",
+    "player_key": "477.p.5988",
+    "nhl_team": "NYI",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util",
+     "IR+"
+    ],
+    "slot": "C",
+    "status": "DTD",
+    "injury_note": "Undisclosed"
    },
    {
     "name": "Timo Meier",
@@ -80,12 +81,11 @@
     "injury_note": null
    },
    {
-    "name": "Seth Jarvis",
-    "player_key": "477.p.8653",
-    "nhl_team": "CAR",
+    "name": "Nikita Kucherov",
+    "player_key": "477.p.5425",
+    "nhl_team": "TB",
     "position_type": "P",
     "eligible": [
-     "LW",
      "RW",
      "Util"
     ],
@@ -94,11 +94,12 @@
     "injury_note": null
    },
    {
-    "name": "Nikita Kucherov",
-    "player_key": "477.p.5425",
-    "nhl_team": "TB",
+    "name": "Beckett Sennecke",
+    "player_key": "477.p.32779",
+    "nhl_team": "ANA",
     "position_type": "P",
     "eligible": [
+     "LW",
      "RW",
      "Util"
     ],
@@ -159,6 +160,33 @@
     "injury_note": null
    },
    {
+    "name": "Will Cuylle",
+    "player_key": "477.p.8699",
+    "nhl_team": "NYR",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "slot": "Util",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Joel Eriksson Ek",
+    "player_key": "477.p.6762",
+    "nhl_team": "MIN",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Dylan Strome",
     "player_key": "477.p.6745",
     "nhl_team": "WSH",
@@ -167,28 +195,14 @@
      "C",
      "Util"
     ],
-    "slot": "Util",
+    "slot": "BN",
     "status": null,
     "injury_note": null
    },
    {
-    "name": "Bo Horvat",
-    "player_key": "477.p.5988",
-    "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util",
-     "IR+"
-    ],
-    "slot": "BN",
-    "status": "DTD",
-    "injury_note": "Undisclosed"
-   },
-   {
-    "name": "Beckett Sennecke",
-    "player_key": "477.p.32779",
-    "nhl_team": "ANA",
+    "name": "Seth Jarvis",
+    "player_key": "477.p.8653",
+    "nhl_team": "CAR",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -206,20 +220,6 @@
     "position_type": "P",
     "eligible": [
      "LW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Will Cuylle",
-    "player_key": "477.p.8699",
-    "nhl_team": "NYR",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
      "Util"
     ],
     "slot": "BN",
@@ -293,7 +293,7 @@
     "injury_note": null
    }
   ],
-  "2026-12-20": [
+  "2026-12-21": [
    {
     "name": "Adam Fantilli",
     "player_key": "477.p.30546",
@@ -1029,7 +1029,7 @@
   ]
  },
  "goalie_appearances": {
-  "count": 5,
+  "count": 7,
   "minimum": 3,
   "by_day": [
    {
@@ -1059,6 +1059,13 @@
     "date": "2026-12-18",
     "goalies": [
      "Pyotr Kochetkov"
+    ]
+   },
+   {
+    "date": "2026-12-19",
+    "goalies": [
+     "Karel Vejmelka",
+     "Jet Greaves"
     ]
    }
   ],
