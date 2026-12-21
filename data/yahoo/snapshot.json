@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-21T21:30:23+00:00",
- "fetched_at_central": "2026-12-21T15:30-06:00",
+ "fetched_at_utc": "2026-12-21T22:00:25+00:00",
+ "fetched_at_central": "2026-12-21T16:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -667,10 +667,11 @@
     "eligible": [
      "LW",
      "RW",
-     "Util"
+     "Util",
+     "IR+"
     ],
-    "status": null,
-    "injury_note": null
+    "status": "O",
+    "injury_note": "Upper Body"
    },
    {
     "name": "Neal Pionk",
