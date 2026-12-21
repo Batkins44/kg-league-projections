@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-21T01:30:21+00:00",
- "fetched_at_central": "2026-12-20T19:30-06:00",
+ "fetched_at_utc": "2026-12-21T02:00:24+00:00",
+ "fetched_at_central": "2026-12-20T20:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -15,12 +15,12 @@
   "status": "midevent",
   "me": {
    "name": "Ben's Slutty Team",
-   "points": "289.50",
+   "points": "297.75",
    "projected": "290.13"
   },
   "opponent": {
    "name": "Christopher's Swag Team",
-   "points": "231.35",
+   "points": "239.25",
    "projected": "312.00"
   }
  },
@@ -74,11 +74,12 @@
     "position_type": "P",
     "eligible": [
      "LW",
-     "Util"
+     "Util",
+     "IR+"
     ],
     "slot": "LW",
-    "status": null,
-    "injury_note": null
+    "status": "DTD",
+    "injury_note": "Undisclosed"
    },
    {
     "name": "Nikita Kucherov",
@@ -342,11 +343,12 @@
     "position_type": "P",
     "eligible": [
      "LW",
-     "Util"
+     "Util",
+     "IR+"
     ],
     "slot": "LW",
-    "status": null,
-    "injury_note": null
+    "status": "DTD",
+    "injury_note": "Undisclosed"
    },
    {
     "name": "Nikita Kucherov",
@@ -569,12 +571,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "158.77"
+   "projected": "157.89"
   },
   "opponent": {
    "name": "Vacuum Cleaner",
    "points": "0.00",
-   "projected": "181.75"
+   "projected": "182.24"
   }
  },
  "free_agents": {
