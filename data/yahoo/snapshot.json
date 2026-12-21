@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-21T08:00:25+00:00",
- "fetched_at_central": "2026-12-21T02:00-06:00",
+ "fetched_at_utc": "2026-12-21T08:30:23+00:00",
+ "fetched_at_central": "2026-12-21T02:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -576,7 +576,7 @@
   "opponent": {
    "name": "Grand Marshall",
    "points": "0.00",
-   "projected": "157.52"
+   "projected": "154.05"
   }
  },
  "free_agents": {
