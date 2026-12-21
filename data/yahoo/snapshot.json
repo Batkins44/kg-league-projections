@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-21T08:30:23+00:00",
- "fetched_at_central": "2026-12-21T02:30-06:00",
+ "fetched_at_utc": "2026-12-21T09:00:41+00:00",
+ "fetched_at_central": "2026-12-21T03:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,12 +16,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "164.22"
+   "projected": "168.28"
   },
   "opponent": {
    "name": "Vacuum Cleaner",
    "points": "0.00",
-   "projected": "188.56"
+   "projected": "186.10"
   }
  },
  "lineup": {
@@ -571,16 +571,29 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "162.92"
+   "projected": "185.97"
   },
   "opponent": {
    "name": "Grand Marshall",
    "points": "0.00",
-   "projected": "154.05"
+   "projected": "164.22"
   }
  },
  "free_agents": {
   "skaters": [
+   {
+    "name": "Joel Farabee",
+    "player_key": "477.p.7912",
+    "nhl_team": "CGY",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
    {
     "name": "Shane Pinto",
     "player_key": "477.p.8310",
@@ -609,6 +622,19 @@
     "name": "Brock Boeser",
     "player_key": "477.p.6765",
     "nhl_team": "VAN",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Kent Johnson",
+    "player_key": "477.p.8881",
+    "nhl_team": "CBJ",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -770,6 +796,18 @@
     "injury_note": null
    },
    {
+    "name": "T.J. Hughes",
+    "player_key": "477.p.34096",
+    "nhl_team": "COL",
+    "position_type": "P",
+    "eligible": [
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Michael Brandsegg-Nygård",
     "player_key": "477.p.32791",
     "nhl_team": "DET",
@@ -850,43 +888,6 @@
     "position_type": "P",
     "eligible": [
      "C",
-     "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Michael McCarron",
-    "player_key": "477.p.6004",
-    "nhl_team": "MIN",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Simon Holmstrom",
-    "player_key": "477.p.8301",
-    "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Anders Lee",
-    "player_key": "477.p.5928",
-    "nhl_team": "UTA",
-    "position_type": "P",
-    "eligible": [
      "LW",
      "Util"
     ],
