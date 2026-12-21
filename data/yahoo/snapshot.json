@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-21T09:00:41+00:00",
- "fetched_at_central": "2026-12-21T03:00-06:00",
+ "fetched_at_utc": "2026-12-21T09:30:34+00:00",
+ "fetched_at_central": "2026-12-21T03:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -645,6 +645,19 @@
     "injury_note": null
    },
    {
+    "name": "Morgan Barron",
+    "player_key": "477.p.7689",
+    "nhl_team": "WPG",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Matvei Michkov",
     "player_key": "477.p.30548",
     "nhl_team": "PHI",
@@ -670,13 +683,13 @@
     "injury_note": null
    },
    {
-    "name": "Morgan Barron",
-    "player_key": "477.p.7689",
-    "nhl_team": "WPG",
+    "name": "Michael Amadio",
+    "player_key": "477.p.6458",
+    "nhl_team": "OTT",
     "position_type": "P",
     "eligible": [
-     "C",
      "LW",
+     "RW",
      "Util"
     ],
     "status": null,
@@ -686,6 +699,19 @@
     "name": "Martin Pospisil",
     "player_key": "477.p.8002",
     "nhl_team": "CGY",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Gabriel Vilardi",
+    "player_key": "477.p.7526",
+    "nhl_team": "WPG",
     "position_type": "P",
     "eligible": [
      "C",
@@ -708,13 +734,13 @@
     "injury_note": null
    },
    {
-    "name": "Gabriel Vilardi",
-    "player_key": "477.p.7526",
-    "nhl_team": "WPG",
+    "name": "Emmitt Finnie",
+    "player_key": "477.p.30680",
+    "nhl_team": "DET",
     "position_type": "P",
     "eligible": [
      "C",
-     "RW",
+     "LW",
      "Util"
     ],
     "status": null,
@@ -727,6 +753,18 @@
     "position_type": "P",
     "eligible": [
      "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Tye Kartye",
+    "player_key": "477.p.9207",
+    "nhl_team": "NYR",
+    "position_type": "P",
+    "eligible": [
+     "LW",
      "Util"
     ],
     "status": null,
@@ -746,21 +784,9 @@
     "injury_note": null
    },
    {
-    "name": "Tye Kartye",
-    "player_key": "477.p.9207",
-    "nhl_team": "NYR",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Michael Amadio",
-    "player_key": "477.p.6458",
-    "nhl_team": "OTT",
+    "name": "Michael Brandsegg-Nygård",
+    "player_key": "477.p.32791",
+    "nhl_team": "DET",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -771,9 +797,9 @@
     "injury_note": null
    },
    {
-    "name": "Emmitt Finnie",
-    "player_key": "477.p.30680",
-    "nhl_team": "DET",
+    "name": "Brayden Schenn",
+    "player_key": "477.p.4685",
+    "nhl_team": "NYI",
     "position_type": "P",
     "eligible": [
      "C",
@@ -796,11 +822,12 @@
     "injury_note": null
    },
    {
-    "name": "T.J. Hughes",
-    "player_key": "477.p.34096",
-    "nhl_team": "COL",
+    "name": "Simon Holmstrom",
+    "player_key": "477.p.8301",
+    "nhl_team": "NYI",
     "position_type": "P",
     "eligible": [
+     "LW",
      "RW",
      "Util"
     ],
@@ -808,12 +835,11 @@
     "injury_note": null
    },
    {
-    "name": "Michael Brandsegg-Nygård",
-    "player_key": "477.p.32791",
-    "nhl_team": "DET",
+    "name": "T.J. Hughes",
+    "player_key": "477.p.34096",
+    "nhl_team": "COL",
     "position_type": "P",
     "eligible": [
-     "LW",
      "RW",
      "Util"
     ],
@@ -858,37 +884,12 @@
     "injury_note": null
    },
    {
-    "name": "Ivan Barbashev",
-    "player_key": "477.p.6402",
-    "nhl_team": "VGK",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Matt Coronato",
-    "player_key": "477.p.30145",
-    "nhl_team": "CGY",
+    "name": "Kasperi Kapanen",
+    "player_key": "477.p.6388",
+    "nhl_team": "EDM",
     "position_type": "P",
     "eligible": [
      "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Brayden Schenn",
-    "player_key": "477.p.4685",
-    "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "LW",
      "Util"
     ],
     "status": null,
