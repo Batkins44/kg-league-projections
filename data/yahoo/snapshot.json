@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-21T03:30:37+00:00",
- "fetched_at_central": "2026-12-20T21:30-06:00",
+ "fetched_at_utc": "2026-12-21T04:00:29+00:00",
+ "fetched_at_central": "2026-12-20T22:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -20,7 +20,7 @@
   },
   "opponent": {
    "name": "Christopher's Swag Team",
-   "points": "254.00",
+   "points": "259.75",
    "projected": "312.00"
   }
  },
@@ -571,12 +571,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "158.32"
+   "projected": "159.28"
   },
   "opponent": {
    "name": "Vacuum Cleaner",
    "points": "0.00",
-   "projected": "182.40"
+   "projected": "182.39"
   }
  },
  "free_agents": {
