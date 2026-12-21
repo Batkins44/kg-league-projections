@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-21T16:30:22+00:00",
- "fetched_at_central": "2026-12-21T10:30-06:00",
+ "fetched_at_utc": "2026-12-21T17:00:26+00:00",
+ "fetched_at_central": "2026-12-21T11:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -21,7 +21,7 @@
   "opponent": {
    "name": "Vacuum Cleaner",
    "points": "0.00",
-   "projected": "186.10"
+   "projected": "191.43"
   }
  },
  "lineup": {
@@ -180,10 +180,11 @@
     "eligible": [
      "C",
      "Util",
+     "IR",
      "IR+"
     ],
     "slot": "BN",
-    "status": "O",
+    "status": "IR",
     "injury_note": "Lower Body"
    },
    {
@@ -476,10 +477,11 @@
     "eligible": [
      "C",
      "Util",
+     "IR",
      "IR+"
     ],
     "slot": "BN",
-    "status": "O",
+    "status": "IR",
     "injury_note": "Lower Body"
    },
    {
