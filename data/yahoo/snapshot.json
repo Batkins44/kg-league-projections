@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-22T05:30:38+00:00",
- "fetched_at_central": "2026-12-21T23:30-06:00",
+ "fetched_at_utc": "2026-12-22T06:00:29+00:00",
+ "fetched_at_central": "2026-12-22T00:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,16 +16,16 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "24.60",
-   "projected": "198.68"
+   "projected": "198.38"
   },
   "opponent": {
    "name": "Vacuum Cleaner",
    "points": "21.80",
-   "projected": "191.12"
+   "projected": "191.84"
   }
  },
  "lineup": {
-  "2026-12-21": [
+  "2026-12-22": [
    {
     "name": "Adam Fantilli",
     "player_key": "477.p.30546",
@@ -40,9 +40,9 @@
     "injury_note": null
    },
    {
-    "name": "Dylan Strome",
-    "player_key": "477.p.6745",
-    "nhl_team": "WSH",
+    "name": "Joel Eriksson Ek",
+    "player_key": "477.p.6762",
+    "nhl_team": "MIN",
     "position_type": "P",
     "eligible": [
      "C",
@@ -67,9 +67,9 @@
     "injury_note": "Undisclosed"
    },
    {
-    "name": "Seth Jarvis",
-    "player_key": "477.p.8653",
-    "nhl_team": "CAR",
+    "name": "Timo Meier",
+    "player_key": "477.p.6751",
+    "nhl_team": "NJ",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -173,6 +173,33 @@
     "injury_note": null
    },
    {
+    "name": "Dylan Strome",
+    "player_key": "477.p.6745",
+    "nhl_team": "WSH",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Seth Jarvis",
+    "player_key": "477.p.8653",
+    "nhl_team": "CAR",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Bo Horvat",
     "player_key": "477.p.5988",
     "nhl_team": "NYI",
@@ -188,20 +215,6 @@
     "injury_note": "Lower Body"
    },
    {
-    "name": "Timo Meier",
-    "player_key": "477.p.6751",
-    "nhl_team": "NJ",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Will Cuylle",
     "player_key": "477.p.8699",
     "nhl_team": "NYR",
@@ -209,19 +222,6 @@
     "eligible": [
      "LW",
      "RW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Joel Eriksson Ek",
-    "player_key": "477.p.6762",
-    "nhl_team": "MIN",
-    "position_type": "P",
-    "eligible": [
-     "C",
      "Util"
     ],
     "slot": "BN",
@@ -271,9 +271,9 @@
     "injury_note": null
    },
    {
-    "name": "Pyotr Kochetkov",
-    "player_key": "477.p.8314",
-    "nhl_team": "CAR",
+    "name": "Jet Greaves",
+    "player_key": "477.p.9118",
+    "nhl_team": "CBJ",
     "position_type": "G",
     "eligible": [
      "G"
@@ -283,9 +283,9 @@
     "injury_note": null
    },
    {
-    "name": "Jet Greaves",
-    "player_key": "477.p.9118",
-    "nhl_team": "CBJ",
+    "name": "Pyotr Kochetkov",
+    "player_key": "477.p.8314",
+    "nhl_team": "CAR",
     "position_type": "G",
     "eligible": [
      "G"
@@ -295,7 +295,7 @@
     "injury_note": null
    }
   ],
-  "2026-12-22": [
+  "2026-12-23": [
    {
     "name": "Adam Fantilli",
     "player_key": "477.p.30546",
@@ -573,12 +573,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "173.96"
+   "projected": "173.77"
   },
   "opponent": {
    "name": "Grand Marshall",
    "points": "0.00",
-   "projected": "164.36"
+   "projected": "164.25"
   }
  },
  "free_agents": {
@@ -1038,9 +1038,16 @@
   ]
  },
  "goalie_appearances": {
-  "count": 0,
+  "count": 1,
   "minimum": 3,
-  "by_day": [],
+  "by_day": [
+   {
+    "date": "2026-12-21",
+    "goalies": [
+     "Karel Vejmelka"
+    ]
+   }
+  ],
   "stats_missing": [],
   "note": "Monday through yesterday; today's games aren't counted yet"
  },
