@@ -1,11 +1,11 @@
 {
- "fetched_at_utc": "2026-12-22T18:00:29+00:00",
- "fetched_at_central": "2026-12-22T12:00-06:00",
+ "fetched_at_utc": "2026-12-22T18:30:22+00:00",
+ "fetched_at_central": "2026-12-22T12:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
   "waiver_priority": 6,
-  "adds_this_week": "0",
+  "adds_this_week": "1",
   "adds_max": 5
  },
  "week": 13,
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "24.60",
-   "projected": "198.45"
+   "projected": "202.87"
   },
   "opponent": {
    "name": "Vacuum Cleaner",
@@ -59,12 +59,11 @@
     "position_type": "P",
     "eligible": [
      "LW",
-     "Util",
-     "IR+"
+     "Util"
     ],
     "slot": "LW",
-    "status": "DTD",
-    "injury_note": "Undisclosed"
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Timo Meier",
@@ -108,19 +107,6 @@
     "injury_note": null
    },
    {
-    "name": "Jake Sanderson",
-    "player_key": "477.p.8645",
-    "nhl_team": "OTT",
-    "position_type": "P",
-    "eligible": [
-     "D",
-     "Util"
-    ],
-    "slot": "D",
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Matthew Schaefer",
     "player_key": "477.p.33423",
     "nhl_team": "NYI",
@@ -160,6 +146,19 @@
     "injury_note": null
    },
    {
+    "name": "Neal Pionk",
+    "player_key": "477.p.7498",
+    "nhl_team": "WPG",
+    "position_type": "P",
+    "eligible": [
+     "D",
+     "Util"
+    ],
+    "slot": "D",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Zach Benson",
     "player_key": "477.p.30549",
     "nhl_team": "BUF",
@@ -169,6 +168,19 @@
      "Util"
     ],
     "slot": "Util",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Jake Sanderson",
+    "player_key": "477.p.8645",
+    "nhl_team": "OTT",
+    "position_type": "P",
+    "eligible": [
+     "D",
+     "Util"
+    ],
+    "slot": "BN",
     "status": null,
     "injury_note": null
    },
@@ -200,21 +212,6 @@
     "injury_note": null
    },
    {
-    "name": "Bo Horvat",
-    "player_key": "477.p.5988",
-    "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util",
-     "IR",
-     "IR+"
-    ],
-    "slot": "BN",
-    "status": "IR",
-    "injury_note": "Lower Body"
-   },
-   {
     "name": "Will Cuylle",
     "player_key": "477.p.8699",
     "nhl_team": "NYR",
@@ -227,6 +224,21 @@
     "slot": "BN",
     "status": null,
     "injury_note": null
+   },
+   {
+    "name": "Bo Horvat",
+    "player_key": "477.p.5988",
+    "nhl_team": "NYI",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util",
+     "IR",
+     "IR+"
+    ],
+    "slot": "IR+",
+    "status": "IR",
+    "injury_note": "Lower Body"
    },
    {
     "name": "Brandon Hagel",
@@ -243,20 +255,6 @@
     "slot": "IR+",
     "status": "IR",
     "injury_note": "Lower Body"
-   },
-   {
-    "name": "Ivan Demidov",
-    "player_key": "477.p.32790",
-    "nhl_team": "MTL",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util",
-     "IR+"
-    ],
-    "slot": "IR+",
-    "status": "O",
-    "injury_note": "Undisclosed"
    },
    {
     "name": "Karel Vejmelka",
@@ -329,12 +327,11 @@
     "position_type": "P",
     "eligible": [
      "LW",
-     "Util",
-     "IR+"
+     "Util"
     ],
     "slot": "LW",
-    "status": "DTD",
-    "injury_note": "Undisclosed"
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Timo Meier",
@@ -378,19 +375,6 @@
     "injury_note": null
    },
    {
-    "name": "Jake Sanderson",
-    "player_key": "477.p.8645",
-    "nhl_team": "OTT",
-    "position_type": "P",
-    "eligible": [
-     "D",
-     "Util"
-    ],
-    "slot": "D",
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Matthew Schaefer",
     "player_key": "477.p.33423",
     "nhl_team": "NYI",
@@ -430,6 +414,19 @@
     "injury_note": null
    },
    {
+    "name": "Neal Pionk",
+    "player_key": "477.p.7498",
+    "nhl_team": "WPG",
+    "position_type": "P",
+    "eligible": [
+     "D",
+     "Util"
+    ],
+    "slot": "D",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Zach Benson",
     "player_key": "477.p.30549",
     "nhl_team": "BUF",
@@ -439,6 +436,19 @@
      "Util"
     ],
     "slot": "Util",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Jake Sanderson",
+    "player_key": "477.p.8645",
+    "nhl_team": "OTT",
+    "position_type": "P",
+    "eligible": [
+     "D",
+     "Util"
+    ],
+    "slot": "BN",
     "status": null,
     "injury_note": null
    },
@@ -470,21 +480,6 @@
     "injury_note": null
    },
    {
-    "name": "Bo Horvat",
-    "player_key": "477.p.5988",
-    "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util",
-     "IR",
-     "IR+"
-    ],
-    "slot": "BN",
-    "status": "IR",
-    "injury_note": "Lower Body"
-   },
-   {
     "name": "Will Cuylle",
     "player_key": "477.p.8699",
     "nhl_team": "NYR",
@@ -497,6 +492,21 @@
     "slot": "BN",
     "status": null,
     "injury_note": null
+   },
+   {
+    "name": "Bo Horvat",
+    "player_key": "477.p.5988",
+    "nhl_team": "NYI",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util",
+     "IR",
+     "IR+"
+    ],
+    "slot": "IR+",
+    "status": "IR",
+    "injury_note": "Lower Body"
    },
    {
     "name": "Brandon Hagel",
@@ -513,20 +523,6 @@
     "slot": "IR+",
     "status": "IR",
     "injury_note": "Lower Body"
-   },
-   {
-    "name": "Ivan Demidov",
-    "player_key": "477.p.32790",
-    "nhl_team": "MTL",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util",
-     "IR+"
-    ],
-    "slot": "IR+",
-    "status": "O",
-    "injury_note": "Undisclosed"
    },
    {
     "name": "Karel Vejmelka",
@@ -573,7 +569,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "175.79"
+   "projected": "189.45"
   },
   "opponent": {
    "name": "Grand Marshall",
@@ -697,18 +693,6 @@
     ],
     "status": "DTD",
     "injury_note": "Upper Body"
-   },
-   {
-    "name": "Neal Pionk",
-    "player_key": "477.p.7498",
-    "nhl_team": "WPG",
-    "position_type": "P",
-    "eligible": [
-     "D",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
    },
    {
     "name": "Mason McTavish",
@@ -896,6 +880,18 @@
     "eligible": [
      "C",
      "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Maxim Shabanov",
+    "player_key": "477.p.33674",
+    "nhl_team": "MIN",
+    "position_type": "P",
+    "eligible": [
+     "RW",
      "Util"
     ],
     "status": null,
