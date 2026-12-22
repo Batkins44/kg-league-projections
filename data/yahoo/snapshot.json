@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-22T08:30:23+00:00",
- "fetched_at_central": "2026-12-22T02:30-06:00",
+ "fetched_at_utc": "2026-12-22T09:00:29+00:00",
+ "fetched_at_central": "2026-12-22T03:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -21,7 +21,7 @@
   "opponent": {
    "name": "Vacuum Cleaner",
    "points": "21.80",
-   "projected": "191.58"
+   "projected": "165.68"
   }
  },
  "lineup": {
@@ -573,16 +573,29 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "173.67"
+   "projected": "175.79"
   },
   "opponent": {
    "name": "Grand Marshall",
    "points": "0.00",
-   "projected": "164.82"
+   "projected": "167.63"
   }
  },
  "free_agents": {
   "skaters": [
+   {
+    "name": "Mikael Granlund",
+    "player_key": "477.p.4969",
+    "nhl_team": "ANA",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
    {
     "name": "Joel Farabee",
     "player_key": "477.p.7912",
@@ -686,6 +699,18 @@
     "injury_note": null
    },
    {
+    "name": "Trevor Connelly",
+    "player_key": "477.p.32765",
+    "nhl_team": "VGK",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Michael Amadio",
     "player_key": "477.p.6458",
     "nhl_team": "OTT",
@@ -748,6 +773,22 @@
     ],
     "status": null,
     "injury_note": null
+   },
+   {
+    "name": "Rickard Rakell",
+    "player_key": "477.p.5391",
+    "nhl_team": "PIT",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "LW",
+     "RW",
+     "Util",
+     "IR",
+     "IR+"
+    ],
+    "status": "IR",
+    "injury_note": "Upper Body"
    },
    {
     "name": "Anton Lundell",
@@ -856,43 +897,6 @@
     "position_type": "P",
     "eligible": [
      "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Jonathan Lekkerimäki",
-    "player_key": "477.p.31592",
-    "nhl_team": "VAN",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Gabriel Landeskog",
-    "player_key": "477.p.5363",
-    "nhl_team": "COL",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Kasperi Kapanen",
-    "player_key": "477.p.6388",
-    "nhl_team": "EDM",
-    "position_type": "P",
-    "eligible": [
-     "RW",
      "Util"
     ],
     "status": null,
