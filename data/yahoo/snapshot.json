@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-23T05:48:45+00:00",
- "fetched_at_central": "2026-12-22T23:48-06:00",
+ "fetched_at_utc": "2026-12-23T06:00:27+00:00",
+ "fetched_at_central": "2026-12-23T00:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -25,7 +25,7 @@
   }
  },
  "lineup": {
-  "2026-12-22": [
+  "2026-12-23": [
    {
     "name": "Adam Fantilli",
     "player_key": "477.p.30546",
@@ -294,7 +294,7 @@
     "injury_note": null
    }
   ],
-  "2026-12-23": [
+  "2026-12-24": [
    {
     "name": "Adam Fantilli",
     "player_key": "477.p.30546",
@@ -1039,13 +1039,19 @@
   ]
  },
  "goalie_appearances": {
-  "count": 1,
+  "count": 2,
   "minimum": 3,
   "by_day": [
    {
     "date": "2026-12-21",
     "goalies": [
      "Karel Vejmelka"
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "goalies": [
+     "Jet Greaves"
     ]
    }
   ],
