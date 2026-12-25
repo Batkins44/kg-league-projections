@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-25T08:30:41+00:00",
- "fetched_at_central": "2026-12-25T02:30-06:00",
+ "fetched_at_utc": "2026-12-25T09:00:31+00:00",
+ "fetched_at_central": "2026-12-25T03:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -571,12 +571,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "196.86"
+   "projected": "203.55"
   },
   "opponent": {
    "name": "Grand Marshall",
    "points": "0.00",
-   "projected": "166.63"
+   "projected": "167.22"
   }
  },
  "free_agents": {
@@ -669,6 +669,21 @@
     ],
     "status": null,
     "injury_note": null
+   },
+   {
+    "name": "Evgeni Malkin",
+    "player_key": "477.p.3638",
+    "nhl_team": "PIT",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "LW",
+     "RW",
+     "Util",
+     "IR+"
+    ],
+    "status": "DTD",
+    "injury_note": "Upper Body"
    },
    {
     "name": "Trevor Connelly",
@@ -886,19 +901,6 @@
     ],
     "status": null,
     "injury_note": null
-   },
-   {
-    "name": "Brayden Schenn",
-    "player_key": "477.p.4685",
-    "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
    }
   ],
   "goalies": [
@@ -936,6 +938,18 @@
     ],
     "status": null,
     "injury_note": null
+   },
+   {
+    "name": "Ukko-Pekka Luukkonen",
+    "player_key": "477.p.7569",
+    "nhl_team": "BUF",
+    "position_type": "G",
+    "eligible": [
+     "G",
+     "IR+"
+    ],
+    "status": "DTD",
+    "injury_note": "Lower Body"
    },
    {
     "name": "Cam Talbot",
@@ -1019,17 +1033,6 @@
     "name": "Sergei Murashov",
     "player_key": "477.p.30866",
     "nhl_team": "PIT",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Michael DiPietro",
-    "player_key": "477.p.7579",
-    "nhl_team": "BOS",
     "position_type": "G",
     "eligible": [
      "G"
