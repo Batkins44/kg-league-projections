@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-25T05:44:22+00:00",
- "fetched_at_central": "2026-12-24T23:44-06:00",
+ "fetched_at_utc": "2026-12-25T06:00:25+00:00",
+ "fetched_at_central": "2026-12-25T00:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -25,7 +25,7 @@
   }
  },
  "lineup": {
-  "2026-12-24": [
+  "2026-12-25": [
    {
     "name": "Adam Fantilli",
     "player_key": "477.p.30546",
@@ -294,25 +294,24 @@
     "injury_note": null
    }
   ],
-  "2026-12-25": [
-   {
-    "name": "Adam Fantilli",
-    "player_key": "477.p.30546",
-    "nhl_team": "CBJ",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util",
-     "IR+"
-    ],
-    "slot": "C",
-    "status": "DTD",
-    "injury_note": "Illness"
-   },
+  "2026-12-26": [
    {
     "name": "Joel Eriksson Ek",
     "player_key": "477.p.6762",
     "nhl_team": "MIN",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "slot": "C",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Dylan Strome",
+    "player_key": "477.p.6745",
+    "nhl_team": "WSH",
     "position_type": "P",
     "eligible": [
      "C",
@@ -363,9 +362,9 @@
     "injury_note": null
    },
    {
-    "name": "Beckett Sennecke",
-    "player_key": "477.p.32779",
-    "nhl_team": "ANA",
+    "name": "Seth Jarvis",
+    "player_key": "477.p.8653",
+    "nhl_team": "CAR",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -442,39 +441,40 @@
     "injury_note": null
    },
    {
+    "name": "Adam Fantilli",
+    "player_key": "477.p.30546",
+    "nhl_team": "CBJ",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util",
+     "IR+"
+    ],
+    "slot": "BN",
+    "status": "DTD",
+    "injury_note": "Illness"
+   },
+   {
+    "name": "Beckett Sennecke",
+    "player_key": "477.p.32779",
+    "nhl_team": "ANA",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Jake Sanderson",
     "player_key": "477.p.8645",
     "nhl_team": "OTT",
     "position_type": "P",
     "eligible": [
      "D",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Dylan Strome",
-    "player_key": "477.p.6745",
-    "nhl_team": "WSH",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Seth Jarvis",
-    "player_key": "477.p.8653",
-    "nhl_team": "CAR",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
      "Util"
     ],
     "slot": "BN",
@@ -539,9 +539,9 @@
     "injury_note": null
    },
    {
-    "name": "Jet Greaves",
-    "player_key": "477.p.9118",
-    "nhl_team": "CBJ",
+    "name": "Pyotr Kochetkov",
+    "player_key": "477.p.8314",
+    "nhl_team": "CAR",
     "position_type": "G",
     "eligible": [
      "G"
@@ -551,9 +551,9 @@
     "injury_note": null
    },
    {
-    "name": "Pyotr Kochetkov",
-    "player_key": "477.p.8314",
-    "nhl_team": "CAR",
+    "name": "Jet Greaves",
+    "player_key": "477.p.9118",
+    "nhl_team": "CBJ",
     "position_type": "G",
     "eligible": [
      "G"
@@ -1057,6 +1057,10 @@
    },
    {
     "date": "2026-12-23",
+    "goalies": []
+   },
+   {
+    "date": "2026-12-24",
     "goalies": []
    }
   ],
