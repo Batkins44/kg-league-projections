@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-26T08:30:22+00:00",
- "fetched_at_central": "2026-12-26T02:30-06:00",
+ "fetched_at_utc": "2026-12-26T09:00:25+00:00",
+ "fetched_at_central": "2026-12-26T03:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,12 +16,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "75.20",
-   "projected": "196.51"
+   "projected": "196.95"
   },
   "opponent": {
    "name": "Vacuum Cleaner",
    "points": "87.70",
-   "projected": "187.24"
+   "projected": "186.86"
   }
  },
  "lineup": {
@@ -571,12 +571,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "203.55"
+   "projected": "207.14"
   },
   "opponent": {
    "name": "Grand Marshall",
    "points": "0.00",
-   "projected": "167.22"
+   "projected": "172.09"
   }
  },
  "free_agents": {
@@ -718,6 +718,19 @@
     "position_type": "P",
     "eligible": [
      "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Luke Evangelista",
+    "player_key": "477.p.8682",
+    "nhl_team": "NJ",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
      "Util"
     ],
     "status": null,
@@ -886,18 +899,6 @@
     "position_type": "P",
     "eligible": [
      "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Jonathan Lekkerimäki",
-    "player_key": "477.p.31592",
-    "nhl_team": "VAN",
-    "position_type": "P",
-    "eligible": [
      "RW",
      "Util"
     ],
