@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-26T18:00:24+00:00",
- "fetched_at_central": "2026-12-26T12:00-06:00",
+ "fetched_at_utc": "2026-12-26T18:30:23+00:00",
+ "fetched_at_central": "2026-12-26T12:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "75.20",
-   "projected": "196.05"
+   "projected": "190.04"
   },
   "opponent": {
    "name": "Vacuum Cleaner",
@@ -146,15 +146,29 @@
     "injury_note": null
    },
    {
-    "name": "Neal Pionk",
-    "player_key": "477.p.7498",
-    "nhl_team": "WPG",
+    "name": "Jake Sanderson",
+    "player_key": "477.p.8645",
+    "nhl_team": "OTT",
     "position_type": "P",
     "eligible": [
      "D",
      "Util"
     ],
     "slot": "D",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Brandon Hagel",
+    "player_key": "477.p.7264",
+    "nhl_team": "TB",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "slot": "Util",
     "status": null,
     "injury_note": null
    },
@@ -167,7 +181,7 @@
      "LW",
      "Util"
     ],
-    "slot": "Util",
+    "slot": "BN",
     "status": null,
     "injury_note": null
    },
@@ -193,19 +207,6 @@
     "eligible": [
      "LW",
      "RW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Jake Sanderson",
-    "player_key": "477.p.8645",
-    "nhl_team": "OTT",
-    "position_type": "P",
-    "eligible": [
-     "D",
      "Util"
     ],
     "slot": "BN",
@@ -240,20 +241,6 @@
     "slot": "IR+",
     "status": "IR",
     "injury_note": "Lower Body"
-   },
-   {
-    "name": "Brandon Hagel",
-    "player_key": "477.p.7264",
-    "nhl_team": "TB",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "slot": "IR+",
-    "status": null,
-    "injury_note": null
    },
    {
     "name": "Karel Vejmelka",
@@ -294,6 +281,19 @@
   ],
   "2026-12-27": [
    {
+    "name": "Dylan Strome",
+    "player_key": "477.p.6745",
+    "nhl_team": "WSH",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "slot": "C",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Adam Fantilli",
     "player_key": "477.p.30546",
     "nhl_team": "CBJ",
@@ -306,19 +306,6 @@
     "slot": "C",
     "status": "DTD",
     "injury_note": "Illness"
-   },
-   {
-    "name": "Joel Eriksson Ek",
-    "player_key": "477.p.6762",
-    "nhl_team": "MIN",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "slot": "C",
-    "status": null,
-    "injury_note": null
    },
    {
     "name": "Timo Meier",
@@ -429,15 +416,29 @@
     "injury_note": null
    },
    {
-    "name": "Zach Benson",
-    "player_key": "477.p.30549",
-    "nhl_team": "BUF",
+    "name": "Brandon Hagel",
+    "player_key": "477.p.7264",
+    "nhl_team": "TB",
     "position_type": "P",
     "eligible": [
      "LW",
+     "RW",
      "Util"
     ],
     "slot": "Util",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Joel Eriksson Ek",
+    "player_key": "477.p.6762",
+    "nhl_team": "MIN",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "slot": "BN",
     "status": null,
     "injury_note": null
    },
@@ -468,25 +469,12 @@
     "injury_note": null
    },
    {
-    "name": "Neal Pionk",
-    "player_key": "477.p.7498",
-    "nhl_team": "WPG",
+    "name": "Zach Benson",
+    "player_key": "477.p.30549",
+    "nhl_team": "BUF",
     "position_type": "P",
     "eligible": [
-     "D",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Dylan Strome",
-    "player_key": "477.p.6745",
-    "nhl_team": "WSH",
-    "position_type": "P",
-    "eligible": [
-     "C",
+     "LW",
      "Util"
     ],
     "slot": "BN",
@@ -509,23 +497,9 @@
     "injury_note": "Lower Body"
    },
    {
-    "name": "Brandon Hagel",
-    "player_key": "477.p.7264",
-    "nhl_team": "TB",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "slot": "IR+",
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Karel Vejmelka",
-    "player_key": "477.p.6887",
-    "nhl_team": "UTA",
+    "name": "Pyotr Kochetkov",
+    "player_key": "477.p.8314",
+    "nhl_team": "CAR",
     "position_type": "G",
     "eligible": [
      "G"
@@ -547,9 +521,9 @@
     "injury_note": null
    },
    {
-    "name": "Pyotr Kochetkov",
-    "player_key": "477.p.8314",
-    "nhl_team": "CAR",
+    "name": "Karel Vejmelka",
+    "player_key": "477.p.6887",
+    "nhl_team": "UTA",
     "position_type": "G",
     "eligible": [
      "G"
@@ -567,7 +541,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "207.14"
+   "projected": "275.26"
   },
   "opponent": {
    "name": "Grand Marshall",
