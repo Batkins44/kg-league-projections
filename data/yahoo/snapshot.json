@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-27T14:00:38+00:00",
- "fetched_at_central": "2026-12-27T08:00-06:00",
+ "fetched_at_utc": "2026-12-27T14:30:22+00:00",
+ "fetched_at_central": "2026-12-27T08:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -50,7 +50,7 @@
      "IR+"
     ],
     "slot": "C",
-    "status": "O",
+    "status": "DTD",
     "injury_note": "Illness"
    },
    {
@@ -436,7 +436,7 @@
      "IR+"
     ],
     "slot": "BN",
-    "status": "O",
+    "status": "DTD",
     "injury_note": "Illness"
    },
    {
@@ -664,7 +664,7 @@
      "Util",
      "IR+"
     ],
-    "status": "O",
+    "status": "DTD",
     "injury_note": "Upper Body"
    },
    {
@@ -916,7 +916,7 @@
      "G",
      "IR+"
     ],
-    "status": "O",
+    "status": "DTD",
     "injury_note": "Lower Body"
    },
    {
