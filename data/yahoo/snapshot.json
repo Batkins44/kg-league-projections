@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-27T16:00:26+00:00",
- "fetched_at_central": "2026-12-27T10:00-06:00",
+ "fetched_at_utc": "2026-12-27T16:30:38+00:00",
+ "fetched_at_central": "2026-12-27T10:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -546,7 +546,7 @@
   "opponent": {
    "name": "Grand Marshall",
    "points": "0.00",
-   "projected": "157.30"
+   "projected": "177.20"
   }
  },
  "free_agents": {
@@ -559,32 +559,6 @@
     "eligible": [
      "C",
      "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Joel Farabee",
-    "player_key": "477.p.7912",
-    "nhl_team": "CGY",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Kent Johnson",
-    "player_key": "477.p.8881",
-    "nhl_team": "CBJ",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
      "Util"
     ],
     "status": null,
@@ -865,6 +839,30 @@
     "eligible": [
      "C",
      "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Jonathan Lekkerimäki",
+    "player_key": "477.p.31592",
+    "nhl_team": "VAN",
+    "position_type": "P",
+    "eligible": [
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Christian Dvorak",
+    "player_key": "477.p.6427",
+    "nhl_team": "PHI",
+    "position_type": "P",
+    "eligible": [
+     "C",
      "Util"
     ],
     "status": null,
