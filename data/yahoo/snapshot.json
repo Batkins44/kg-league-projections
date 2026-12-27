@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-27T22:34:47+00:00",
- "fetched_at_central": "2026-12-27T16:34-06:00",
+ "fetched_at_utc": "2026-12-27T23:00:27+00:00",
+ "fetched_at_central": "2026-12-27T17:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -15,12 +15,12 @@
   "status": "midevent",
   "me": {
    "name": "Ben's Slutty Team",
-   "points": "133.20",
-   "projected": "189.27"
+   "points": "134.20",
+   "projected": "189.86"
   },
   "opponent": {
    "name": "Vacuum Cleaner",
-   "points": "148.25",
+   "points": "148.55",
    "projected": "185.11"
   }
  },
