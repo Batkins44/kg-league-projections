@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-27T09:00:23+00:00",
- "fetched_at_central": "2026-12-27T03:00-06:00",
+ "fetched_at_utc": "2026-12-27T09:30:21+00:00",
+ "fetched_at_central": "2026-12-27T03:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -578,6 +578,19 @@
     "injury_note": null
    },
    {
+    "name": "Kent Johnson",
+    "player_key": "477.p.8881",
+    "nhl_team": "CBJ",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Shane Pinto",
     "player_key": "477.p.8310",
     "nhl_team": "OTT",
@@ -615,25 +628,24 @@
     "injury_note": null
    },
    {
-    "name": "Kent Johnson",
-    "player_key": "477.p.8881",
-    "nhl_team": "CBJ",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Morgan Barron",
     "player_key": "477.p.7689",
     "nhl_team": "WPG",
     "position_type": "P",
     "eligible": [
      "C",
+     "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Trevor Connelly",
+    "player_key": "477.p.32765",
+    "nhl_team": "VGK",
+    "position_type": "P",
+    "eligible": [
      "LW",
      "Util"
     ],
@@ -656,12 +668,52 @@
     "injury_note": "Upper Body"
    },
    {
-    "name": "Trevor Connelly",
-    "player_key": "477.p.32765",
-    "nhl_team": "VGK",
+    "name": "Simon Holmstrom",
+    "player_key": "477.p.8301",
+    "nhl_team": "NYI",
     "position_type": "P",
     "eligible": [
      "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Matthew Knies",
+    "player_key": "477.p.30227",
+    "nhl_team": "CBJ",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Martin Pospisil",
+    "player_key": "477.p.8002",
+    "nhl_team": "CGY",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Luke Evangelista",
+    "player_key": "477.p.8682",
+    "nhl_team": "NJ",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
      "Util"
     ],
     "status": null,
@@ -693,13 +745,12 @@
     "injury_note": null
    },
    {
-    "name": "Luke Evangelista",
-    "player_key": "477.p.8682",
-    "nhl_team": "NJ",
+    "name": "Ivan Barbashev",
+    "player_key": "477.p.6402",
+    "nhl_team": "VGK",
     "position_type": "P",
     "eligible": [
      "LW",
-     "RW",
      "Util"
     ],
     "status": null,
@@ -721,26 +772,12 @@
     "injury_note": "Undisclosed"
    },
    {
-    "name": "Martin Pospisil",
-    "player_key": "477.p.8002",
-    "nhl_team": "CGY",
+    "name": "William Karlsson",
+    "player_key": "477.p.5421",
+    "nhl_team": "VGK",
     "position_type": "P",
     "eligible": [
      "C",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Simon Holmstrom",
-    "player_key": "477.p.8301",
-    "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
      "Util"
     ],
     "status": null,
@@ -754,6 +791,32 @@
     "eligible": [
      "LW",
      "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Michael Brandsegg-Nygård",
+    "player_key": "477.p.32791",
+    "nhl_team": "DET",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Pavel Zacha",
+    "player_key": "477.p.6748",
+    "nhl_team": "BOS",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "LW",
      "Util"
     ],
     "status": null,
@@ -784,38 +847,12 @@
     "injury_note": null
    },
    {
-    "name": "Emmitt Finnie",
-    "player_key": "477.p.30680",
-    "nhl_team": "DET",
+    "name": "Matt Coronato",
+    "player_key": "477.p.30145",
+    "nhl_team": "CGY",
     "position_type": "P",
     "eligible": [
-     "C",
-     "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Michael Brandsegg-Nygård",
-    "player_key": "477.p.32791",
-    "nhl_team": "DET",
-    "position_type": "P",
-    "eligible": [
-     "LW",
      "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Ivan Barbashev",
-    "player_key": "477.p.6402",
-    "nhl_team": "VGK",
-    "position_type": "P",
-    "eligible": [
-     "LW",
      "Util"
     ],
     "status": null,
@@ -828,47 +865,6 @@
     "position_type": "P",
     "eligible": [
      "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Christian Dvorak",
-    "player_key": "477.p.6427",
-    "nhl_team": "PHI",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Rickard Rakell",
-    "player_key": "477.p.5391",
-    "nhl_team": "PIT",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "LW",
-     "RW",
-     "Util",
-     "IR",
-     "IR+"
-    ],
-    "status": "IR",
-    "injury_note": "Upper Body"
-   },
-   {
-    "name": "Matthew Knies",
-    "player_key": "477.p.30227",
-    "nhl_team": "CBJ",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
      "Util"
     ],
     "status": null,
@@ -924,6 +920,17 @@
     "injury_note": "Lower Body"
    },
    {
+    "name": "Dustin Wolf",
+    "player_key": "477.p.8489",
+    "nhl_team": "CGY",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Cam Talbot",
     "player_key": "477.p.4854",
     "nhl_team": "CBJ",
@@ -935,9 +942,9 @@
     "injury_note": null
    },
    {
-    "name": "Dustin Wolf",
-    "player_key": "477.p.8489",
-    "nhl_team": "CGY",
+    "name": "Alex Nedeljkovic",
+    "player_key": "477.p.6406",
+    "nhl_team": "SJ",
     "position_type": "G",
     "eligible": [
      "G"
@@ -971,17 +978,6 @@
     "name": "Devin Cooley",
     "player_key": "477.p.8794",
     "nhl_team": "CGY",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Alex Nedeljkovic",
-    "player_key": "477.p.6406",
-    "nhl_team": "SJ",
     "position_type": "G",
     "eligible": [
      "G"
