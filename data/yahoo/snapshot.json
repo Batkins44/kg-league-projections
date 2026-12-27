@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-27T09:30:21+00:00",
- "fetched_at_central": "2026-12-27T03:30-06:00",
+ "fetched_at_utc": "2026-12-27T10:00:23+00:00",
+ "fetched_at_central": "2026-12-27T04:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -681,19 +681,6 @@
     "injury_note": null
    },
    {
-    "name": "Matthew Knies",
-    "player_key": "477.p.30227",
-    "nhl_team": "CBJ",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Martin Pospisil",
     "player_key": "477.p.8002",
     "nhl_team": "CGY",
@@ -865,6 +852,19 @@
     "position_type": "P",
     "eligible": [
      "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Emmitt Finnie",
+    "player_key": "477.p.30680",
+    "nhl_team": "DET",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "LW",
      "Util"
     ],
     "status": null,
