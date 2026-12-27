@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-27T20:30:24+00:00",
- "fetched_at_central": "2026-12-27T14:30-06:00",
+ "fetched_at_utc": "2026-12-27T21:00:26+00:00",
+ "fetched_at_central": "2026-12-27T15:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -50,7 +50,7 @@
      "IR+"
     ],
     "slot": "C",
-    "status": "DTD",
+    "status": "O",
     "injury_note": "Illness"
    },
    {
@@ -436,7 +436,7 @@
      "IR+"
     ],
     "slot": "BN",
-    "status": "DTD",
+    "status": "O",
     "injury_note": "Illness"
    },
    {
@@ -546,7 +546,7 @@
   "opponent": {
    "name": "Grand Marshall",
    "points": "0.00",
-   "projected": "177.20"
+   "projected": "177.15"
   }
  },
  "free_agents": {
