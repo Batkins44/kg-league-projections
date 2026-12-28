@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-28T14:00:29+00:00",
- "fetched_at_central": "2026-12-28T08:00-06:00",
+ "fetched_at_utc": "2026-12-28T14:30:25+00:00",
+ "fetched_at_central": "2026-12-28T08:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -577,18 +577,6 @@
     "injury_note": null
    },
    {
-    "name": "Jordan Eberle",
-    "player_key": "477.p.4498",
-    "nhl_team": "SEA",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Brock Boeser",
     "player_key": "477.p.6765",
     "nhl_team": "VAN",
@@ -863,6 +851,19 @@
     "position_type": "P",
     "eligible": [
      "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Brayden Schenn",
+    "player_key": "477.p.4685",
+    "nhl_team": "NYI",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "LW",
      "Util"
     ],
     "status": null,
