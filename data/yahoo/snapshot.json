@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-28T14:30:25+00:00",
- "fetched_at_central": "2026-12-28T08:30-06:00",
+ "fetched_at_utc": "2026-12-28T15:00:26+00:00",
+ "fetched_at_central": "2026-12-28T09:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -182,7 +182,7 @@
      "IR+"
     ],
     "slot": "BN",
-    "status": "O",
+    "status": "DTD",
     "injury_note": "Illness"
    },
    {
@@ -304,7 +304,7 @@
      "IR+"
     ],
     "slot": "C",
-    "status": "O",
+    "status": "DTD",
     "injury_note": "Illness"
    },
    {
@@ -603,18 +603,6 @@
     "injury_note": null
    },
    {
-    "name": "Trevor Connelly",
-    "player_key": "477.p.32765",
-    "nhl_team": "VGK",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Evgeni Malkin",
     "player_key": "477.p.3638",
     "nhl_team": "PIT",
@@ -868,6 +856,22 @@
     ],
     "status": null,
     "injury_note": null
+   },
+   {
+    "name": "Rickard Rakell",
+    "player_key": "477.p.5391",
+    "nhl_team": "PIT",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "LW",
+     "RW",
+     "Util",
+     "IR",
+     "IR+"
+    ],
+    "status": "IR",
+    "injury_note": "Upper Body"
    }
   ],
   "goalies": [
