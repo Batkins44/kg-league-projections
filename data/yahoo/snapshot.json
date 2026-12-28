@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-28T17:30:37+00:00",
- "fetched_at_central": "2026-12-28T11:30-06:00",
+ "fetched_at_utc": "2026-12-28T18:00:32+00:00",
+ "fetched_at_central": "2026-12-28T12:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "269.74"
+   "projected": "265.66"
   },
   "opponent": {
    "name": "Grand Marshall",
@@ -158,21 +158,6 @@
     "injury_note": null
    },
    {
-    "name": "Brandon Hagel",
-    "player_key": "477.p.7264",
-    "nhl_team": "TB",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util",
-     "IR+"
-    ],
-    "slot": "Util",
-    "status": "O",
-    "injury_note": "Lower Body"
-   },
-   {
     "name": "Adam Fantilli",
     "player_key": "477.p.30546",
     "nhl_team": "CBJ",
@@ -182,7 +167,7 @@
      "Util",
      "IR+"
     ],
-    "slot": "BN",
+    "slot": "Util",
     "status": "DTD",
     "injury_note": "Illness"
    },
@@ -227,6 +212,21 @@
     "slot": "BN",
     "status": null,
     "injury_note": null
+   },
+   {
+    "name": "Brandon Hagel",
+    "player_key": "477.p.7264",
+    "nhl_team": "TB",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util",
+     "IR+"
+    ],
+    "slot": "IR+",
+    "status": "O",
+    "injury_note": "Lower Body"
    },
    {
     "name": "Bo Horvat",
@@ -416,19 +416,18 @@
     "injury_note": null
    },
    {
-    "name": "Brandon Hagel",
-    "player_key": "477.p.7264",
-    "nhl_team": "TB",
+    "name": "Will Cuylle",
+    "player_key": "477.p.8699",
+    "nhl_team": "NYR",
     "position_type": "P",
     "eligible": [
      "LW",
      "RW",
-     "Util",
-     "IR+"
+     "Util"
     ],
     "slot": "Util",
-    "status": "O",
-    "injury_note": "Lower Body"
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Dylan Strome",
@@ -470,20 +469,6 @@
     "injury_note": null
    },
    {
-    "name": "Will Cuylle",
-    "player_key": "477.p.8699",
-    "nhl_team": "NYR",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "slot": "BN",
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Bo Horvat",
     "player_key": "477.p.5988",
     "nhl_team": "NYI",
@@ -496,6 +481,21 @@
     ],
     "slot": "IR+",
     "status": "IR",
+    "injury_note": "Lower Body"
+   },
+   {
+    "name": "Brandon Hagel",
+    "player_key": "477.p.7264",
+    "nhl_team": "TB",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util",
+     "IR+"
+    ],
+    "slot": "IR+",
+    "status": "O",
     "injury_note": "Lower Body"
    },
    {
@@ -543,7 +543,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "183.49"
+   "projected": "182.99"
   },
   "opponent": {
    "name": "Running Up Blashill",
@@ -613,11 +613,10 @@
      "C",
      "LW",
      "RW",
-     "Util",
-     "IR+"
+     "Util"
     ],
-    "status": "DTD",
-    "injury_note": "Upper Body"
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Simon Holmstrom",
