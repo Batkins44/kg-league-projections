@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-29T22:30:22+00:00",
- "fetched_at_central": "2026-12-29T16:30-06:00",
+ "fetched_at_utc": "2026-12-29T23:00:26+00:00",
+ "fetched_at_central": "2026-12-29T17:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -799,11 +799,10 @@
     "eligible": [
      "LW",
      "RW",
-     "Util",
-     "IR+"
+     "Util"
     ],
-    "status": "DTD",
-    "injury_note": "Upper Body"
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Maxim Shabanov",
