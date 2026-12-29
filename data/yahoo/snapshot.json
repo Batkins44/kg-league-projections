@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-29T18:30:25+00:00",
- "fetched_at_central": "2026-12-29T12:30-06:00",
+ "fetched_at_utc": "2026-12-29T19:00:25+00:00",
+ "fetched_at_central": "2026-12-29T13:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -46,12 +46,11 @@
     "position_type": "P",
     "eligible": [
      "C",
-     "Util",
-     "IR+"
+     "Util"
     ],
     "slot": "C",
-    "status": "DTD",
-    "injury_note": "Illness"
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Timo Meier",
@@ -288,12 +287,11 @@
     "position_type": "P",
     "eligible": [
      "C",
-     "Util",
-     "IR+"
+     "Util"
     ],
     "slot": "C",
-    "status": "DTD",
-    "injury_note": "Illness"
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Dylan Strome",
