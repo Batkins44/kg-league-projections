@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-29T16:30:25+00:00",
- "fetched_at_central": "2026-12-29T10:30-06:00",
+ "fetched_at_utc": "2026-12-29T17:00:42+00:00",
+ "fetched_at_central": "2026-12-29T11:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -21,7 +21,7 @@
   "opponent": {
    "name": "Grand Marshall",
    "points": "30.25",
-   "projected": "204.27"
+   "projected": "209.95"
   }
  },
  "lineup": {
@@ -617,20 +617,6 @@
     "injury_note": null
    },
    {
-    "name": "Evgeni Malkin",
-    "player_key": "477.p.3638",
-    "nhl_team": "PIT",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Simon Holmstrom",
     "player_key": "477.p.8301",
     "nhl_team": "NYI",
@@ -868,6 +854,18 @@
     ],
     "status": null,
     "injury_note": null
+   },
+   {
+    "name": "Christian Dvorak",
+    "player_key": "477.p.6427",
+    "nhl_team": "PHI",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
    }
   ],
   "goalies": [
@@ -1001,12 +999,10 @@
     "nhl_team": "WPG",
     "position_type": "G",
     "eligible": [
-     "G",
-     "IR",
-     "IR+"
+     "G"
     ],
-    "status": "IR",
-    "injury_note": "Undisclosed"
+    "status": null,
+    "injury_note": null
    }
   ]
  },
