@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-29T18:00:37+00:00",
- "fetched_at_central": "2026-12-29T12:00-06:00",
+ "fetched_at_utc": "2026-12-29T18:30:25+00:00",
+ "fetched_at_central": "2026-12-29T12:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -910,11 +910,10 @@
     "nhl_team": "BUF",
     "position_type": "G",
     "eligible": [
-     "G",
-     "IR+"
+     "G"
     ],
-    "status": "DTD",
-    "injury_note": "Lower Body"
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Dustin Wolf",
