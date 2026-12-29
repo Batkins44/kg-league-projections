@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-29T01:00:28+00:00",
- "fetched_at_central": "2026-12-28T19:00-06:00",
+ "fetched_at_utc": "2026-12-29T01:30:24+00:00",
+ "fetched_at_central": "2026-12-28T19:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -15,12 +15,12 @@
   "status": "midevent",
   "me": {
    "name": "Ben's Slutty Team",
-   "points": "6.30",
+   "points": "7.70",
    "projected": "265.17"
   },
   "opponent": {
    "name": "Grand Marshall",
-   "points": "14.25",
+   "points": "14.75",
    "projected": "242.70"
   }
  },
@@ -779,10 +779,11 @@
     "eligible": [
      "LW",
      "RW",
-     "Util"
+     "Util",
+     "IR+"
     ],
-    "status": null,
-    "injury_note": null
+    "status": "O",
+    "injury_note": "Upper Body"
    },
    {
     "name": "Matt Coronato",
