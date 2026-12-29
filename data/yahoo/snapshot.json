@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-29T15:00:28+00:00",
- "fetched_at_central": "2026-12-29T09:00-06:00",
+ "fetched_at_utc": "2026-12-29T15:30:21+00:00",
+ "fetched_at_central": "2026-12-29T09:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -644,19 +644,6 @@
     "injury_note": null
    },
    {
-    "name": "Luke Evangelista",
-    "player_key": "477.p.8682",
-    "nhl_team": "NJ",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "William Karlsson",
     "player_key": "477.p.5421",
     "nhl_team": "VGK",
@@ -862,6 +849,18 @@
     "name": "Matt Coronato",
     "player_key": "477.p.30145",
     "nhl_team": "CGY",
+    "position_type": "P",
+    "eligible": [
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Jonathan Lekkerimäki",
+    "player_key": "477.p.31592",
+    "nhl_team": "VAN",
     "position_type": "P",
     "eligible": [
      "RW",
