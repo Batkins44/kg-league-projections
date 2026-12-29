@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-29T09:30:23+00:00",
- "fetched_at_central": "2026-12-29T03:30-06:00",
+ "fetched_at_utc": "2026-12-29T10:00:28+00:00",
+ "fetched_at_central": "2026-12-29T04:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,12 +16,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "29.75",
-   "projected": "0.00"
+   "projected": "265.65"
   },
   "opponent": {
    "name": "Grand Marshall",
    "points": "30.25",
-   "projected": "0.00"
+   "projected": "242.38"
   }
  },
  "lineup": {
@@ -645,6 +645,30 @@
     "injury_note": null
    },
    {
+    "name": "William Karlsson",
+    "player_key": "477.p.5421",
+    "nhl_team": "VGK",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Anton Lundell",
+    "player_key": "477.p.8652",
+    "nhl_team": "FLA",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Matvei Michkov",
     "player_key": "477.p.30548",
     "nhl_team": "PHI",
@@ -652,6 +676,19 @@
     "eligible": [
      "LW",
      "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Emmitt Finnie",
+    "player_key": "477.p.30680",
+    "nhl_team": "DET",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "LW",
      "Util"
     ],
     "status": null,
@@ -735,18 +772,6 @@
     "injury_note": "Undisclosed"
    },
    {
-    "name": "William Karlsson",
-    "player_key": "477.p.5421",
-    "nhl_team": "VGK",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "T.J. Hughes",
     "player_key": "477.p.34096",
     "nhl_team": "COL",
@@ -786,9 +811,9 @@
     "injury_note": "Upper Body"
    },
    {
-    "name": "Matt Coronato",
-    "player_key": "477.p.30145",
-    "nhl_team": "CGY",
+    "name": "Maxim Shabanov",
+    "player_key": "477.p.33674",
+    "nhl_team": "MIN",
     "position_type": "P",
     "eligible": [
      "RW",
@@ -798,25 +823,24 @@
     "injury_note": null
    },
    {
-    "name": "Anton Lundell",
-    "player_key": "477.p.8652",
-    "nhl_team": "FLA",
+    "name": "Dmitry Orlov",
+    "player_key": "477.p.5254",
+    "nhl_team": "SJ",
     "position_type": "P",
     "eligible": [
-     "C",
+     "D",
      "Util"
     ],
     "status": null,
     "injury_note": null
    },
    {
-    "name": "Emmitt Finnie",
-    "player_key": "477.p.30680",
-    "nhl_team": "DET",
+    "name": "Matt Coronato",
+    "player_key": "477.p.30145",
+    "nhl_team": "CGY",
     "position_type": "P",
     "eligible": [
-     "C",
-     "LW",
+     "RW",
      "Util"
     ],
     "status": null,
@@ -845,35 +869,6 @@
     ],
     "status": null,
     "injury_note": null
-   },
-   {
-    "name": "Brayden Schenn",
-    "player_key": "477.p.4685",
-    "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Rickard Rakell",
-    "player_key": "477.p.5391",
-    "nhl_team": "PIT",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "LW",
-     "RW",
-     "Util",
-     "IR",
-     "IR+"
-    ],
-    "status": "IR",
-    "injury_note": "Upper Body"
    }
   ],
   "goalies": [
