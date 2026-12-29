@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-29T11:30:27+00:00",
- "fetched_at_central": "2026-12-29T05:30-06:00",
+ "fetched_at_utc": "2026-12-29T12:00:30+00:00",
+ "fetched_at_central": "2026-12-29T06:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -605,6 +605,18 @@
     "injury_note": null
    },
    {
+    "name": "Neal Pionk",
+    "player_key": "477.p.7498",
+    "nhl_team": "WPG",
+    "position_type": "P",
+    "eligible": [
+     "D",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Evgeni Malkin",
     "player_key": "477.p.3638",
     "nhl_team": "PIT",
@@ -651,6 +663,18 @@
     "position_type": "P",
     "eligible": [
      "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Easton Cowan",
+    "player_key": "477.p.30184",
+    "nhl_team": "TOR",
+    "position_type": "P",
+    "eligible": [
+     "LW",
      "Util"
     ],
     "status": null,
@@ -845,30 +869,6 @@
     ],
     "status": null,
     "injury_note": null
-   },
-   {
-    "name": "Jonathan Lekkerimäki",
-    "player_key": "477.p.31592",
-    "nhl_team": "VAN",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Christian Dvorak",
-    "player_key": "477.p.6427",
-    "nhl_team": "PHI",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
    }
   ],
   "goalies": [
@@ -953,6 +953,17 @@
     "injury_note": null
    },
    {
+    "name": "Arturs Silovs",
+    "player_key": "477.p.8433",
+    "nhl_team": "PIT",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Philipp Grubauer",
     "player_key": "477.p.5085",
     "nhl_team": "SEA",
@@ -997,17 +1008,6 @@
     ],
     "status": "IR",
     "injury_note": "Undisclosed"
-   },
-   {
-    "name": "Sergei Murashov",
-    "player_key": "477.p.30866",
-    "nhl_team": "PIT",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "status": null,
-    "injury_note": null
    }
   ]
  },
