@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-30T08:30:22+00:00",
- "fetched_at_central": "2026-12-30T02:30-06:00",
+ "fetched_at_utc": "2026-12-30T09:00:27+00:00",
+ "fetched_at_central": "2026-12-30T03:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,12 +16,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "84.75",
-   "projected": "244.62"
+   "projected": "244.52"
   },
   "opponent": {
    "name": "Grand Marshall",
    "points": "84.45",
-   "projected": "208.54"
+   "projected": "208.22"
   }
  },
  "lineup": {
@@ -541,12 +541,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "185.79"
+   "projected": "192.69"
   },
   "opponent": {
    "name": "Running Up Blashill",
    "points": "0.00",
-   "projected": "186.30"
+   "projected": "192.36"
   }
  },
  "free_agents": {
@@ -603,6 +603,19 @@
     "injury_note": null
    },
    {
+    "name": "Jack Roslovic",
+    "player_key": "477.p.6767",
+    "nhl_team": "TOR",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Neal Pionk",
     "player_key": "477.p.7498",
     "nhl_team": "WPG",
@@ -618,6 +631,19 @@
     "name": "Simon Holmstrom",
     "player_key": "477.p.8301",
     "nhl_team": "NYI",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Tyson Foerster",
+    "player_key": "477.p.8663",
+    "nhl_team": "PHI",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -835,30 +861,6 @@
     "position_type": "P",
     "eligible": [
      "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Jonathan Lekkerimäki",
-    "player_key": "477.p.31592",
-    "nhl_team": "VAN",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Christian Dvorak",
-    "player_key": "477.p.6427",
-    "nhl_team": "PHI",
-    "position_type": "P",
-    "eligible": [
-     "C",
      "Util"
     ],
     "status": null,
