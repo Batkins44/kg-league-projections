@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-30T21:00:29+00:00",
- "fetched_at_central": "2026-12-30T15:00-06:00",
+ "fetched_at_utc": "2026-12-30T21:30:35+00:00",
+ "fetched_at_central": "2026-12-30T15:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -15,7 +15,7 @@
   "status": "midevent",
   "me": {
    "name": "Ben's Slutty Team",
-   "points": "84.75",
+   "points": "86.25",
    "projected": "244.82"
   },
   "opponent": {
@@ -100,11 +100,12 @@
     "position_type": "P",
     "eligible": [
      "RW",
-     "Util"
+     "Util",
+     "IR+"
     ],
     "slot": "RW",
-    "status": null,
-    "injury_note": null
+    "status": "O",
+    "injury_note": "Suspension"
    },
    {
     "name": "Matthew Schaefer",
@@ -354,11 +355,12 @@
     "position_type": "P",
     "eligible": [
      "RW",
-     "Util"
+     "Util",
+     "IR+"
     ],
     "slot": "RW",
-    "status": null,
-    "injury_note": null
+    "status": "O",
+    "injury_note": "Suspension"
    },
    {
     "name": "Matthew Schaefer",
