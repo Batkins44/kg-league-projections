@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-30T13:30:23+00:00",
- "fetched_at_central": "2026-12-30T07:30-06:00",
+ "fetched_at_utc": "2026-12-30T14:00:27+00:00",
+ "fetched_at_central": "2026-12-30T08:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -615,19 +615,6 @@
     "injury_note": null
    },
    {
-    "name": "Jack Roslovic",
-    "player_key": "477.p.6767",
-    "nhl_team": "TOR",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "William Karlsson",
     "player_key": "477.p.5421",
     "nhl_team": "VGK",
@@ -866,6 +853,19 @@
     ],
     "status": "IR",
     "injury_note": "Undisclosed"
+   },
+   {
+    "name": "Michael Amadio",
+    "player_key": "477.p.6458",
+    "nhl_team": "OTT",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
    }
   ],
   "goalies": [
