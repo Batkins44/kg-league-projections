@@ -1,11 +1,11 @@
 {
- "fetched_at_utc": "2026-12-30T22:00:27+00:00",
- "fetched_at_central": "2026-12-30T16:00-06:00",
+ "fetched_at_utc": "2026-12-30T22:30:23+00:00",
+ "fetched_at_central": "2026-12-30T16:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
   "waiver_priority": 6,
-  "adds_this_week": "0",
+  "adds_this_week": "1",
   "adds_max": 5
  },
  "week": 14,
@@ -15,8 +15,8 @@
   "status": "midevent",
   "me": {
    "name": "Ben's Slutty Team",
-   "points": "86.25",
-   "projected": "228.48"
+   "points": "90.25",
+   "projected": "246.16"
   },
   "opponent": {
    "name": "Grand Marshall",
@@ -214,6 +214,20 @@
     "injury_note": null
    },
    {
+    "name": "Mikael Granlund",
+    "player_key": "477.p.4969",
+    "nhl_team": "ANA",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "LW",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Bo Horvat",
     "player_key": "477.p.5988",
     "nhl_team": "NYI",
@@ -308,9 +322,9 @@
     "injury_note": null
    },
    {
-    "name": "Kyle Connor",
-    "player_key": "477.p.6759",
-    "nhl_team": "WPG",
+    "name": "Zach Benson",
+    "player_key": "477.p.30549",
+    "nhl_team": "BUF",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -321,9 +335,9 @@
     "injury_note": null
    },
    {
-    "name": "Will Cuylle",
-    "player_key": "477.p.8699",
-    "nhl_team": "NYR",
+    "name": "Seth Jarvis",
+    "player_key": "477.p.8653",
+    "nhl_team": "CAR",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -335,9 +349,9 @@
     "injury_note": null
    },
    {
-    "name": "Seth Jarvis",
-    "player_key": "477.p.8653",
-    "nhl_team": "CAR",
+    "name": "Will Cuylle",
+    "player_key": "477.p.8699",
+    "nhl_team": "NYR",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -415,9 +429,9 @@
     "injury_note": null
    },
    {
-    "name": "Zach Benson",
-    "player_key": "477.p.30549",
-    "nhl_team": "BUF",
+    "name": "Kyle Connor",
+    "player_key": "477.p.6759",
+    "nhl_team": "WPG",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -462,6 +476,20 @@
     "eligible": [
      "LW",
      "RW",
+     "Util"
+    ],
+    "slot": "BN",
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Mikael Granlund",
+    "player_key": "477.p.4969",
+    "nhl_team": "ANA",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "LW",
      "Util"
     ],
     "slot": "BN",
@@ -543,7 +571,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "180.48"
+   "projected": "195.86"
   },
   "opponent": {
    "name": "Running Up Blashill",
@@ -553,19 +581,6 @@
  },
  "free_agents": {
   "skaters": [
-   {
-    "name": "Mikael Granlund",
-    "player_key": "477.p.4969",
-    "nhl_team": "ANA",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "LW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
    {
     "name": "Shane Pinto",
     "player_key": "477.p.8310",
@@ -863,6 +878,18 @@
     "position_type": "P",
     "eligible": [
      "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Maxim Shabanov",
+    "player_key": "477.p.33674",
+    "nhl_team": "MIN",
+    "position_type": "P",
+    "eligible": [
      "RW",
      "Util"
     ],
