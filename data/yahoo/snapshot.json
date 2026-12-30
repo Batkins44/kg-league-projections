@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-30T09:00:27+00:00",
- "fetched_at_central": "2026-12-30T03:00-06:00",
+ "fetched_at_utc": "2026-12-30T09:30:24+00:00",
+ "fetched_at_central": "2026-12-30T03:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -603,50 +603,24 @@
     "injury_note": null
    },
    {
+    "name": "Easton Cowan",
+    "player_key": "477.p.30184",
+    "nhl_team": "TOR",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Jack Roslovic",
     "player_key": "477.p.6767",
     "nhl_team": "TOR",
     "position_type": "P",
     "eligible": [
      "C",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Neal Pionk",
-    "player_key": "477.p.7498",
-    "nhl_team": "WPG",
-    "position_type": "P",
-    "eligible": [
-     "D",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Simon Holmstrom",
-    "player_key": "477.p.8301",
-    "nhl_team": "NYI",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Tyson Foerster",
-    "player_key": "477.p.8663",
-    "nhl_team": "PHI",
-    "position_type": "P",
-    "eligible": [
-     "LW",
      "RW",
      "Util"
     ],
@@ -666,21 +640,33 @@
     "injury_note": null
    },
    {
-    "name": "Easton Cowan",
-    "player_key": "477.p.30184",
-    "nhl_team": "TOR",
+    "name": "Neal Pionk",
+    "player_key": "477.p.7498",
+    "nhl_team": "WPG",
     "position_type": "P",
     "eligible": [
-     "LW",
+     "D",
      "Util"
     ],
     "status": null,
     "injury_note": null
    },
    {
-    "name": "Anton Lundell",
-    "player_key": "477.p.8652",
-    "nhl_team": "FLA",
+    "name": "Matt Coronato",
+    "player_key": "477.p.30145",
+    "nhl_team": "CGY",
+    "position_type": "P",
+    "eligible": [
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Mason McTavish",
+    "player_key": "477.p.8879",
+    "nhl_team": "STL",
     "position_type": "P",
     "eligible": [
      "C",
@@ -690,9 +676,48 @@
     "injury_note": null
    },
    {
+    "name": "Tyson Foerster",
+    "player_key": "477.p.8663",
+    "nhl_team": "PHI",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Martin Pospisil",
+    "player_key": "477.p.8002",
+    "nhl_team": "CGY",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Matvei Michkov",
     "player_key": "477.p.30548",
     "nhl_team": "PHI",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Simon Holmstrom",
+    "player_key": "477.p.8301",
+    "nhl_team": "NYI",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -716,12 +741,49 @@
     "injury_note": null
    },
    {
-    "name": "Mason McTavish",
-    "player_key": "477.p.8879",
-    "nhl_team": "STL",
+    "name": "Ivan Barbashev",
+    "player_key": "477.p.6402",
+    "nhl_team": "VGK",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Anton Lundell",
+    "player_key": "477.p.8652",
+    "nhl_team": "FLA",
     "position_type": "P",
     "eligible": [
      "C",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Michael Brandsegg-Nygård",
+    "player_key": "477.p.32791",
+    "nhl_team": "DET",
+    "position_type": "P",
+    "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "T.J. Hughes",
+    "player_key": "477.p.34096",
+    "nhl_team": "COL",
+    "position_type": "P",
+    "eligible": [
+     "RW",
      "Util"
     ],
     "status": null,
@@ -740,13 +802,12 @@
     "injury_note": null
    },
    {
-    "name": "Martin Pospisil",
-    "player_key": "477.p.8002",
-    "nhl_team": "CGY",
+    "name": "Christian Dvorak",
+    "player_key": "477.p.6427",
+    "nhl_team": "PHI",
     "position_type": "P",
     "eligible": [
      "C",
-     "RW",
      "Util"
     ],
     "status": null,
@@ -766,11 +827,25 @@
     "injury_note": null
    },
    {
-    "name": "Ivan Barbashev",
-    "player_key": "477.p.6402",
-    "nhl_team": "VGK",
+    "name": "Matvei Gridin",
+    "player_key": "477.p.32829",
+    "nhl_team": "CGY",
     "position_type": "P",
     "eligible": [
+     "LW",
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Tommy Novak",
+    "player_key": "477.p.6827",
+    "nhl_team": "PIT",
+    "position_type": "P",
+    "eligible": [
+     "C",
      "LW",
      "Util"
     ],
@@ -791,80 +866,6 @@
     ],
     "status": "IR",
     "injury_note": "Undisclosed"
-   },
-   {
-    "name": "T.J. Hughes",
-    "player_key": "477.p.34096",
-    "nhl_team": "COL",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Michael Amadio",
-    "player_key": "477.p.6458",
-    "nhl_team": "OTT",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Michael Brandsegg-Nygård",
-    "player_key": "477.p.32791",
-    "nhl_team": "DET",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Maxim Shabanov",
-    "player_key": "477.p.33674",
-    "nhl_team": "MIN",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Dmitry Orlov",
-    "player_key": "477.p.5254",
-    "nhl_team": "SJ",
-    "position_type": "P",
-    "eligible": [
-     "D",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Matt Coronato",
-    "player_key": "477.p.30145",
-    "nhl_team": "CGY",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
    }
   ],
   "goalies": [
@@ -885,6 +886,17 @@
     "name": "Joseph Woll",
     "player_key": "477.p.7170",
     "nhl_team": "PHI",
+    "position_type": "G",
+    "eligible": [
+     "G"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Dustin Wolf",
+    "player_key": "477.p.8489",
+    "nhl_team": "CGY",
     "position_type": "G",
     "eligible": [
      "G"
@@ -915,17 +927,6 @@
     "injury_note": null
    },
    {
-    "name": "Dustin Wolf",
-    "player_key": "477.p.8489",
-    "nhl_team": "CGY",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Cam Talbot",
     "player_key": "477.p.4854",
     "nhl_team": "CBJ",
@@ -948,9 +949,9 @@
     "injury_note": null
    },
    {
-    "name": "Arturs Silovs",
-    "player_key": "477.p.8433",
-    "nhl_team": "PIT",
+    "name": "Philipp Grubauer",
+    "player_key": "477.p.5085",
+    "nhl_team": "SEA",
     "position_type": "G",
     "eligible": [
      "G"
@@ -959,9 +960,9 @@
     "injury_note": null
    },
    {
-    "name": "Philipp Grubauer",
-    "player_key": "477.p.5085",
-    "nhl_team": "SEA",
+    "name": "Arturs Silovs",
+    "player_key": "477.p.8433",
+    "nhl_team": "PIT",
     "position_type": "G",
     "eligible": [
      "G"
@@ -992,9 +993,9 @@
     "injury_note": null
    },
    {
-    "name": "Nico Daws",
-    "player_key": "477.p.8722",
-    "nhl_team": "WPG",
+    "name": "Sergei Murashov",
+    "player_key": "477.p.30866",
+    "nhl_team": "PIT",
     "position_type": "G",
     "eligible": [
      "G"
