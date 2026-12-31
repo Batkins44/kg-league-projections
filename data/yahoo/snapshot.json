@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-31T09:00:30+00:00",
- "fetched_at_central": "2026-12-31T03:00-06:00",
+ "fetched_at_utc": "2026-12-31T09:30:22+00:00",
+ "fetched_at_central": "2026-12-31T03:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -716,9 +716,9 @@
     "injury_note": null
    },
    {
-    "name": "Matvei Michkov",
-    "player_key": "477.p.30548",
-    "nhl_team": "PHI",
+    "name": "Simon Holmstrom",
+    "player_key": "477.p.8301",
+    "nhl_team": "NYI",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -729,9 +729,9 @@
     "injury_note": null
    },
    {
-    "name": "Simon Holmstrom",
-    "player_key": "477.p.8301",
-    "nhl_team": "NYI",
+    "name": "Matvei Michkov",
+    "player_key": "477.p.30548",
+    "nhl_team": "PHI",
     "position_type": "P",
     "eligible": [
      "LW",
@@ -804,6 +804,19 @@
     "injury_note": null
    },
    {
+    "name": "Pavel Zacha",
+    "player_key": "477.p.6748",
+    "nhl_team": "BOS",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Tye Kartye",
     "player_key": "477.p.9207",
     "nhl_team": "NYR",
@@ -834,19 +847,6 @@
     "position_type": "P",
     "eligible": [
      "C",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Pavel Zacha",
-    "player_key": "477.p.6748",
-    "nhl_team": "BOS",
-    "position_type": "P",
-    "eligible": [
-     "C",
-     "LW",
      "Util"
     ],
     "status": null,
@@ -920,9 +920,9 @@
     "injury_note": null
    },
    {
-    "name": "Dustin Wolf",
-    "player_key": "477.p.8489",
-    "nhl_team": "CGY",
+    "name": "Leevi Meriläinen",
+    "player_key": "477.p.8709",
+    "nhl_team": "VAN",
     "position_type": "G",
     "eligible": [
      "G"
@@ -931,9 +931,9 @@
     "injury_note": null
    },
    {
-    "name": "Leevi Meriläinen",
-    "player_key": "477.p.8709",
-    "nhl_team": "VAN",
+    "name": "Dustin Wolf",
+    "player_key": "477.p.8489",
+    "nhl_team": "CGY",
     "position_type": "G",
     "eligible": [
      "G"
@@ -1019,9 +1019,9 @@
     "injury_note": null
    },
    {
-    "name": "Sergei Murashov",
-    "player_key": "477.p.30866",
-    "nhl_team": "PIT",
+    "name": "Sergei Bobrovsky",
+    "player_key": "477.p.4901",
+    "nhl_team": "TOR",
     "position_type": "G",
     "eligible": [
      "G"
