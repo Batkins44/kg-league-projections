@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-31T14:30:24+00:00",
- "fetched_at_central": "2026-12-31T08:30-06:00",
+ "fetched_at_utc": "2026-12-31T15:00:26+00:00",
+ "fetched_at_central": "2026-12-31T09:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,7 +16,7 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "103.50",
-   "projected": "245.76"
+   "projected": "245.98"
   },
   "opponent": {
    "name": "Grand Marshall",
@@ -269,9 +269,9 @@
     "injury_note": null
    },
    {
-    "name": "Jet Greaves",
-    "player_key": "477.p.9118",
-    "nhl_team": "CBJ",
+    "name": "Karel Vejmelka",
+    "player_key": "477.p.6887",
+    "nhl_team": "UTA",
     "position_type": "G",
     "eligible": [
      "G"
@@ -281,9 +281,9 @@
     "injury_note": null
    },
    {
-    "name": "Karel Vejmelka",
-    "player_key": "477.p.6887",
-    "nhl_team": "UTA",
+    "name": "Jet Greaves",
+    "player_key": "477.p.9118",
+    "nhl_team": "CBJ",
     "position_type": "G",
     "eligible": [
      "G"
