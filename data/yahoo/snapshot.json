@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-31T07:30:22+00:00",
- "fetched_at_central": "2026-12-31T01:30-06:00",
+ "fetched_at_utc": "2026-12-31T08:00:25+00:00",
+ "fetched_at_central": "2026-12-31T02:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,12 +16,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "103.50",
-   "projected": "245.07"
+   "projected": "245.06"
   },
   "opponent": {
    "name": "Grand Marshall",
    "points": "107.70",
-   "projected": "207.37"
+   "projected": "207.42"
   }
  },
  "lineup": {
@@ -569,12 +569,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "195.72"
+   "projected": "195.51"
   },
   "opponent": {
    "name": "Running Up Blashill",
    "points": "0.00",
-   "projected": "194.08"
+   "projected": "194.12"
   }
  },
  "free_agents": {
