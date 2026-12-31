@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-31T18:00:22+00:00",
- "fetched_at_central": "2026-12-31T12:00-06:00",
+ "fetched_at_utc": "2026-12-31T18:30:19+00:00",
+ "fetched_at_central": "2026-12-31T12:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -253,7 +253,7 @@
      "IR+"
     ],
     "slot": "IR+",
-    "status": "DTD",
+    "status": "O",
     "injury_note": "Lower Body"
    },
    {
@@ -521,7 +521,7 @@
      "IR+"
     ],
     "slot": "IR+",
-    "status": "DTD",
+    "status": "O",
     "injury_note": "Lower Body"
    },
    {
@@ -853,19 +853,6 @@
     "injury_note": null
    },
    {
-    "name": "Matvei Gridin",
-    "player_key": "477.p.32829",
-    "nhl_team": "CGY",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Tommy Novak",
     "player_key": "477.p.6827",
     "nhl_team": "PIT",
@@ -892,6 +879,19 @@
     ],
     "status": "IR",
     "injury_note": "Undisclosed"
+   },
+   {
+    "name": "Brayden Schenn",
+    "player_key": "477.p.4685",
+    "nhl_team": "NYI",
+    "position_type": "P",
+    "eligible": [
+     "C",
+     "LW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
    }
   ],
   "goalies": [
