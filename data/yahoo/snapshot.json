@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-31T08:30:23+00:00",
- "fetched_at_central": "2026-12-31T02:30-06:00",
+ "fetched_at_utc": "2026-12-31T09:00:30+00:00",
+ "fetched_at_central": "2026-12-31T03:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -16,12 +16,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "103.50",
-   "projected": "245.06"
+   "projected": "245.76"
   },
   "opponent": {
    "name": "Grand Marshall",
    "points": "107.70",
-   "projected": "207.42"
+   "projected": "207.49"
   }
  },
  "lineup": {
@@ -569,12 +569,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "195.51"
+   "projected": "196.12"
   },
   "opponent": {
    "name": "Running Up Blashill",
    "points": "0.00",
-   "projected": "194.12"
+   "projected": "197.34"
   }
  },
  "free_agents": {
@@ -599,6 +599,18 @@
     "eligible": [
      "LW",
      "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
+    "name": "Charlie Coyle",
+    "player_key": "477.p.4988",
+    "nhl_team": "CBJ",
+    "position_type": "P",
+    "eligible": [
+     "C",
      "Util"
     ],
     "status": null,
@@ -804,6 +816,18 @@
     "injury_note": null
    },
    {
+    "name": "Connor Brown",
+    "player_key": "477.p.5846",
+    "nhl_team": "NJ",
+    "position_type": "P",
+    "eligible": [
+     "RW",
+     "Util"
+    ],
+    "status": null,
+    "injury_note": null
+   },
+   {
     "name": "Christian Dvorak",
     "player_key": "477.p.6427",
     "nhl_team": "PHI",
@@ -868,31 +892,6 @@
     ],
     "status": "IR",
     "injury_note": "Undisclosed"
-   },
-   {
-    "name": "Michael Amadio",
-    "player_key": "477.p.6458",
-    "nhl_team": "OTT",
-    "position_type": "P",
-    "eligible": [
-     "LW",
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
-    "name": "Maxim Shabanov",
-    "player_key": "477.p.33674",
-    "nhl_team": "MIN",
-    "position_type": "P",
-    "eligible": [
-     "RW",
-     "Util"
-    ],
-    "status": null,
-    "injury_note": null
    }
   ],
   "goalies": [
