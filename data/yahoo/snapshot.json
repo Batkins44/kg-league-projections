@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2027-01-01T19:00:33+00:00",
- "fetched_at_central": "2027-01-01T13:00-06:00",
+ "fetched_at_utc": "2027-01-01T19:30:33+00:00",
+ "fetched_at_central": "2027-01-01T13:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -899,12 +899,10 @@
     "nhl_team": "SJ",
     "position_type": "G",
     "eligible": [
-     "G",
-     "IR",
-     "IR+"
+     "G"
     ],
-    "status": "IR",
-    "injury_note": "Hand"
+    "status": null,
+    "injury_note": null
    },
    {
     "name": "Joseph Woll",
