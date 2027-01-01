@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2027-01-01T18:30:22+00:00",
- "fetched_at_central": "2027-01-01T12:30-06:00",
+ "fetched_at_utc": "2027-01-01T19:00:33+00:00",
+ "fetched_at_central": "2027-01-01T13:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -253,7 +253,7 @@
      "IR+"
     ],
     "slot": "IR+",
-    "status": "DTD",
+    "status": "O",
     "injury_note": "Lower Body"
    },
    {
@@ -521,7 +521,7 @@
      "IR+"
     ],
     "slot": "IR+",
-    "status": "DTD",
+    "status": "O",
     "injury_note": "Lower Body"
    },
    {
