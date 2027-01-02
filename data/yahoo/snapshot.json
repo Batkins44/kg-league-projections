@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2027-01-01T23:30:18+00:00",
- "fetched_at_central": "2027-01-01T17:30-06:00",
+ "fetched_at_utc": "2027-01-02T00:00:21+00:00",
+ "fetched_at_central": "2027-01-01T18:00-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -15,12 +15,12 @@
   "status": "midevent",
   "me": {
    "name": "Ben's Slutty Team",
-   "points": "174.25",
-   "projected": "244.59"
+   "points": "177.75",
+   "projected": "244.62"
   },
   "opponent": {
    "name": "Grand Marshall",
-   "points": "148.70",
+   "points": "150.45",
    "projected": "206.83"
   }
  },
@@ -569,12 +569,12 @@
   "me": {
    "name": "Ben's Slutty Team",
    "points": "0.00",
-   "projected": "205.81"
+   "projected": "205.87"
   },
   "opponent": {
    "name": "Running Up Blashill",
    "points": "0.00",
-   "projected": "207.56"
+   "projected": "207.96"
   }
  },
  "free_agents": {
