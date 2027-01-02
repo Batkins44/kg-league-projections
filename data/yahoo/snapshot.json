@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2027-01-02T14:00:22+00:00",
- "fetched_at_central": "2027-01-02T08:00-06:00",
+ "fetched_at_utc": "2027-01-02T14:30:19+00:00",
+ "fetched_at_central": "2027-01-02T08:30-06:00",
  "league_key": "477.l.145812",
  "team": {
   "name": "Ben's Slutty Team",
@@ -1004,17 +1004,6 @@
     "injury_note": null
    },
    {
-    "name": "Tristan Jarry",
-    "player_key": "477.p.6024",
-    "nhl_team": "EDM",
-    "position_type": "G",
-    "eligible": [
-     "G"
-    ],
-    "status": null,
-    "injury_note": null
-   },
-   {
     "name": "Sergei Murashov",
     "player_key": "477.p.30866",
     "nhl_team": "PIT",
@@ -1024,6 +1013,18 @@
     ],
     "status": null,
     "injury_note": null
+   },
+   {
+    "name": "Devin Cooley",
+    "player_key": "477.p.8794",
+    "nhl_team": "CGY",
+    "position_type": "G",
+    "eligible": [
+     "G",
+     "IR+"
+    ],
+    "status": "DTD",
+    "injury_note": "Undisclosed"
    }
   ]
  },
